@@ -7,11 +7,16 @@
  * select/commit/backspace/delete_candidate, and clean session reset.
  */
 
+#if !defined(__APPLE__) && !defined(_POSIX_C_SOURCE)
+#define _POSIX_C_SOURCE 200809L
+#endif
+
 #include <stdbool.h>
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <sys/types.h>
 
 #include "rime_api.h"
 #include "json_lite.h"
