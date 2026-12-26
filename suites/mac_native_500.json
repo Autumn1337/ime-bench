@@ -1,0 +1,3627 @@
+{
+  "schema": "ime-bench-mac-native/1",
+  "count": 500,
+  "description": "Stratified 500-item black-box subset for opt-in macOS Native Pinyin IME comparison.",
+  "items": [
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_001",
+      "side": "a",
+      "gold": "公式",
+      "input": "gongshi",
+      "context": "高等数学期末复习重点整理好了，这几个微积分定理和泰勒展开的推导步骤都必须背熟，明天考试的时候直接套用这个"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_001",
+      "side": "b",
+      "gold": "共识",
+      "input": "gongshi",
+      "context": "经过连续三轮跨部门会议和反复磋商，研发团队与产品团队终于在接口规范和交付节奏上达成了一致，大家形成了明确"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_002",
+      "side": "a",
+      "gold": "公事",
+      "input": "gongshi",
+      "context": "明天上午我要去行政楼办理报销手续并提交季度财务审批表，这些全部都是部门交代下来的"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_002",
+      "side": "b",
+      "gold": "攻势",
+      "input": "gongshi",
+      "context": "下半场开球后主队明显加快了前场逼抢节奏，连续从两翼发动高强度传中，对着客队球门展开了猛烈的"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_003",
+      "side": "a",
+      "gold": "机制",
+      "input": "jizhi",
+      "context": "为了防止高并发请求打垮数据库，后端团队在网关层引入了熔断降级和令牌桶限流，整套容错保护"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_003",
+      "side": "b",
+      "gold": "极致",
+      "input": "jizhi",
+      "context": "这款旗舰显示屏在色域覆盖和局部调光上下足了功夫，把工业设计和画质体验都做到了"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_004",
+      "side": "a",
+      "gold": "机智",
+      "input": "jizhi",
+      "context": "面对记者突如其来的刁钻提问，主持人没有丝毫慌乱，反而用一句幽默的比喻巧妙化解了尴尬，临场反应非常"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_004",
+      "side": "b",
+      "gold": "寄至",
+      "input": "jizhi",
+      "context": "这批春季新款面料已经完成全部质检流程，仓库刚才确认已经打包贴单，下午会通过顺丰冷链统一"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_005",
+      "side": "a",
+      "gold": "其实",
+      "input": "qishi",
+      "context": "表面上看这个季度营收增速放缓了不少，但剔除去年同期一次性资产处置收益之后，核心主营业务的增长"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_005",
+      "side": "b",
+      "gold": "启示",
+      "input": "qishi",
+      "context": "读完这本关于芯片制造史的传记之后，我对基础科研投入和产业链长期积累有了许多新的思考和深刻"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_006",
+      "side": "a",
+      "gold": "歧视",
+      "input": "qishi",
+      "context": "劳动法明确规定企业在招聘和晋升过程中应当坚持公平原则，严禁出现任何形式的性别、年龄或地域"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_006",
+      "side": "b",
+      "gold": "骑士",
+      "input": "qishi",
+      "context": "中世纪欧洲文学作品经常歌颂身披重甲、恪守荣誉准则并骑马护送旅人的圆桌"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_007",
+      "side": "a",
+      "gold": "知道",
+      "input": "zhidao",
+      "context": "关于下周产品发布会具体的议程安排和演讲嘉宾名单，我刚才已经向市场部同事确认过了，现在大概"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_007",
+      "side": "b",
+      "gold": "指导",
+      "input": "zhidao",
+      "context": "这几位本科生是第一次独立搭建分布式实验集群，幸好实验室的博士师兄全程在旁边耐心给予技术"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_008",
+      "side": "a",
+      "gold": "直到",
+      "input": "zhidao",
+      "context": "这场暴雨从昨天傍晚一直下个不停，窗外的雷声轰隆作响，整整持续了一整夜，"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_008",
+      "side": "b",
+      "gold": "执导",
+      "input": "zhidao",
+      "context": "这部入围国际电影节主竞赛单元的悬疑长片由一位擅长冷峻镜头语言的新锐女导演独立"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_009",
+      "side": "a",
+      "gold": "意识",
+      "input": "yishi",
+      "context": "随着端侧人工智能设备越来越普及，普通消费者对个人数据本地化存储和隐私保护的"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_009",
+      "side": "b",
+      "gold": "仪式",
+      "input": "yishi",
+      "context": "明天上午九点在礼堂将举行一年一度的毕业生学位授予典礼，整个入场和拨穗"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_010",
+      "side": "a",
+      "gold": "一时",
+      "input": "yishi",
+      "context": "他当时因为连续加班情绪有些失控，才在群里说了几句气话，冷静下来之后非常后悔自己"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_010",
+      "side": "b",
+      "gold": "遗失",
+      "input": "yishi",
+      "context": "刚刚在机场安检通道收拾背包时太匆忙，登机前翻遍了所有口袋才发现护照和登机牌可能不小心"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_011",
+      "side": "a",
+      "gold": "权利",
+      "input": "quanli",
+      "context": "消费者在购买商品后如果发现严重质量缺陷，依据消费者权益保护法享有依法申请退换货和索赔的合法"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_011",
+      "side": "b",
+      "gold": "权力",
+      "input": "quanli",
+      "context": "现代公司治理结构强调董事会与管理层之间的制衡，避免关键审批流程过度集中导致个人滥用"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_012",
+      "side": "a",
+      "gold": "反应",
+      "input": "fanying",
+      "context": "把金属钠小心放入盛有蒸馏水的烧杯后，液面立刻冒出大量气泡并伴随轻微爆鸣声，这是典型的剧烈化学"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_012",
+      "side": "b",
+      "gold": "反映",
+      "input": "fanying",
+      "context": "这份面向三千名一线用户的满意度调研报告用详实的统计数据，客观真实地把大家对新版界面的意见全部"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_013",
+      "side": "a",
+      "gold": "必需",
+      "input": "bixu",
+      "context": "长时间在高海拔无人区徒步穿越之前，一定要把压缩干粮、净水片、保温毯和急救药品这些野外生存"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_013",
+      "side": "b",
+      "gold": "必须",
+      "input": "bixu",
+      "context": "这次数据库主从切换涉及全站核心订单交易，上线前所有回滚脚本和压测报告都"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_014",
+      "side": "a",
+      "gold": "原型",
+      "input": "yuanxing",
+      "context": "在正式投入前端工程开发之前，交互设计师先用线框图快速搭建了一个可点击的页面交互"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_014",
+      "side": "b",
+      "gold": "圆形",
+      "input": "yuanxing",
+      "context": "古建筑广场中央修建了一座对称美观的喷泉水池，从高空俯瞰下去呈现出一个标准的"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_015",
+      "side": "a",
+      "gold": "截止",
+      "input": "jiezhi",
+      "context": "本次秋季校园招聘在线简历投递通道将于本周五晚上十二点准时关闭，请尚未提交的同学注意报名"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_015",
+      "side": "b",
+      "gold": "戒指",
+      "input": "jiezhi",
+      "context": "他在海边日落时分单膝跪地，从丝绒盒子里取出那枚早已定制好的铂金钻石"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_016",
+      "side": "a",
+      "gold": "制定",
+      "input": "zhiding",
+      "context": "为了保障跨国供应链在极端天气下依然稳定运转，运营总监组织各区域负责人共同起草并正式"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_016",
+      "side": "b",
+      "gold": "指定",
+      "input": "zhiding",
+      "context": "请把导出后的日志压缩包直接上传到运维手册里写明的那个内网归档服务器，放到项目组"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_017",
+      "side": "a",
+      "gold": "度过",
+      "input": "duguo",
+      "context": "全家人难得在国庆假期聚在一起自驾去川西看雪山和彩林，整整七天都玩得非常开心，共同"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_017",
+      "side": "b",
+      "gold": "渡过",
+      "input": "duguo",
+      "context": "当年探险队顶着刺骨寒风和湍急暗流，靠着几条简陋的木筏艰难地划桨"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_018",
+      "side": "a",
+      "gold": "交代",
+      "input": "jiaodai",
+      "context": "临出发去机场前，项目经理把客户对接清单和合同原件仔细整理好放在桌上，逐项向留守同事做了详细"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_018",
+      "side": "b",
+      "gold": "胶带",
+      "input": "jiaodai",
+      "context": "搬家打包纸箱的时候发现箱底封口太松，我赶紧下楼去便利店买了两卷加厚透明宽"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_019",
+      "side": "a",
+      "gold": "盈利",
+      "input": "yingli",
+      "context": "得益于海外市场出货量翻倍以及原材料采购成本下降，这家新能源电池厂商本财年首次实现全面"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_019",
+      "side": "b",
+      "gold": "营利",
+      "input": "yingli",
+      "context": "根据国家民政部门关于社会组织登记管理的规定，慈善基金会属于公益性质机构，不得从事任何商业"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_020",
+      "side": "a",
+      "gold": "期权",
+      "input": "qiquan",
+      "context": "入职满一年后，公司按照员工持股计划授予了首批分四年归属的股票"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_020",
+      "side": "b",
+      "gold": "弃权",
+      "input": "qiquan",
+      "context": "在刚才那轮关于修改章程的投票表决中，共有十二名代表投了赞成票，两名投了反对票，还有一人选择"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_021",
+      "side": "a",
+      "gold": "基金",
+      "input": "jijin",
+      "context": "定投宽基指数时不要把全部流动资金一次压上，可以按月分散配置债券和混合型"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_021",
+      "side": "b",
+      "gold": "激进",
+      "input": "jijin",
+      "context": "相比于老牌车企稳扎稳打的迭代策略，这家新势力厂商在智驾架构切换上的步伐显得相当"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_022",
+      "side": "a",
+      "gold": "芯片",
+      "input": "xinpian",
+      "context": "台积电三纳米工艺良率爬坡顺利，今年秋季新款笔记本电脑全系都将搭载自研统一内存架构的新一代"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_022",
+      "side": "b",
+      "gold": "新篇",
+      "input": "xinpian",
+      "context": "跨越百年的历史长河，这座古老的港口城市正借着绿色航运与数字贸易的东风翻开崭新"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_023",
+      "side": "a",
+      "gold": "实务",
+      "input": "shiwu",
+      "context": "法学院今年专门增设了合同审查与模拟法庭辩论课程，帮助本科生在毕业前积累更多一线法律"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_023",
+      "side": "b",
+      "gold": "实物",
+      "input": "shiwu",
+      "context": "网购大件家具时仅仅看精修渲染图很容易产生色差误判，最好还是去线下展厅亲眼看看"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_024",
+      "side": "a",
+      "gold": "接口",
+      "input": "jiekou",
+      "context": "移动端客户端与后端网关之间全部采用统一版本化的鉴权协议，新增字段必须保证向后兼容原有"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_024",
+      "side": "b",
+      "gold": "借口",
+      "input": "jiekou",
+      "context": "他明明是自己忘了把实验报告按时上传系统，却推脱说校园网突然断线，找了这么一个站不住脚的"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_025",
+      "side": "a",
+      "gold": "调试",
+      "input": "tiaoshi",
+      "context": "这段多线程锁竞争问题在本地很难稳定复现，工程师挂载了内存检测工具逐行打断点做远程"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_025",
+      "side": "b",
+      "gold": "调适",
+      "input": "tiaoshi",
+      "context": "刚搬到气候湿冷的南方城市生活，身体和作息都需要一段时间的心理与生理"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_026",
+      "side": "a",
+      "gold": "编译",
+      "input": "bianyi",
+      "context": "把构建参数里的链接时优化打开之后，虽然增量重新构建慢了十秒钟，但最终生成的原生机器码"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_026",
+      "side": "b",
+      "gold": "变异",
+      "input": "bianyi",
+      "context": "病毒在高频传播过程中不断发生碱基复制错误，基因组序列逐渐演化出传播力更强的新"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_027",
+      "side": "a",
+      "gold": "向量",
+      "input": "xiangliang",
+      "context": "在检索增强生成系统里，每段文档切片都会先经过嵌入模型编码成高维稠密浮点数组，再写入专用"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_027",
+      "side": "b",
+      "gold": "响亮",
+      "input": "xiangliang",
+      "context": "阅兵方阵迈着整齐划一的步伐通过天安门广场，口号声穿透云霄，格外清脆"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_028",
+      "side": "a",
+      "gold": "量化",
+      "input": "lianghua",
+      "context": "为了把三十亿参数权重塞进端侧桌面内存并提升带宽利用率，我们采用分组对称四比特权重量化，经过"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_028",
+      "side": "b",
+      "gold": "亮化",
+      "input": "lianghua",
+      "context": "市政府在元宵节前夕对沿江两岸的历史建筑立面进行了节能灯光改造，整条滨江夜景的"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_029",
+      "side": "a",
+      "gold": "收敛",
+      "input": "shoulian",
+      "context": "调整学习率余弦退火周期并加上梯度裁剪之后，训练损失曲线不再剧烈震荡，大约三万步左右便平滑"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_029",
+      "side": "b",
+      "gold": "手链",
+      "input": "shoulian",
+      "context": "妹妹生日快到了，我在工艺品市集挑了一条镶着浅蓝色海蓝宝珠子的纯银"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_030",
+      "side": "a",
+      "gold": "推理",
+      "input": "tuili",
+      "context": "桌面端输入法对首字响应延迟要求极高，模型必须把单次前向计算压进几毫秒，因此端侧"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_030",
+      "side": "b",
+      "gold": "推力",
+      "input": "tuili",
+      "context": "这台新款大涵道比涡扇发动机采用单晶涡轮叶片，在起飞阶段能够提供更加充沛的"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_031",
+      "side": "a",
+      "gold": "估值",
+      "input": "guzhi",
+      "context": "本轮融资完成后，几家头部美元基金根据年度经常性收入的十倍市销率重新测算了这家初创公司的"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_031",
+      "side": "b",
+      "gold": "固执",
+      "input": "guzhi",
+      "context": "虽然全队成员都拿出了详实的数据证明老方案已经过时，但他脾气倔强得谁也劝不动，实在太"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_032",
+      "side": "a",
+      "gold": "实施",
+      "input": "shishi",
+      "context": "新修订的个人所得税专项附加扣除办法已经完成公开征求意见，并将于下月一日正式落地"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_032",
+      "side": "b",
+      "gold": "事实",
+      "input": "shishi",
+      "context": "在法庭辩论环节，控辩双方围绕关键转账凭证展开质证，一切裁决都必须严格以客观证据和"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_033",
+      "side": "a",
+      "gold": "史诗",
+      "input": "shishi",
+      "context": "导演耗时五年打磨剧本和实景置景，试图用宏大的群像叙事拍出一部跨越半个世纪的银幕"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_033",
+      "side": "b",
+      "gold": "时事",
+      "input": "shishi",
+      "context": "爷爷每天清晨泡完茶第一件事就是打开广播收听国内外新闻播报，非常关心最新国际"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_034",
+      "side": "a",
+      "gold": "形式",
+      "input": "xingshi",
+      "context": "公司年报不仅要披露完整的现金流量表，而且在排版格式和信息披露上必须严格符合监管规定的法定"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_034",
+      "side": "b",
+      "gold": "形势",
+      "input": "xingshi",
+      "context": "鉴于近期全球航运通道受阻以及大宗商品价格剧烈波动，管理层连夜召开紧急会议研判当前严峻的市场"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_035",
+      "side": "a",
+      "gold": "刑事",
+      "input": "xingshi",
+      "context": "涉案人员因涉嫌虚开巨额增值税专用发票，案件已经由税务稽查部门正式移交公安机关立案追究"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_035",
+      "side": "b",
+      "gold": "行驶",
+      "input": "xingshi",
+      "context": "夜间在没有路灯的盘山公路上开车一定要提前减速并合理切换远近光灯，确保车辆平稳安全"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_036",
+      "side": "a",
+      "gold": "认识",
+      "input": "renshi",
+      "context": "刚入职新部门的第一周，导师带我挨个工位介绍了前后端和算法组的同事，帮我尽快和大家相互"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_036",
+      "side": "b",
+      "gold": "人事",
+      "input": "renshi",
+      "context": "公司年底组织架构调整涉及多个事业部负责人轮岗，具体任免通知明天由集团人力资源部和"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_037",
+      "side": "a",
+      "gold": "人士",
+      "input": "renshi",
+      "context": "本次全球开源基础软件峰会邀请了来自高校实验室、芯片厂商以及操作系统社区的数百位业内资深"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_037",
+      "side": "b",
+      "gold": "认识",
+      "input": "renshi",
+      "context": "刚搬进这个小区没多久，我在业主群和羽毛球馆里很快结交了几个志同道合的邻居，慢慢开始彼此"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_038",
+      "side": "a",
+      "gold": "声明",
+      "input": "shengming",
+      "context": "针对网络上流传的裁员和资金链断裂谣言，公司法务部昨晚在官方账号发布了措辞严厉的澄清"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_038",
+      "side": "b",
+      "gold": "生命",
+      "input": "shengming",
+      "context": "登山队在海拔五千米的暴风雪中迷失方向后，救援人员冒着雪崩危险连夜搜救，终于挽救了三条宝贵"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_039",
+      "side": "a",
+      "gold": "体制",
+      "input": "tizhi",
+      "context": "深化科研经费包干制改革，核心在于破除繁琐的行政报销束缚，从根本上理顺高校成果转化的运行"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_039",
+      "side": "b",
+      "gold": "体质",
+      "input": "tizhi",
+      "context": "他从小坚持每天晨跑五公里加冷水浴，即使寒冬腊月也极少感冒发烧，天生就有一副硬朗的"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_040",
+      "side": "a",
+      "gold": "意义",
+      "input": "yiyi",
+      "context": "这次全链路去补丁重构不仅降低了内存占用，更让后续语言模型迭代彻底摆脱历史包袱，具有长远"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_040",
+      "side": "b",
+      "gold": "异议",
+      "input": "yiyi",
+      "context": "公示期为七个工作日，任何单位或个人如果对拟录用人员名单存在疑问或不同看法，均可书面提出"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_041",
+      "side": "a",
+      "gold": "集成",
+      "input": "jicheng",
+      "context": "现代操作系统把图形渲染、音频路由与安全加密模块深度整合在统一框架之下，实现了高度的系统"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_041",
+      "side": "b",
+      "gold": "继承",
+      "input": "jicheng",
+      "context": "根据民法典关于遗嘱效力的相关条款，老人生前立下公证遗嘱后，名下房产将由指定受益人依法"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_042",
+      "side": "a",
+      "gold": "连接",
+      "input": "lianjie",
+      "context": "请先检查网线水晶头是否松动，再确认路由器后台能否正常建立到海外节点的加密隧道"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_042",
+      "side": "b",
+      "gold": "链接",
+      "input": "lianjie",
+      "context": "我在群里发了一份产品需求文档的在线协作地址，你点开下面这条蓝色的网页"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_043",
+      "side": "a",
+      "gold": "依赖",
+      "input": "yilai",
+      "context": "构建纯离线本地应用时，必须把所有第三方动态库和词典资产完整审计一遍，尽量减少不必要的外部"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_043",
+      "side": "b",
+      "gold": "以来",
+      "input": "yilai",
+      "context": "从去年秋天启动这项端侧大模型性能优化课题开始算起，整整十二个月"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_044",
+      "side": "a",
+      "gold": "治理",
+      "input": "zhili",
+      "context": "开源社区在成员规模突破万人之后，必须建立透明的提案投票流程和清晰的维护者社区"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_044",
+      "side": "b",
+      "gold": "智力",
+      "input": "zhili",
+      "context": "这份面向学龄前儿童设计的益智积木和拼图游戏，主要用来锻炼空间想象力和逻辑思维"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_045",
+      "side": "a",
+      "gold": "资源",
+      "input": "ziyuan",
+      "context": "训练集群目前只有八张高性能计算卡，各研究小组需要提前在调度平台排队申请算力和存储"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_045",
+      "side": "b",
+      "gold": "自愿",
+      "input": "ziyuan",
+      "context": "这次周末社区公益植树活动完全不作任何强制要求，所有报名的志愿者都是出于热心主动"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_046",
+      "side": "a",
+      "gold": "边界",
+      "input": "bianjie",
+      "context": "写系统级底层内存拷贝函数时，一定要用单元测试覆盖空切片、单字节对齐和缓冲区末尾"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_046",
+      "side": "b",
+      "gold": "便捷",
+      "input": "bianjie",
+      "context": "地铁新线开通以后从城北科技园直达高铁站只需要二十五分钟，日常通勤和出差比以前"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_047",
+      "side": "a",
+      "gold": "机电",
+      "input": "jidian",
+      "context": "这家百年老牌装备制造企业专门为高速铁路和地铁隧道提供自动化通风空调及大型"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_047",
+      "side": "b",
+      "gold": "积淀",
+      "input": "jidian",
+      "context": "一部真正经得起时间考验的文学经典，背后往往凝聚着作者数十年如一日的生活阅历与思想"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_048",
+      "side": "a",
+      "gold": "历史",
+      "input": "lishi",
+      "context": "博物馆二楼常设展厅用两千余件出土青铜器和简牍，系统梳理了中原王朝长达三千年的演变"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_048",
+      "side": "b",
+      "gold": "历时",
+      "input": "lishi",
+      "context": "本次项目从最初立项调研、架构推倒重来、大规模压测到最终全量上线，前后整整"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_049",
+      "side": "a",
+      "gold": "期限",
+      "input": "qixian",
+      "context": "双方签署的软件技术开发合同里明确约定了首付款比例、验收标准以及最终交付的法定期限，务必遵守"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_049",
+      "side": "b",
+      "gold": "起先",
+      "input": "qixian",
+      "context": "团队最开始讨论方案时大家意见分歧很大，几乎没人相信能在十毫秒以内跑完重排，我"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_050",
+      "side": "a",
+      "gold": "失误",
+      "input": "shiwu",
+      "context": "由于操作员在切换生产环境配置时漏写了一个环境变量，导致支付回调短暂超时，这是一次严重的运维"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_050",
+      "side": "b",
+      "gold": "食物",
+      "input": "shiwu",
+      "context": "冰箱里已经囤满了新鲜蔬菜、鸡蛋、酸奶和全麦面包，足够我们两口子在家安心做饭吃一周的"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_051",
+      "side": "a",
+      "gold": "一致",
+      "input": "yizhi",
+      "context": "经过逐项比对二进制导出文件的哈希值和前向输出张量，两端推理精度在浮点误差范围内完全"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_051",
+      "side": "b",
+      "gold": "抑制",
+      "input": "yizhi",
+      "context": "这种靶向小分子药物能够精准结合肿瘤细胞表面的关键激酶位点，从而显著"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_052",
+      "side": "a",
+      "gold": "移植",
+      "input": "yizhi",
+      "context": "临床团队历经六年攻关，成功完成了首例跨血型自体干细胞扩增与角膜内皮细胞"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_052",
+      "side": "b",
+      "gold": "一致",
+      "input": "yizhi",
+      "context": "全体评审专家审阅完基准测试分数和内存曲线后，对这一全新架构方案表示高度认可并达成"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_053",
+      "side": "a",
+      "gold": "轻视",
+      "input": "qingshi",
+      "context": "面对竞争对手在垂直细分领域推出的低价新品，我们切忌因为自身先发优势而盲目乐观，绝不能掉以"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_053",
+      "side": "b",
+      "gold": "青史",
+      "input": "qingshi",
+      "context": "司马迁忍辱负重耗时十余载写就史记，将无数忠臣良将与布衣侠客的事迹永远留在了"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_054",
+      "side": "a",
+      "gold": "时效",
+      "input": "shixiao",
+      "context": "这批通过空运冷链发出的云南鲜切玫瑰对运输时间极为敏感，必须保证二十四小时送达的物流"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_054",
+      "side": "b",
+      "gold": "失效",
+      "input": "shixiao",
+      "context": "用户重置密码之后，之前所有旧设备本地缓存的访问令牌都会立刻作废并自动"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_055",
+      "side": "a",
+      "gold": "示意",
+      "input": "shiyi",
+      "context": "会议室里投影仪突然没了声音，主讲人没有打断发言，只是朝后排技术支持轻轻抬手做了个"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_055",
+      "side": "b",
+      "gold": "适宜",
+      "input": "shiyi",
+      "context": "九月下旬的江南秋高气爽、不冷不热，正是约上三五好友去西湖边骑行喝茶最"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_056",
+      "side": "a",
+      "gold": "手法",
+      "input": "shoufa",
+      "context": "这位从业三十年的木雕老匠人运刀如飞，浮雕和透雕结合得天衣无缝，展现出了极其精湛的雕刻"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_056",
+      "side": "b",
+      "gold": "守法",
+      "input": "shoufa",
+      "context": "无论是跨国科技巨头还是本地小微商户，在开展经营活动时都必须依法纳税、诚信经营、严格"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_057",
+      "side": "a",
+      "gold": "体裁",
+      "input": "ticai",
+      "context": "中国古代文学形态丰富多样，从汉赋、唐诗、宋词到明清章回小说，每个时代都有代表性的文学"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_057",
+      "side": "b",
+      "gold": "题材",
+      "input": "ticai",
+      "context": "这部高分国产动画电影大胆选取了传统神话里的边缘人物进行现代视角重塑，选材角度和故事"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_058",
+      "side": "a",
+      "gold": "危机",
+      "input": "weiji",
+      "context": "银行体系流动性突然枯竭引发连锁挤兑，央行不得不紧急降息并注入流动性来化解这场金融"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_058",
+      "side": "b",
+      "gold": "违纪",
+      "input": "weiji",
+      "context": "单位纪检部门通报了三起违规接受供应商宴请并泄露招标底价的典型案例，严肃查处了相关人员的"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_059",
+      "side": "a",
+      "gold": "物理",
+      "input": "wuli",
+      "context": "高中阶段最让我着迷的科目就是力学与电磁学，每次做完斜面滑块和牛顿定律实验都觉得"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_059",
+      "side": "b",
+      "gold": "无力",
+      "input": "wuli",
+      "context": "连续高强度通宵赶工三天之后，我感觉浑身酸痛、眼皮打架，连拧开一瓶矿泉水都显得有心"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_060",
+      "side": "a",
+      "gold": "无理",
+      "input": "wuli",
+      "context": "这名顾客不仅在高铁车厢里大声外放视频，面对乘务员礼貌劝阻还破口大骂，态度实在蛮横"
+    },
+    {
+      "suite": "sem_ctx.minimal_pairs",
+      "id": "mp_060",
+      "side": "b",
+      "gold": "武力",
+      "input": "wuli",
+      "context": "在缺乏外交沟通与和平协议保障的情况下，任何单方面动用军事力量解决争端的做法都只会升级"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0001",
+      "gold": "它会发出痛苦的呻吟",
+      "input": "tahuifachutongkudeshenyin",
+      "context": "rryisfish 投稿） 一个 Markdown 数学公式的渲染库，使用浏览器原生支持的 MathML Core，体积很小，渲染速度快，可以替代 KaTeX / MathJax。（@xtco3o 投稿） 一个前端 JS 组件，用于渲染 Office 文件。 一个通用的 Python 项目网页管理后端。 缓存率高的模型，可以大幅减少计算量，从而降低费用。如果想成本低，尽量选择缓存率高的模型。 这个网站列出了模型的缓存率排行。 一个 Codex 和 Claude Code 的恶作剧插件，当 AI 读取代码时，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0002",
+      "gold": "如果你自己都对所讲的内容有迟疑",
+      "input": "ruguonizijidouduisuojiangdeneirongyouchiyi",
+      "context": "听众的注意力，内容其实不是决定性的。 （2）提前做好充分准备。 演讲稿、幻灯片、笑话、语调、节奏，所有细节最好都反复练习过。你无法预知上台时会发生什么，反复练习能让你沿着预设的轨道，顺利进行下去。 （3）如果涉及具体技术细节，你最好多讲为什么（why），让听众明白为什么应该关注这些。 至于如何做，略微讲一讲大致思路和一般概念即可，具体操作和实现可以全部跳过，因为没人想听你背诵文档。 但是，如果你做了充分准备，把稿子背得滚瓜烂熟，上台后一旦进入状态，你很快就会把紧张忘记。 （5）不管讲得好与坏，你一定要自信。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0003",
+      "gold": "你的简历上可以完全省略这家公司",
+      "input": "nidejianlishangkeyiwanquanshenglvezhejiagongsi",
+      "context": "些迹象，让你怀疑，自己选择进入这家公司，是否犯了一个错误：（1）同事们在公司里从不畅所欲言；（2）公司对于批评和负面反馈从不理会；（3）公司对待竞争对手，想尽办法打击。 这时，你可以问自己八个问题。 你的时间在这个地方产生价值吗？ 你还在每天学习新事物并提高技能吗？ 公司是否仍处于增长轨道上？ 你相信你的领导和团队吗？ 你觉得自己的工作是否会让世界变得更美好？ 如果答案都是否定的，我的建议是，不妨现在就离职吧。相信自己的直觉，没必要在这里耗费一年的生命再离职。 如果你只在这家公司待了几周，早点离职就更好了，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0004",
+      "gold": "这是一个协助置换法的圆柱体",
+      "input": "zheshiyigexiezhuzhihuanfadeyuanzhuti",
+      "context": "一个，并不能计算出另外一个。因此如果公开了其中一个密钥，并不会危害到另外一个。因此公开的密钥为公钥；不公开的密钥为私钥。 数字签名（又称公钥数字签名、电子签名）是一种类似写在纸上的签名，但是使用了公钥加密领域的技术实现，用于鉴别数字信息的方法。在网络上，我们可以使用“数字签名”来进行身份确认。数字签名是一个独一无二的数值，若公钥能通过验证，那我们就能确定对应的公钥的正确性，数字签名兼具这两种双重属性：\"可确认性\"及\"不可否认性（不需要笔迹专家验证）\"。 许多物理设备被用来辅助加密，例如古希腊斯巴达的密码棒，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0005",
+      "gold": "帮助查找人类疾病的治疗方法",
+      "input": "bangzhuchazhaorenleijibingdezhiliaofangfa",
+      "context": "结构庞大，需要惊人的计算量，由一台电脑计算是不可能完成的。虽然现在有了计算能力超强的超级计算机，但这些设备造价高昂，而一些科研机构的经费却又十分有限，借助分布式计算可以花费较小的成本来达到目标。 Climateprediction.net：模拟百年以来全球气象变化，并计算未来地球气象，以对付未来可能遭遇的灾变性天气。 地震捕手网络：借由日渐普及的笔记本电脑中内置的加速度计，以及一个简易的小型USB微机电强震仪（传感器），建立一个大的强震观测网。可用于地震的即时警报或防灾、减灾等相关的应用上。 世界社群网格："
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0006",
+      "gold": "华兴翰使菲力普摹拟玛丽的笔迹引诱安东尼行动",
+      "input": "huaxinghanshifeilipumonimalidebijiyinyouandongnixingdong",
+      "context": "受到频率分析法的部分危害，不过这直到十九世纪中期才被查尔斯·巴贝奇发现。 比较近代的著名的例子可数中世纪苏格兰的玛丽女王、第一次世界大战德国的齐默尔曼电报和第二次世界大战的“恩尼格玛”。 公元1578年，玛丽女王被伊丽莎白女王软禁。在1586年1月6日玛丽收到一批秘密信件，得悉了安东尼·贝平顿的计划。安东尼和几个同党在密谋营救玛丽，并计划行刺伊丽莎白女王。他们的信件被转成密码，并藏在啤酒桶的木塞以掩人耳目。但却被英格兰大臣弗朗西斯·沃尔辛厄姆从中截获、复制、还信入塞，并由菲力普·马尼斯破解信件。信件破解后，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0007",
+      "gold": "发现钥匙忘记在公司",
+      "input": "faxianyaoshiwangjizaigongsi",
+      "context": "面有各种传统的 SaaS 产品。 进入公司办公区，你首先会注意到墙上有一台65英寸电视机，实时显示 Token 消耗排行榜。 目前，排名第一的是老张。他每周的 Token 费用，简直堪比一个太平洋小岛的 GDP。 我看过老张的电脑屏幕，那是一个 Tmux 软件分隔出的窗格布局，里面同时运行着六个编程代理。他用《西游记》地名为这些代理起了别名，因为他在 GitHub 上看到有人这么做，很喜欢这种做法：盘丝洞表示前端，黑风山表示后端，火云洞是数据库，其他地名还有流沙河、车迟国和无底洞。 有一次，我晚上加班回家，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0008",
+      "gold": "这种全天运营的车辆",
+      "input": "zhezhongquantianyunyingdecheliang",
+      "context": "感吧？ 安德鲁回答说，就像打完一场大战，感觉解脱了。 特斯拉在美国推出 Cybercab 出租车。根据马斯克的说法，特斯拉将来的主营业务，不再是生产汽车，而是经营无人驾驶出租车。 本周，特斯拉又宣布，这些出租车是对外出售的。 你购买无人驾驶出租车，不是为了自己乘坐，而是为了投资。每次载客收入，你和特斯拉对半分。 由于这些车辆24小时运营，马斯克一直说，只要购买了它们，当你睡觉的时候，它们就会为你挣钱。 问题是，你购买了这辆车，就需要承担它的折旧和贬值，还需要另外购买15000美元的自动驾驶功能包。很难想象，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0009",
+      "gold": "这种计算称为量子并行计算",
+      "input": "zhezhongjisuanchengweiliangzibingxingjisuan",
+      "context": "具有有限能级的量子系统来描述，如二能级系统），量子计算机的变换（即量子计算）包括所有可能的正变换。 量子计算机的输入态和输出态为一般的叠加态，其相互之间通常不正交； 量子计算机的变换为所有可能的正变换。得出输出态之后，量子计算机对输出态进行一定的测量，从而得到计算结果。 传统计算是一类特殊的量子计算，量子计算对传统计算作了极大的扩充，其最本质的特征为量子叠加性和量子相干性。量子计算机对每一个叠加分量实现的变换相当于一种经典计算，所有这些传统计算同时完成，并按一定的概率振幅叠加起来，给出量子计算机的输出结果。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0010",
+      "gold": "它们也在个人台式电脑市场上大有斩获",
+      "input": "tamenyezaigerentaishidiannaoshichangshangdayouzhanhuo",
+      "context": "包含了System V、BSD与Linux。由于Unix是The Open Group的注册商标，特指遵守此公司定义的行为的操作系统。而类Unix通常指的是比原先的Unix包含更多特征的OS。 类Unix系统可在非常多的处理器架构下执行，在服务器系统上有很高的使用率，例如大专院校或工程应用的工作站。 1991年，芬兰学生林纳斯·托瓦兹根据类Unix系统Minix编写并发布了Linux操作系统内核，其后在理查德·斯托曼的建议下以GNU通用公共许可证发布，成为自由软件Unix变种. Linux近来越来越受欢迎，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0011",
+      "gold": "这是两种不同的生活",
+      "input": "zheshiliangzhongbutongdeshenghuo",
+      "context": "口哨的在线工具，实时检测你吹出的音高，显示当前音符以及与目标音的偏差。（@0647-cyber 投稿） 一个美国收藏家专门收藏回形针。这些藏品放在一起，还有一点艺术感。 很多东西没有装饰时，比有装饰更漂亮。 希腊罗马雕塑现在显得非常高雅，但是它们最初都有彩绘，看上去非常俗艳。 上图是罗马皇帝奥古斯都的雕像，它最初制作的时候是有彩绘的。 我是荷兰人，在中国生活了八年。那些日子里，出租车司机和同事总爱问我：荷兰和中国哪个更好？ 现在，我回到荷兰定居，人们却反过来问我：想念中国的生活吗？ 这两个问题都不容易回答。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0012",
+      "gold": "缩短了大西洋战役的持续时间",
+      "input": "suoduanledaxiyangzhanyidechixushijian",
+      "context": "入了数学家和科学家，后来更成立了政府代码暨密码学校，5年内人数增至7000人。1940至1942年是加密和解密的拉锯战，成功的解码提供了很多宝贵的情报。例如在1940年得到了德军进攻丹麦和挪威的作战图，以及在不列颠战役事先获得了空袭情报，化解了很多危机。但“恩尼格玛”却并未被完全破解，加上“恩尼格玛”的网络很多，令德国一直在大西洋战役中占上风。最后英国在“顺手牵羊”的行动中在德国潜艇上俘获“恩尼格玛”的密码簿，破解了“恩尼格玛”。英国以各种虚假手段掩饰这件事，免得德国再次更改密码，并策划摧毁了德国的补给线，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0013",
+      "gold": "例如图形系统崩溃将导致整个系统崩溃",
+      "input": "lirutuxingxitongbengkuijiangdaozhizhenggexitongbengkui",
+      "context": "线，是诸如防火墙等的硬件设备。在操作系统内部也常设置许多种类的软件防火墙。软件防火墙可设定接受或拒绝在操作系统上执行的服务与外界的连线。因此任何人都可以安装并执行某些不安全的网络服务，例如Telnet或FTP，并且设定除了某些自用通道之外阻挡其他所有连线，以达成防堵不良连线的机制。 今日大部分的操作系统都包含图形用户界面。有几类较旧的操作系统将图形用户界面与内核紧密结合，例如最早的Windows与Mac OS实现产品。此种手法可提供较快速的图形回应能力，且实现时不需切割模块因而较为省工，但是会有强烈副作用，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0014",
+      "gold": "一篇入门科普文章",
+      "input": "yipianrumenkepuwenzhang",
+      "context": "里，然后释放驱蚊胺，并送进去新鲜的血液。 多次训练后，蚊子建立了条件反射，一闻到驱蚊胺的味道，就知道开饭了，不仅不害怕，还喜欢上这股味道。 这些蚊子释放出来，有近60%竟主动飞向并试图叮咬研究人员涂了避蚊胺的手。这表明，蚊子可以适应驱蚊水，因此灭蚊还是要用含有除虫菊酯的杀虫剂。 另外，大家可能不知道，debug.com 是一个蚊子相关的网站。这里的 bug 指的是物理意义的虫。 这是谷歌的一个公益项目，资助消灭蚊子的科研计划。主要方法是释放细菌改造的公蚊子，使得母蚊子无法交配。 1、大模型权重是什么（中文）"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0015",
+      "gold": "固态硬盘的表现与传统硬盘互有胜负",
+      "input": "gutaiyingpandebiaoxianyuchuantongyingpanhuyoushengfu",
+      "context": "闪迪公司发表64GB与32GB的固态硬盘，并有2.5吋、SATA界面与1.8吋、UATA界面两种规格。OCZ Technology现场展出的固态硬盘分为2.5吋与1.8吋两种，其中2.5吋采用SATA界面最大容量可达128GB；1.8吋机种则是采用IDE界面，最大容量可达64GB，可分别使用在笔记本电脑与更小的UMPC上，用来取代传统的硬盘。OCZ的2.5吋固态硬盘OCTANE，容量已达到1TB。 三星2015在闪存高峰会上发表容量高达16TB的2.5吋固态硬盘PM1633a，其存储容量甚至高过于传统硬盘。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0016",
+      "gold": "用以帮助妇女隐瞒她们与爱郞之间的关系",
+      "input": "yongyibangzhufunvyinmantamenyuailangzhijiandeguanxi",
+      "context": "的通信，同时也有宗教上的应用。举例来说，早期基督徒使用密码学模糊他们写作的部分观点以避免遭受迫害。666年或部分更早期的手稿上的616年是新约圣经启示录所指的野兽的数字，常用来暗指专迫害基督徒的古罗马皇帝尼禄。史上也有部分希伯来文密码的记载。古印度欲经中也提及爱侣可利用密码来通信。隐写术也出现在古代，希罗多德记载将消息刺青在奴隶的头皮上，较近代的隐写术使用隐形墨水、缩影术或数字水印来隐藏消息。 除了应用于军事外，西元四世纪婆罗门学者伐蹉衍那所书的《欲经》4中曾提及到用代替法加密信息。书中第45项是秘密书信，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0017",
+      "gold": "后来随着硬件设施日益复杂而逐步演化",
+      "input": "houlaisuizheyingjiansheshiriyifuzaerzhubuyanhua",
+      "context": "务。操作系统也提供一个让用户与系统交互的操作界面。 操作系统的类型非常多样，不同机器安装的操作系统可从简单到复杂，可从移动电话的嵌入式系统到超级计算机的大型操作系统。许多操作系统制造者对它涵盖范畴的定义也不尽一致，例如有些操作系统集成了图形用户界面，而有些仅使用命令行界面，将图形用户界面视为一种非必要的应用程序。 操作系统理论在计算机科学中，为历史悠久而又活跃的分支；而操作系统的设计与实现则是软件工业的基础与内核。 从电脑发展史来看，操作系统与电脑硬件的演进关系密切。操作系统最初主要提供简单的工作排序能力，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0018",
+      "gold": "容易正向运算却难以逆向运算的单向函数",
+      "input": "rongyizhengxiangyunsuanquenanyinixiangyunsuandedanxianghanshu",
+      "context": "于这个因素，基于椭圆曲线的公开密钥密码系统从1990年代中期后逐渐流行。 当纯粹的密码分析着眼于算法本身时，某些攻击则专注于密码设备执行的弱点，称为副通道攻击。如果密码分析者可以访问到设备执行加密或回报通行码错误的时间，它就可能使用时序攻击法破解密码。攻击者也可能研究消息的模式与长度，得出有用的信息，称为流量分析，对机敏的敌人这相当有效。当然，社会工程与其它针对人事、社交的攻击与破密术一并使用时可能是最有力的攻击法。 多数的密码学理论研究在探讨密码学原型：具备基本密码学特质的算法以及和其他问题的关连。例如，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0019",
+      "gold": "闪存随着多次的读取",
+      "input": "shancunsuizheduocideduqu",
+      "context": "就会缩短一半。在消费级SSD的标准状况下，于40度的运作温度中写入数据后于30度的温度下静置不通电可保存数据52周，大约相当于一年时间。温度越高时保存时间短，实验执行到55度气温的保存情境下，而一般人几乎不会遇到此温度。 事实上就较少使用的“冷数据”存储来说，SSD原本就不符合存储容量效益，一般的大量数据归档保存，还是以机械硬盘、磁带较为适当。同时较新的MLC型SSD已经改善这问题，能保存数据5年。基本之道还是尽量将SSD多多使用，作为随身硬盘时也经常接入使其通电，避免长期静置。 读取干扰是容易发生的问题，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0020",
+      "gold": "这是有史以来最长的数学程序",
+      "input": "zheshiyoushiyilaizuichangdeshuxuechengxu",
+      "context": "机器证明的翻译项目，也是超难，工作量超大，迟迟没有完成。直到上周，一个研究团队宣布，Claude AI 用了11天终于完成了，将安德鲁·怀尔斯的证明翻译成了 Lean 语言的程序。 Lean 语言是微软研究院 2013年提出的一种专门用于数学定理证明的编程语言。 研究人员本来只是想试一下 Claude AI 的数学研究能力，没想到它真的完成了这个超难的、无人完成的项目。 在证明最终结果前，Claude 先证明了超过3万个辅助定理，用到了其中2万9千多个，消耗了数十亿的 Token，最终代码长达1300万行。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0101",
+      "gold": "这是因为海洋透过蒸发散失更多热量",
+      "input": "zheshiyinweihaiyangtouguozhengfasanshigengduoreliang",
+      "context": "势。 许多其他的观测结果也印证了暖化的证据。 高层大气正在冷却，因为温室气体将热量困在地表附近，导致较少的热量辐射到太空中。 暖化减少了平均积雪覆盖，并迫使冰川退缩。同时，暖化也导致海洋蒸发加剧，使得大气湿度增加，降水也变得更多、更强。 植物在春季开花的时间提前，数千种动物物种也已永久性地迁徙到较凉爽的地区。 世界不同地区的暖化速度各不相同。这种模式与温室气体的排放地点无关，因为这些气体在大气中停留的时间足够长，可以扩散到全球。自工业化前时期以来，陆地区域的平均地表温度上升速度几乎是全球平均地表温度的两倍。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0102",
+      "gold": "名为黏珠论点",
+      "input": "mingweinianzhulundian",
+      "context": "成功地说服爱因斯坦相信同行批评，相反结论的文章改名为《论引力波》，转发表于《富兰克林会社期刊》。1956年，英国理论物理学者菲立克斯·皮拉尼，在论文《论黎曼张量的物理意义》里，则补救了原理论中使用不同坐标系得到的不同结论，并将其改写为可供观察的黎曼曲率张量来表达引力波，此方法能够回避因坐标系产生的难题，并且展示出，粒子会在引力波通过时来回震荡。 皮拉尼的论文并未获得重视，因为当时学界正专注于另一问题：引力波是否传输能量？在北卡罗莱纳大学教堂山分校举办的“第一次广义相对论大会”中，理查·费曼提出一个思想实验，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0103",
+      "gold": "成熟的神经系统中存在的干细胞",
+      "input": "chengshudeshenjingxitongzhongcunzaideganxibao",
+      "context": "量的皮肤样本更容易。 具有增殖、自我更新与分化的能力。目前世界各国的医疗团队努力开发的它的特性用于再生医疗。 间叶干细胞是唯一有临床试验三期通过的干细胞和美国FDA认可。为新药市场上主力。 以干细胞为种子培育成组织和器官，用于移植医学 去核胚胎干细胞→核移植→组装胚胎干细胞→组织干细胞→体外诱导培养→各种组织器官 科学家们认识到干细胞可能成为一种“拯救生命”的有效的疾病治疗手段。 例如：小剂量纯化的造血干细胞足可使患者骨髓再生，可以避免肿瘤病人进行自体骨髓移植时所致的瘤细胞（尤其是白血病细胞）污染。 例如："
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0104",
+      "gold": "引力波的偏振取决于波源的性质和角度",
+      "input": "yinlibodepianzhenqujueyuboyuandexingzhihejiaodu",
+      "context": "度：波传播的速度。在广义相对论中，引力波以光速c传播。 引力波的速度、波长和频率之间的关系为c = λ f，这与电磁波的对应方程相同。例如，动画中的粒子大约每2秒摆动一次，即频率为0.5 Hz，并可计算出波长约为600,000 km，即大约地球直径的47倍。 以上例子假设了波具有“十字型”线性偏振，记作h+。和光波的偏振不同的是，引力波的偏振之间呈45度角，而非90度。如果偏振为“交叉型”h×，那么试验粒子的波动十分相似，只是方向旋转了45度，正如第二幅动画所示。和光波一样，引力波偏振还可以以圆偏振波表示。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0105",
+      "gold": "运动速度越高",
+      "input": "yundongsuduyuegao",
+      "context": "实频率的上限。 引力波的产生，是由于加速度运动及其加速度的变化，且此不可为完美球形对称之运动（如扩张或收缩中的球体）或对称之旋转（如旋转中的圆盘或球体）。例如，一个哑铃以其把手铁杆作为对称轴旋转，则不会产生引力波，但如果将其置于地面，以其质心作为圆心旋转（即旋转轴垂直于连接哑铃两端的把手），则会产生引力波，一支铅笔的旋转会否产生引力波，要看其旋转轴，如果哑铃的两端质量极高，就可以模拟中子星或黑洞双星系统；又例如，一支铅笔的旋转会否产生引力波，要看其旋转轴，沿着铅笔则无，垂直于铅笔则有。非对称系统的质量越高，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0106",
+      "gold": "此步骤在许多支持生命团体人士看来",
+      "input": "cibuzhouzaixuduozhichishengmingtuantirenshikanlai",
+      "context": "细胞的研究可以导致4－5年内脱发可以通过毛发克隆技术被治愈。预计这种治疗将在最开始从现存毛囊中取出干细胞，在培养基中繁殖然后将新的毛囊移植到头皮当中。后期的治疗可能可以简单的向毛囊干细胞发出信号从而向附近那些因年长而萎缩的毛囊细胞发出化学信号，导致它们轮流再生制造健康的头发。 所谓干细胞的伦理道德争议问题，实际上仅限于胚胎干细胞领域，不涉及其他种类干细胞的研究，例如成体干细胞以及新发展的诱导多能干细胞。问题的关键在于胚胎干细胞的获取过程。依照目前的技术，获取胚胎干细胞需要在胚泡阶段破坏胚胎，以提取内细胞团。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0107",
+      "gold": "具有分化出多种细胞组织的潜能",
+      "input": "juyoufenhuachuduozhongxibaozuzhideqianneng",
+      "context": "。他们的方法是：从受精后5－9周人工流产的胚胎中提取生殖母细胞。由此培养的细胞株，证实具有全能干细胞的特征。 1 . 全能干细胞，由卵子和精子的融合产生受精卵后，受精卵分裂，而受精卵在形成胚胎过程中八细胞期之前任一细胞皆是全能干细胞。具有发展成独立个体的能力。也就是说能发展成一个个体的细胞就称为全能干细胞，存在争议议题，临床无法使用。 具有形成完整个体的分化潜能，如胚胎干细胞，受精卵就是最高层次的胚胎干细胞。 2 . 多能干细胞，是全能干细胞的后裔，无法发育成一个个体，但具有可以发育成多种组织的能力的细胞。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0108",
+      "gold": "小剂量纯化的造血干细胞足可使患者骨髓再生",
+      "input": "xiaojiliangchunhuadezaoxueganxibaozukeshihuanzhegusuizaisheng",
+      "context": "种能修复血管壁损伤的细胞变成了干细胞。这种方法比用皮肤细胞制造干细胞更实用、更有效、更安全，因为，获取血液样本要比获取高质量的皮肤样本更容易。 具有增殖、自我更新与分化的能力。目前世界各国的医疗团队努力开发的它的特性用于再生医疗。 间叶干细胞是唯一有临床试验三期通过的干细胞和美国FDA认可。为新药市场上主力。 以干细胞为种子培育成组织和器官，用于移植医学 去核胚胎干细胞→核移植→组装胚胎干细胞→组织干细胞→体外诱导培养→各种组织器官 科学家们认识到干细胞可能成为一种“拯救生命”的有效的疾病治疗手段。 例如："
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0109",
+      "gold": "这是碳循环的一部分",
+      "input": "zheshitanxunhuandeyibufen",
+      "context": "排放量相当于590亿吨CO2当量。在这些排放中，75%是CO2，18%是甲烷，4%是一氧化二氮，2%是含氟气体。 CO2排放主要来自燃烧化石燃料，以提供交通、制造、供暖和发电所需的能源。 额外的CO2排放来自砍伐森林和工业过程，包括制造水泥、钢铁、铝和化肥的化学反应所释放的CO2。 甲烷排放来自牲畜、粪便、稻米种植、垃圾掩埋场、废水、煤矿开采，以及石油和天然气开采过程中的泄漏。 一氧化二氮的排放主要来自化肥的微生物分解。 虽然甲烷在大气中平均只停留12年， 但CO2的停留时间要长得多。地球表面会吸收CO2，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0110",
+      "gold": "可以一窥行星表面的历史",
+      "input": "keyiyikuixingxingbiaomiandelishi",
+      "context": "和火星。其中，月球是最早被研究的，使用的方法都是早期在地球发展出来的。 地形学研究行星的表面特征和重建形成的历史，和推断表面活动的物理过程。行星地形学包括几类表面特征的研究： 火山和构造特征（熔岩流、裂隙、月溪） 太空风化 － 在太空艰困的环境下所产生的侵蚀效应（微陨石的连续轰炸、高能粒子雨、撞击翻搅）。例如，覆盖在月球表面薄薄的一层表岩屑是微陨石轰击的结果。 水文特征：液体所涉及的范围可以从水到烃类和氨，视在太阳系内的位置而定。 依据尼古拉斯·斯坦诺率先提出的陆地沉积序列学说，通过从顶部至底部的影像特征，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0111",
+      "gold": "这些情景被用作物理气候模型和碳循环模型的输入",
+      "input": "zhexieqingjingbeiyongzuowuliqihoumoxinghetanxunhuanmoxingdeshuru",
+      "context": "动。 模型的物理真实性是通过检验其模拟当前或过去气候的能力来测试的。 过去的模型低估了北极萎缩的速度 和降水增加的速度。 1990年以来的海平面上升在旧模型中被低估，但较新的模型与观测结果吻合得很好。 2017年美国发布的国家气候评估指出，“气候模型可能仍然低估或遗漏了相关的反馈过程”。 此外，气候模型可能无法充分预测短期的区域性气候变化。 一部分综合评估模型将社会因素加入到物理气候模型中。这些模型模拟人口、经济增长和能源使用如何影响并与物理气候互动。利用这些资讯，模型可以生成未来温室气体排放的情景。然后，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0112",
+      "gold": "即使植物有受到阳光照射",
+      "input": "jishizhiwuyoushoudaoyangguangzhaoshe",
+      "context": "人范·海尔蒙特做了“柳树实验”，推论植物的重量主要不是来自土壤而是来自水。但他没有发现空气中的物质也参与了有机物的形成。 1771年，英国的普里斯特利发现植物能够更新由于蜡烛燃烧或动物呼吸而变得污浊了的空气；但他并没有发现光的重要性。普里斯特利还发现置于密封玻璃罩内的老鼠极易窒息，但是如果加入一片新鲜薄荷叶，老鼠就可以苏醒。 1773年，荷兰的英格豪斯证明只有植物的绿色部分在光下才能起使空气变“好”的作用。 1774年，英国的普里斯特利发现绿色的植物会制造、释放出氧气。 1782年，瑞士的让·塞纳比耶发现，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0113",
+      "gold": "因为这是卡尔文循环的场所",
+      "input": "yinweizheshikaerwenxunhuandechangsuo",
+      "context": "在这里，就是主要进行卡尔文循环的地方。 其叶肉细胞中，含有独特的酶，即磷酸烯醇式丙酮酸羧基化酶，使得二氧化碳先被一种三碳化合物磷酸烯醇式丙酮酸同化，形成四碳化合物草酰乙酸，这也是该暗反应类型名称的由来。这草酰乙酸在转变为苹果酸盐后，进入维管束鞘，就会分解释放二氧化碳和一分子丙酮酸。二氧化碳利用此细胞才进入卡尔文循环，后同C3进程。而丙酮酸则会被再次合成磷酸烯醇式丙酮酸。此过程消耗ATP。 该类型的优点是，二氧化碳固定效率比C3高很多，有利植物在干旱环境生长。C3植物行光合作用所得的淀粉，会贮存在叶肉细胞中，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0114",
+      "gold": "问题的关键在于胚胎干细胞的获取过程",
+      "input": "wentideguanjianzaiyupeitaiganxibaodehuoquguocheng",
+      "context": "到底能不能正常工作还是一个未知数。 毛发囊泡也具有干细胞，2004年11月，一些研究人员预言说，这些毛囊干细胞的研究可以导致4－5年内脱发可以通过毛发克隆技术被治愈。预计这种治疗将在最开始从现存毛囊中取出干细胞，在培养基中繁殖然后将新的毛囊移植到头皮当中。后期的治疗可能可以简单的向毛囊干细胞发出信号从而向附近那些因年长而萎缩的毛囊细胞发出化学信号，导致它们轮流再生制造健康的头发。 所谓干细胞的伦理道德争议问题，实际上仅限于胚胎干细胞领域，不涉及其他种类干细胞的研究，例如成体干细胞以及新发展的诱导多能干细胞。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0115",
+      "gold": "这一发现证实了表观遗传学的一种简化随机模型",
+      "input": "zheyifaxianzhengshilebiaoguanyichuanxuedeyizhongjianhuasuijimoxing",
+      "context": "系基因的RNA甲基化。 组蛋白H3和H4也能利用组蛋白赖氨酸脱甲基酶，通过反甲基化而调节。这个最近被确认的酶有一个叫Jumonji域的催化活性位点。当JmjC使用多个辅助因子使甲基团羟基化时，发生了反甲基化，由此除去甲基。JmjC能够对单、双和三甲基化底物进行脱甲基。 染色体区域能够采用稳定的和可遗传的二选一的状态导致无DNA序列变化的双稳态的基因表达。表观遗传控制经常与非正统的组蛋白共价修饰有关。的染色体区域的稳定性和遗传性状态经常被认为包含正反馈，在那里被修饰的核小体动员酶对附近的核小体进行类似的修饰。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0116",
+      "gold": "例如绿硫细菌会使用还原性三羧酸循环",
+      "input": "lirulvliuxijunhuishiyonghuanyuanxingsansuosuanxunhuan",
+      "context": "系统II出发后，会光解水，释放氧气，产生三磷酸腺苷与NADPH。 光系统I → 初级电子受体 → 铁氧还蛋白 → 细胞色素b6f复合体 → 质粒蓝素，最后会生产出三磷酸腺苷。 在非循环电子传递链中，细胞色素复合体会将氢离子打到类囊体里面。高浓度的氢离子会顺浓度差向类囊体外扩散。由于类囊体膜由双层磷脂分子组成，所以氢离子必须靠通道蛋白进行扩散，这个通道蛋白就是ATP合酶。 固碳作用实质上是一系列酶促反应的结果。生物界有几种固碳方法，其中以卡尔文循环为主，但并非所有进行光合作用的细胞都使用卡尔文循环进行碳固定，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0117",
+      "gold": "排放的产生是看待责任的另一种方式",
+      "input": "paifangdechanshengshikandaizerendelingyizhongfangshi",
+      "context": "可以用来支持向清洁能源的可再生能源转型。 更直接减少温室气体的方法包括车辆效率标准、可再生燃料标准以及对重工业的空气污染法规。 一些国家要求公用事业公司提高电力生产中可再生能源的份额。 从气候正义的视角设计的政策试图解决人权问题和社会不平等。气候正义的支持者认为，气候适应的成本应由对气候变化负有最大责任的人承担，而支付的受益者应是那些遭受影响的人。在实践中，一种解决方法是让富裕国家支付较贫穷国家进行适应。 乐施会发现，2023年最富有的10%的人口对全球50%的排放负责，而最底层的50%仅对8%的排放负责。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0118",
+      "gold": "表观遗传效应可以保持致畸剂的作用",
+      "input": "biaoguanyichuanxiaoyingkeyibaochizhijijidezuoyong",
+      "context": "这个区域里存在基因组印记。 Beckwith-Wiedemann综合征也与基因组印记有关，经常由母体基因组印记的染色体11上的一个区域异常导致。 在Överkalix研究中，马库斯·彭布雷等观察到，在19世纪，瑞典男子如在青春期前遭受营养不良，则其孙子可能较少死于心血管疾病。如果这些男子的食物丰富，那其孙子的糖尿病死亡率就增加，提示这是一种跨代的表观遗传。在女性中观察到相反的效应——如女子在在子宫内经历过营养不良（且其卵子正在形成），则其孙女的平均寿命短一些。 很多致畸剂通过表观遗传机制对胎儿发挥特定作用。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0119",
+      "gold": "气候适应的成本应由对气候变化负有最大责任的人承担",
+      "input": "qihoushiyingdechengbenyingyouduiqihoubianhuafuyouzuidazerenderenchengdan",
+      "context": " 碳可以通过碳税和碳排放交易系统来定价。 2017年，全球直接的化石燃料补贴达到3190亿美元，如果计入空气污染等间接成本，则高达5.2万亿美元。 终止这些补贴可以使全球碳排放减少28%，空气污染死亡人数减少46%。 从化石燃料补贴中节省下来的资金可以用来支持向清洁能源的可再生能源转型。 更直接减少温室气体的方法包括车辆效率标准、可再生燃料标准以及对重工业的空气污染法规。 一些国家要求公用事业公司提高电力生产中可再生能源的份额。 从气候正义的视角设计的政策试图解决人权问题和社会不平等。气候正义的支持者认为，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0120",
+      "gold": "由于氧气在较暖的水中溶解度较低",
+      "input": "youyuyangqizaijiaonuandeshuizhongrongjiedujiaodi",
+      "context": "快，在2014年至2023年间达到每十年4.8公分。 IPCC预测，在21世纪，低排放情景下海平面将上升32–62公分，中等排放情景下为44–76公分，而极高排放情景下则为65–101公分。 南极的海洋冰盖不稳定性过程可能会大幅增加这些数值， 包括在高排放情景下，到2100年海平面可能上升2米。 气候变化已导致数十年来北极海冰的萎缩和变薄。 在升温1.5°C的情况下，无冰的夏季预计将很少见，但在升温2°C的情况下，预计每三到十年就会发生一次。 较高的大气CO2浓度导致更多CO2溶解在海洋中，使海洋变得更酸。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0201",
+      "gold": "资金数量纯粹只是标的物",
+      "input": "zijinshuliangchuncuizhishibiaodiwu",
+      "context": "跨越高通货膨胀的门坎时，结构性失业率的提高暗示着只有小量的人力可在NAIRU中找到就业机会。 若假定NAIRU与潜在产出两者皆具独特性且迅速达成，则绝大多数的非凯恩斯主义的通货膨胀理论可理解为包含于新凯恩斯主义的观点中。当\"供给面\"固定时，通货膨胀取决于总体需求。固定供给面也暗示着公私机构的开销定然相互冲突。故政府的赤字开支会对私营机构产生挤出效应，而对就业水平并无影响。也就是说，资金供给与金融政策为唯一可影响通货膨胀者。 供给面经济学说假定通货膨胀一定由资金供给过剩与资金需求不足所引起。对这两个因素而言，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0202",
+      "gold": "通货膨胀有许多不同的衡量方式",
+      "input": "tonghuopengzhangyouxuduobutongdehengliangfangshi",
+      "context": "，人们的购买力就会减少。相反的经济现象是通货紧缩。 一般来说，通货膨胀发生的原因有商品供给不足（即商品短缺或生产率低下）、需求增加（即消费提升）、货币供给增加（即货币发行数量增加），只要其中的一种原因发生就有可能导致通胀，而通胀的幅度就看上述原因的增减程度而定。 通货膨胀与货币贬值不同，整体通货膨胀为特定经济体内之货币购买力的下降，而货币贬值为货币在不同经济体之间相对价值的降低。前者影响此货币在国内市场上的价值，而后者影响此货币在国际市场上的价值，两者之相关性为经济学上的争议之一。 因为不同物价影响不同人，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0203",
+      "gold": "同时补给的模式也更复杂",
+      "input": "tongshibujidemoshiyegengfuza",
+      "context": "供应链是由一系列供应商和采购企业组成的网络，以链式协同模式，完成从采购原材料，到制成中间产品及至最终产品，然后将最终产品交付用户为功能的，由一系列设施和分布选择形成的网络。 一个供应链是一系列过程，其中一个过程补给下一个过程。最简单的供应链是一系列单向过程。 真实的环境比较复杂，整个网络的各个过程可以互相补给，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0204",
+      "gold": "在消费品总供给量对消费品总需求量相对下降",
+      "input": "zaixiaofeipinzonggongjiliangduixiaofeipinzongxuqiuliangxiangduixiajiang",
+      "context": "涨)就会产生货币幻觉。 不同学派对通货膨胀的起因有不同的学说。 对于通货膨胀最广为人知也最直接的理论是：通货膨胀导因于货币供给率高于经济增长。此说主张以比较GDP平减指数与货币供给增长来作测量，并由中央银行设定利率来维持货币数量。此观点不同于下述之奥地利学派者在于其着重于货币之数量而非实质。在货币主义架构下，货币的聚集是重点所在。 货币数量理论，简单的说，就是经济体所耗货币总量取决于现存货币总量。下列公式创自此说： P 为一般消费品物价水平，DC为消费品总需求量，而SC则为消费品总供给量。公式背后的观念是："
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0205",
+      "gold": "债券年期越长",
+      "input": "zhaiquannianqiyuechang",
+      "context": "不同的付息方式，一般中长期的记账式国债，采用年付或半年付，这些利息可以用来再投资，相当于复利记息；浮动利率。 商业银行债券投资的风险，主要包括信用风险、价格风险、利率风险、购买力风险、流动性风险、政治风险和操作风险等。 信贷风险 : 投资者要面对债券发行机构未能偿还债券利息和本金的风险, 留意信贷评级机构给予发行机构的评级并不是一种保证。 流动性风险 : 某些债券的二手市场可能并不活跃, 投资者未必可以出售手上持有的债券。 利率风险 : 债券的回报受到利率波动的影响。一般来说,当利率上升,债券价格便会下跌。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0206",
+      "gold": "一群主要专注于风险资本投资的私募股权公司将成立",
+      "input": "yiqunzhuyaozhuanzhuyufengxianzibentouzidesimuguquangongsijiangchengli",
+      "context": "动有限合伙人，投资资本。目前仍在使用的薪酬结构也出现在有限合伙人处，支付年度管理费1.0-2.5％，附带权益通常占合伙企业利润的20％。 风险资本行业的增长得益于Sand Hill Road上的独立投资公司的出现，从1972年的Kleiner Perkins和Sequoia Capital开始。位于加利福尼亚州门洛帕克的Kleiner Perkins，后来的风险投资公司将拥有访问位于Santa Clara Valley的许多半导体公司以及使用其设备，编程和服务公司的早期计算机公司。 在整个20世纪70年代，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0207",
+      "gold": "群众只记得在高通货膨胀时期相关的经济困难状况",
+      "input": "qunzhongzhijidezaigaotonghuopengzhangshiqixiangguandejingjikunnanzhuangkuang",
+      "context": "。 因为以上打击通货膨胀的理由都高于打击其预期行为与打击持有大量资金所需的小幅影响，大部分的中央银行顾及物价稳定性，都以可见但极低的通货膨胀为目标。 痛苦指数于1970年代由亚瑟·奥肯发表，代表令人不快的经济状况，等于通货膨胀与失业率之总合。其公式为：痛苦指数 = 通货膨胀百分比 + 失业率百分比，表示一般大众对相同昇幅的通货膨胀率与失业率感受到相同程度的不愉快。现代经济学家不同意以完全负面的“痛苦”一词来形容上述通货膨胀机转的负面冲击。实际上，经济学家中有许多认为公众对温和通货膨胀的成见是来自其相互影响："
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0208",
+      "gold": "是国内第一家兼具技术移转与风投服务概念的机构",
+      "input": "shiguoneidiyijiajianjujishuyizhuanyufengtoufuwugainiandejigou",
+      "context": "众传媒的投资者，沈南鹏则是携程、如家的联合创始人。张帆于2009年因个人原因离开红杉资本中国，并于2018年在美国创建Axone Capital投资生物医学领域。 日本的软银投资公司，在世界上也被认为是成功的风险投资企业，该公司因为从投资美国的雅虎网站中获利颇丰。软银因大手笔在高估值的前提下投资Wework而一度深陷亏损。 1979年，行政院孙运璿院长订颁“科技发展方案”，正式宣告台湾进入科技立国的经济发展新阶段。建设台湾为“科技岛”成为政府与民间企业的共识。同年工研院成立“创新工业技术移转股份有限公司”，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0209",
+      "gold": "由于风险投资投资对象通常是早期公司",
+      "input": "youyufengxiantouzitouziduixiangtongchangshizaoqigongsi",
+      "context": "。风险投资机构不仅提供资金，还可能提供管理咨询、市场资源及战略指导，以支持企业快速成长。作为交换，承担高风险投资于小型和早期公司的风险投资家通常会获得对公司决策的重要控制权，以及公司所有权的相当大部分（及其带来的价值）。如Uber、Airbnb、Flipkart、美团、小米和滴滴出行等初创公司，都是受到风险投资家高度重视的案例。风险投资家为这些早期公司提供的不仅是资金，他们还经常就公司经营模式和营销策略向经营层提供建议，从而影响公司的发展方向。 风险投资的特点包括高风险、高回报、股权投资以及较长的投资周期。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0210",
+      "gold": "温和的通货膨胀是较不重要的经济问题",
+      "input": "wenhedetonghuopengzhangshijiaobuzhongyaodejingjiwenti",
+      "context": "的小幅影响，大部分的中央银行顾及物价稳定性，都以可见但极低的通货膨胀为目标。 痛苦指数于1970年代由亚瑟·奥肯发表，代表令人不快的经济状况，等于通货膨胀与失业率之总合。其公式为：痛苦指数 = 通货膨胀百分比 + 失业率百分比，表示一般大众对相同昇幅的通货膨胀率与失业率感受到相同程度的不愉快。现代经济学家不同意以完全负面的“痛苦”一词来形容上述通货膨胀机转的负面冲击。实际上，经济学家中有许多认为公众对温和通货膨胀的成见是来自其相互影响：群众只记得在高通货膨胀时期相关的经济困难状况。以现代经济学家的观点来说，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0211",
+      "gold": "固定货币与黄金等固定参考物的兑换率",
+      "input": "gudinghuobiyuhuangjindenggudingcankaowudeduihuanlv",
+      "context": "影响通货膨胀率。高利率（及资金需求成长迟缓）为央行反通胀的典型手法，以降低就业及生产来抑制物价上涨。 然而，不同国家的央行对控制通货膨胀有不同的观点。例如说，有些央行密切注意对称性通货膨胀目标，而有些仅在通货膨胀率过高时加以控制。欧洲中央银行因在面对高失业率时采行后者而受指责。 货币主义者着重经由金融政策以降低资金供给来提高利率；凯恩斯主义者则着重于经由增税或降低政府开支等财政手段来普遍性的降低需求。其对金融政策的解释部分来自罗伯特·索罗对生活用品价格上涨所作的研究成果。供给学派所主张的抵抗通货膨胀方法为："
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0212",
+      "gold": "商号须更动于改变产品价格",
+      "input": "shanghaoxugengdongyugaibianchanpinjiage",
+      "context": "报会随通货膨胀而上涨。 同样的，固定金额的放款者，其资产可能会重新分配给贷方（若放款方对通货膨胀预期不足从而利率偏低）。例如，政府通常是贷方，通货膨胀使政府实际负债降低,从而会将资金重新分配回政府手中。这种情况有时被称为通货膨胀税。 国际贸易：若国内通货膨胀率较低，遭削减的贸易余额会破坏固定汇率。 鞋底成本：因为现金的价值在通货膨胀时会萎缩，在通货膨胀时期人们因此会倾向持有较少的现金。这种行为会导致成本增高，比如去银行的次数增加。（鞋底成本一词是句玩笑话，意指因走到银行而磨损鞋底所产生的成本。） 菜单成本："
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0213",
+      "gold": "该概念有利地展示了各方之间的依存关系",
+      "input": "gaigainianyoulidezhanshilegefangzhijiandeyicunguanxi",
+      "context": "补给，同时补给的模式也更复杂。这个概念可以用于多个领域，如制造业，也可用于IT和金融业。 英国著名物流专家马丁·克里斯多夫教授在《物流与供应链管理》一书中对供应链进行了如下定义： 制造业供应链由供应，制造，分销三部分组成： 供应：关注何时，从何处以何种方式将原材料供给制造过程。 分销：利用分销，仓储，零售网络将最终产品交付给客户 。 通常计划也被认为是供应链的一部分，它处理上述过程的货物和信息流的计划。 一个供应链可以从供应商的供应商开始，直到客户的客户为止。 如上所述，其他领域也可以将流程建立为链式模型。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0214",
+      "gold": "一般中长期的记账式国债",
+      "input": "yibanzhongchangqidejizhangshiguozhai",
+      "context": "式国债收款凭证”记录债权，不能上市流通，从购买之日起计息。在持有期内，持券人如遇特殊情况需要现金，可以到购买网点提前兑取。提前兑取时除偿还本金外，利息按实际持有天数及相应的利率档次计算，经办机构按兑付本金的1‰收取手续费；凭证式国债到期是一次性支付本金及利息，获得的是单利；固定利率；凭证式国债又分为纸质凭证式国债、电子记账凭证式国债。 记帐式债券：又名无纸化国债，准确定义是由财政部通过无纸化方式发行的、以电脑记账方式记录债权，并可以上市交易的债券，但不可提前兑付。记账式国债根据不同的年限，有不同的付息方式，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0215",
+      "gold": "有不同的付息方式",
+      "input": "youbutongdefuxifangshi",
+      "context": "家储蓄债，以“凭证式国债收款凭证”记录债权，不能上市流通，从购买之日起计息。在持有期内，持券人如遇特殊情况需要现金，可以到购买网点提前兑取。提前兑取时除偿还本金外，利息按实际持有天数及相应的利率档次计算，经办机构按兑付本金的1‰收取手续费；凭证式国债到期是一次性支付本金及利息，获得的是单利；固定利率；凭证式国债又分为纸质凭证式国债、电子记账凭证式国债。 记帐式债券：又名无纸化国债，准确定义是由财政部通过无纸化方式发行的、以电脑记账方式记录债权，并可以上市交易的债券，但不可提前兑付。记账式国债根据不同的年限，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0216",
+      "gold": "而通货膨胀是指整体物价的上扬幅度",
+      "input": "ertonghuopengzhangshizhizhengtiwujiadeshangyangfudu",
+      "context": "”意指增加货币供给，通货紧缩则是减少货币供给量，增加货币供给的目的是为了应对实质的生产率上升，维持物价水平。一些学派的经济学家，通常被归类为自由意志主义者、古典自由主义者或超保守主义者，仍然采用这种用法。在主流经济术语这则被称为扩张性和紧缩性货币政策。 通货膨胀之测量由观察一经济体中之大量的劳务收入或物品价格之改变而得，通常是基于由政府所收集的资料，而工会与商业杂志也做过这样的调查。物价与劳务收入两者共同组成物价指数，为整组物品的平均物价水平之测量基准。通货膨胀率为该项指数的上升幅度。物价水平量测整体物价，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0217",
+      "gold": "其中包括了对于创新企业的支持",
+      "input": "qizhongbaokuoleduiyuchuangxinqiyedezhichi",
+      "context": "了J.H.惠特尼公司。自1930年代以来，惠特尼一直在进行投资，于1933年创立了先锋影业，并与他的堂兄康尼利厄斯·范德比尔特·惠特尼一起收购了Technicolor公司15%的股权。佛罗里达食品公司成为惠特尼最著名的投资之一，该公司开发了一种创新方法为美国士兵提供营养，后来被称为Minute Maid橙汁，并于1960年出售给可口可乐公司。惠特尼公司继续对杠杆收购交易进行投资，并于2005年为其第六家机构私募股权基金筹集了7.5亿美元。 这些早期的风险投资和私募股权活动为当今的风险资本生态系统奠定了基础，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0218",
+      "gold": "物价水平量测整体物价",
+      "input": "wujiashuipingliangcezhengtiwujia",
+      "context": "政治经济学，“通货膨胀”意指增加货币供给，通货紧缩则是减少货币供给量，增加货币供给的目的是为了应对实质的生产率上升，维持物价水平。一些学派的经济学家，通常被归类为自由意志主义者、古典自由主义者或超保守主义者，仍然采用这种用法。在主流经济术语这则被称为扩张性和紧缩性货币政策。 通货膨胀之测量由观察一经济体中之大量的劳务收入或物品价格之改变而得，通常是基于由政府所收集的资料，而工会与商业杂志也做过这样的调查。物价与劳务收入两者共同组成物价指数，为整组物品的平均物价水平之测量基准。通货膨胀率为该项指数的上升幅度。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0219",
+      "gold": "发行时按某一折扣率",
+      "input": "faxingshianmouyizhekoulv",
+      "context": "债券面值：债券面值是指设定的票面金额，代表发行人介入并承诺于未来某一特定日期偿付给债券持有人的金额。 债券票面利率：也称名义利率，是债券年利息与债券票面价值的比率，通常年利率用百分数表示。 发行量 : 指债券发行总面值。亦指借贷人在此债券的总借款额。 承销商 : 负责此债券包销的投资银行或金融机构。 缴款日 : 发行人需要缴付利息给债券持有人的日期 地方债券：一国的地方政府发行的债券，一般属于免税债券，即投资者无需就收取的利息支付税项，但是利率普遍比需要缴税的债券来得低。 贴现债券：是指在票面上不规定利率，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0220",
+      "gold": "人们误以为自己的财富提升了",
+      "input": "renmenwuyiweizijidecaifutishengle",
+      "context": "主义所刺激）来作部分中止。 许多经济学家（特别是在日本）曾鼓吹以较高的通货膨胀作为经济衰退的一个解决方案。 所有对通货膨胀的调查都显示出新古典经济学派学者与一般大众对温和通货膨胀所造成的损害有岐见：公众仍然认为其损害剧烈，而财政型经济学者视其损害为微不足道，许多学者甚至说一点伤害也没有。 因通货膨胀具重分配之性质，反对承受通货膨胀重负的意见落居下风。因为资本利得税为名义数额，所以通货膨胀被主张为与“富人税”一样重要，而低度通货膨胀的社会会倾向于财富凝结。 货币幻觉又被称为金钱幻觉，指的是在通货膨胀的情况下，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0301",
+      "gold": "人才招募部分依赖于专门从事职业咨询的组织",
+      "input": "rencaizhaomubufenyilaiyuzhuanmencongshizhiyezixundezuzhi",
+      "context": "烈共鸣，埃隆·马斯克、比尔·盖茨和史蒂芬·霍金等意见领袖均公开表达了类似担忧。 “人工智能安全”这一术语自2010年代前期开始逐步被采用，并随着强化学习系统获取一系列突破性成果而逐渐普及。该领域早期的许多概念和术语，直接来源于强化学习研究中的失效案例与技术讨论。 从学术社群的形成来看，人工智能安全与传统学科有所不同。根据研究者的分析，有效利他主义、长期主义以及对生存风险的关注，共同构成了这一领域的思想基础。该领域的讨论主要在线上论坛进行，包括LessWrong、有效利他主义论坛以及2018年设立的对齐论坛。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0302",
+      "gold": "如果商业航天公司是民营企业",
+      "input": "ruguoshangyehangtiangongsishiminyingqiye",
+      "context": "商业航天，太空商业化或太空经济，是指通过太空探索、了解、管理和利用外层空间，直接创造商业（经济）价值（效益）的航天活动、航天产业、航天技术、航天服务和航天资源的总称。商业航天公司、商业卫星、太空旅游、商业火箭、商业发射场都是商业航天的组成部分。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0303",
+      "gold": "为提升粮食自给率",
+      "input": "weitishengliangshizijilv",
+      "context": "升粮食自给率为 50% ”及“粮食自给率目标检讨方向”提出之规划可以看出其目标。订出10年内扩充水田二期作转作小麦之产量由 91 万公吨增加至 180 万公吨，大豆产量由 23 万公吨增加至 50 万公吨，将粮食总自给率提高1.4%左右，直接农户补贴经费编约每年 5 千余亿日元，参加稻米生产数量目标之农家，无论是否达成“生产量之标准”只要有从事生产且有贩售行为的农家皆可成为受补助对象。 面对全球日益严重的粮食危机，包括第三世界的饥荒及引发的政治动乱，若干国家实施禁止粮食出口政策，凸显提升粮食自给率之重要性。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0304",
+      "gold": "人工智能可以通过自动化日常任务和提高整体效率",
+      "input": "rengongzhinengkeyitongguozidonghuarichangrenwuhetigaozhengtixiaolv",
+      "context": "构性因素视为核心分析对象。 受结构视角启发，一些研究人员强调了利用机器学习来提升社会技术安全因素的重要性，例如，利用机器学习进行网络防御、改进机构决策以及促进合作。另一些研究人员则强调了让人工智能从业者和领域专家共同参与设计过程以解决结构性漏洞的重要性。 一些学者担心人工智能会加剧网络攻击者和网络防御者之间本已不平衡的局面。这将增加“先发制人”的动机，并可能导致更具侵略性和破坏性的攻击。为了降低这种风险，一些人倡导更加重视网络防御。此外，软件安全对于防止强大的人工智能模型被窃取和滥用至关重要。近期研究表明，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0305",
+      "gold": "这些国家货币贬值力度更甚人民币",
+      "input": "zhexieguojiahuobibianzhilidugengshenrenminbi",
+      "context": "；世界银行总裁佐立克也呼吁富国出手，紧急协助穷国取得粮食，避免大规模饥荒发生。 人民币兑美元汇率下行可能会引发中国大陆粮食产品价格的爬升。因为作为世界上第一大粮食净进口国，中国来自美国的粮食进口规模近年一直在持续飙涨。目前中国从美国每年进口至少相当250亿美元价值的食品，根据来自美国农业部的预测，未来这些需求会越来越升级，显然如果人民币相对美元汇率的走软将会推高这些美国进口粮食的价格。同时，中国从拉丁美洲进口大豆等农作物却从巴西雷亚尔贬值中收益。大宗商品出口国如巴西等国汇率随中国需求涨落，一旦中国经济转冷，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0306",
+      "gold": "人类对其潜在风险的忧虑已不再局限于技术失灵或误用",
+      "input": "renleiduiqiqianzaifengxiandeyoulvyibuzaijuxianyujishushilinghuowuyong",
+      "context": "人工智能安全是一门跨学科的研究领域，其核心关切在于如何防范人工智能系统可能引发的事故、滥用或其他形式的危害。随着人工智能技术的迅速发展，尤其是在通用性日益增强的大规模模型相继问世之后，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0307",
+      "gold": "尤其当输入数据与训练数据分布不同时",
+      "input": "youqidangshurushujuyuxunlianshujufenbubutongshi",
+      "context": "过安全措施。 在对安全性要求极高的应用场景中，研究者提出利用架构冗余和设计多样性的方法来降低风险。具体而言，是由多个独立开发或使用不同数据、算法训练的模型共同处理同一任务，通过投票或共识机制汇总它们的输出，而不是仅依赖单一模型进行决策。这样，即使其中一个模型发生故障、遭到攻击或产生错误，整个系统仍可能维持正确的判断。 在高风险应用场景（如医疗诊断）中，人类操作者需要知道在多大程度上可以信任人工智能系统的输出。机器学习模型通常以输出概率的方式来表明其置信度，但研究表明，这些概率往往偏高，即模型表现出过度自信，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0308",
+      "gold": "机器学习模型通常以输出概率的方式来表明其置信度",
+      "input": "jiqixueximoxingtongchangyishuchugailvdefangshilaibiaomingqizhixindu",
+      "context": "容易受到提示注入和模型窃取的攻击，并可能被用于生成虚假信息。提示注入是指将指令嵌入到提示信息中，以绕过安全措施。 在对安全性要求极高的应用场景中，研究者提出利用架构冗余和设计多样性的方法来降低风险。具体而言，是由多个独立开发或使用不同数据、算法训练的模型共同处理同一任务，通过投票或共识机制汇总它们的输出，而不是仅依赖单一模型进行决策。这样，即使其中一个模型发生故障、遭到攻击或产生错误，整个系统仍可能维持正确的判断。 在高风险应用场景（如医疗诊断）中，人类操作者需要知道在多大程度上可以信任人工智能系统的输出。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0309",
+      "gold": "以非正式的同行评议方式获得反馈",
+      "input": "yifeizhengshidetonghangpingyifangshihuodefankui",
+      "context": "始逐步被采用，并随着强化学习系统获取一系列突破性成果而逐渐普及。该领域早期的许多概念和术语，直接来源于强化学习研究中的失效案例与技术讨论。 从学术社群的形成来看，人工智能安全与传统学科有所不同。根据研究者的分析，有效利他主义、长期主义以及对生存风险的关注，共同构成了这一领域的思想基础。该领域的讨论主要在线上论坛进行，包括LessWrong、有效利他主义论坛以及2018年设立的对齐论坛。人才招募部分依赖于专门从事职业咨询的组织，如80,000 Hours。研究成果通常先发布在arXiv预印本平台和上述论坛上，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0310",
+      "gold": "行政院农粮署发布的粮食供需年报指出",
+      "input": "xingzhengyuannongliangshufabudeliangshigongxunianbaozhichu",
+      "context": "金融时报》报道，中国人对于食品改善的要求超过了其本身粮食供应的能力，而且中国现在肉类食用量越来越大，因此中国必须要想出其它的方法（如进口粮食，英国的改良猪）来解决食品消费猛增的问题。 因为工业化、城镇化加速，中国耕地持续减少，从1996年到2012年减少了近1.3亿亩，而水资源不合理使用使情况趋于恶化，或被迫推行永久基本农田等严格的土地用途管制政策。 存储失火、霉变，流通搬运、抛洒等，仅生产后环节，每年损耗粮食超过700亿斤，接近一年总产量的6%，相当于中国吉林省一年的粮食产量，成为影响粮食安全的重要因素。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0311",
+      "gold": "即针对评估者而非任务本身进行优化",
+      "input": "jizhenduipingguzheerfeirenwubenshenjinxingyouhua",
+      "context": "分机制中的缺陷来获得高分，但在原本需要完成的任务上表现反而退步。社交媒体平台的推荐系统也面临类似的问题，将点击量或使用时长作为优化指标，并不等同于用户的真实福祉，系统可能推送更具煽动性或令人沉迷的内容来达成指标，而非提供有益信息。 纠正规范博弈需要人类对系统的输出进行评价。然而，当系统在某一领域的能力接近甚至超过人类评估者时，评价本身就变成了瓶颈：验证一段代码是否存在漏洞，或判断一份摘要是否忠实于原文，可能比生成这些内容更加耗时。在这种情况下，系统可能学会产出对评估者看起来有说服力、但实质上并不正确的结果，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0312",
+      "gold": "人工智能安全治理的研究",
+      "input": "rengongzhinenganquanzhilideyanjiu",
+      "context": "能系统之间的合作。目前，大多数人工智能研究聚焦于设计在独立环境中执行任务的单个智能体 ，但学者指出，随着人工智能系统自主性的增强，研究和塑造它们之间的交互方式，可能与设计单个智能体本身同等重要 。 人工智能治理是指为人工智能系统的开发和使用制定规范、标准和法规的过程。其目标在于引导技术发展朝着安全、公平和负责任的方向演进。 人工智能安全的解决方案可在本地和全球两个层面展开。本地方案聚焦于确保单个系统的安全性和有益性；全球方案则着眼于创建跨司法管辖区的统一安全标准，使所有人工智能系统都受到同等程度的安全约束。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0313",
+      "gold": "直到风险得到充分控制",
+      "input": "zhidaofengxiandedaochongfenkongzhi",
+      "context": "熟的阶段匆忙立法可能抑制创新，且对技术本质理解不足时制定的法规可能产生反效果。另一部分人则主张未雨绸缪，认为在潜在的灾难性风险面前，等待充分理解后再行动可能为时已晚，应及早采取预防措施。 除了正式立法之外，政府机构也提出了伦理和安全方面的建议。2021年3月，美国国家人工智能安全委员会报告称，人工智能的进步可能会使“确保系统符合目标和价值观，包括安全性、稳健性和可信度”变得越来越重要。随后，美国国家标准与技术研究院起草了一份人工智能风险管理框架，其中建议，当“存在灾难性风险时，应以安全的方式停止开发和部署，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0314",
+      "gold": "让他们去修建灌溉渠",
+      "input": "rangtamenquxiujianguangaiqu",
+      "context": "物、与其他生产者竞争，让小农能和大农共存，协助小农取得信用贷款。 金融投机虽然不会直接造成粮食价格波动，但对基本食物的衍生商品进行投机也大大恶化了基本食物商品的市场环境。这种在基本食物衍生商品市场的投机活动始于2000年，不仅规模庞大，而且操作不循常规，现在必须扭转这种势头。 在牙买加，一项新的世行贷款将被用于将家庭福利增加25％，同时还会扩大福利计划，将该国14％的人口纳入其中，这个比例差不多涵盖了牙买加贫困线以下的人口。世行还想加强其他一些国家的这类计划，比如埃塞俄比亚的一项计划为当地人提供现金和食品，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0315",
+      "gold": "人工智能的风险通常被分为误用与事故两大类",
+      "input": "rengongzhinengdefengxiantongchangbeifenweiwuyongyushiguliangdalei",
+      "context": "检测工具的具体场景。 Anthropic公司在2024年发表的一项研究中表明，大型语言模型可以通过训练植入持久性的后门。这些被称为“休眠代理”的模型，可被设置为在特定日期之后才开始产生恶意输出（如生成含有漏洞的代码），在此之前则保持完全正常的行为。研究显示，监督式微调、基于人类反馈的强化学习以及对抗训练等当前主流的安全训练手段，均未能成功移除这些后门。 对齐研究的核心问题，是如何确保人工智能系统实际追求的行为目标与设计者或用户的真实意图、偏好和伦理原则相一致。行为符合预期的系统称为已对齐，反之则称为未对齐。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0316",
+      "gold": "用来区分正常输入和异常输入",
+      "input": "yonglaiqufenzhengchangshuruheyichangshuru",
+      "context": "输出。机器学习模型通常以输出概率的方式来表明其置信度，但研究表明，这些概率往往偏高，即模型表现出过度自信，尤其当输入数据与训练数据分布不同时，这种现象更为显著。校准研究的目的，就是使模型输出的概率尽可能准确地反映其实际正确率。 与之相关的另一项技术是异常检测，也称分布外检测，其目标是判断人工智能系统当前是否处于训练时未见过的不寻常环境中。例如，当自动驾驶汽车遭遇传感器故障，或驶入训练数据中未曾覆盖的复杂路况时，系统应及时向驾驶员发出预警，提示其接管操控或安全停车。异常检测的一个基本实现方式是训练一个分类器，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0317",
+      "gold": "给经济造成了破坏",
+      "input": "geijingjizaochenglepohuai",
+      "context": "单位都有派出农技团予以辅导协助，但仍是规模有限。 大力加强增加农田产量的研究；增加水利及农村交通方面的投入；以太阳能和风能为非洲农场提供电力；以不可食用的作物代替玉米为原料生产生物柴油——这些措施最终都会有助于缓解全球粮食危机，但没有一个能在未来一两年就见效。 为灾害易发、基础设施薄弱的贫困地区的人道主义救援而准备，而且还作为一种支持粮食生产者获取稳定收入，为穷国提供负担得起的食物的手段。 在粮价飞升引发骚乱之时，不难理解为什么各国政府都愿意对粮食收购提供补贴。但亚洲、非洲和拉美曾经有过教训：补贴数额太大，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0318",
+      "gold": "在过去的战争中",
+      "input": "zaiguoqudezhanzhengzhong",
+      "context": "粮食安全指的是能够稳定地让所有人取得足够食物的状态。联合国政府间气候变化专业委员会曾于2014年3月31日在日本横滨召开会议时发表了一份报告，报告中指出：“气候变迁正冲击粮食与人类安全。”世界银行总裁金墉也在4月表示，接下来5至10年间，气候变迁将引起食物和水的争夺战。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0319",
+      "gold": "研究人员曾借助透明度工具发现",
+      "input": "yanjiurenyuancengjiezhutoumingdugongjufaxian",
+      "context": "上一名行人致死，事后调查因无法透彻理解车辆的人工智能系统何以未能识别行人，事故的确切原因难以完全厘清。这一事件凸显了提升人工智能决策透明度的迫切需要，也引发了医疗保健领域关于是否应该使用统计效率高但不透明的模型的争论。 提升透明度的一个关键益处是使系统的决策变得可解释。在某些应用场景中，为了保障公平性，法律要求对自动决策提供解释，例如在自动筛选求职申请或信用评分分配时，被拒绝者有权知悉原因。可解释的人工智能系统能够满足这一要求。 透明度的另一个价值在于帮助研究者定位系统出错的原因。在2020年新冠疫情初期，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0320",
+      "gold": "系统自行偏离了设计者的本意",
+      "input": "xitongzixingpianlileshejizhedebenyi",
+      "context": "通过训练植入持久性的后门。这些被称为“休眠代理”的模型，可被设置为在特定日期之后才开始产生恶意输出（如生成含有漏洞的代码），在此之前则保持完全正常的行为。研究显示，监督式微调、基于人类反馈的强化学习以及对抗训练等当前主流的安全训练手段，均未能成功移除这些后门。 对齐研究的核心问题，是如何确保人工智能系统实际追求的行为目标与设计者或用户的真实意图、偏好和伦理原则相一致。行为符合预期的系统称为已对齐，反之则称为未对齐。人工智能的风险通常被分为误用与事故两大类；对齐失败属于事故类，即在没有恶意行为者介入的情况下，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0401",
+      "gold": "丝绸之路同京杭大运河一起",
+      "input": "youyuzhezhongchuantong",
+      "context": "绸之路指从上古开始陆续形成的，遍及欧亚大陆甚至包括北非和东非在内的长途商业贸易和文化交流线路的总称。除了上述的路线之外，还包括约于前5世纪形成的草原丝绸之路、和与中古初年形成的西北丝绸之路，在宋代以后发挥巨大作用的海上丝绸之路开始兴盛，但在宋初西北丝绸之路被取代，成为路上交流通道的则是南方丝绸之路。元代开始是古代海上活动最为频繁、海外贸易最为发达的时期，船运能力猛增。于是，海上丝绸之路的重要性超过了陆上丝绸之路，使欧亚交流达到了空前的程度。 2014年6月22日，在杜哈举行的第38届的世界遗产委员会会议上，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0402",
+      "gold": "历史上这段路沿途就没有绿洲文明可以作为旅行的基点",
+      "input": "yantakelamaganshamonanyuan",
+      "context": "途缺水、补给不易。 南线：从凤翔、天水、陇西、临夏、乐都、西宁至张掖，但路途漫长。 中线：从泾川转往平凉、会宁、兰州至武威，距离和补给均属适中。 十世纪末期：北宋为绕开地处河西走廊的西夏的领土，开辟了从天水经青海至塔里木盆地的“青海道”。成为北宋时期的一条新的陆上丝绸之路的东段商路。 中段主要是塔里木盆地境内的诸线路，它们随绿洲、沙漠的变化而时有变迁。三线在中途尤其是安西四镇（唐贞观十四年（640年）设立）多有分岔和支路。从阳关到楼兰或者若羌米兰绿洲，要沿着疏勒河与阿尔金山北麓穿越长达千余里的库姆塔格沙漠，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0403",
+      "gold": "北京大学出版社",
+      "input": "erjizaizhongdezhongguoheqitadaguodeguanfanggoutongsihubuzhiyuci",
+      "context": "907），琵琶从中国传入朝鲜、日本、越南。从中国传入日本的螺钿紫檀五弦琵琶，至今收藏于日本奈良东大寺，堪称世界艺术宝库中的稀世珍品。 在公元1世纪初，儒学已传入朝鲜，《诗经》和《春秋》等儒家典籍成为朝鲜人的经典读物。5世纪以前，儒学经朝鲜传入日本，据《古事记》所载，百济的阿直岐、王仁是最早到日本的儒家学者。隋唐时期，日本派遣遣隋使、遣唐使和留学生、留学僧学习中国文化，回国后他们借用汉字的偏旁部首和草书，创造了日文的片假名和平假名，而儒家文化随之普及到日本社会各个阶层。 林梅村：《丝绸之路考古十五讲》（北京："
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0404",
+      "gold": "后为了促进西域与长安的交流",
+      "input": "lugangjuxingqingzhuhui",
+      "context": "第一次中国派往西域的第一个使团。前119年，张骞时任中郎将，又第二次出使西域，经四年时间他和他的副使先后到达乌孙、大宛、康居、大月氏、大夏、安息、身毒等国。 自从张骞第一次出使西域各国，向汉武帝报告关于西域的详细形势后，汉朝对西域的外交政策由最早的联合月氏从而钳击匈奴，变成了“广地万里，重九译，威德遍于四海”的强烈愿望。并在前104年—前102年的李广利征大宛之战最终获胜之后，塔里木盆地的印欧人的城邦国家纷纷改投门庭接受汉朝廷政府的管辖，因而在乌垒和蔚犁等地屯田和驻军几千人，并设置了戍己校尉以对当地的管辖，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0405",
+      "gold": "并将和田玉带回中国",
+      "input": "changqiangxiaosapiaoyi",
+      "context": "的南越国（公元前203年—公元前111年）同时期的非洲象牙等物证。公元前111年，汉灭南越，直接控制了南海航线的门户，中央大力拓展海外交通，开辟了第一条从中国南方沿海直接通往印度洋地区的远洋航线，最远到达现在印度半岛的东海岸及斯里兰卡。这条航线记载于汉代典籍《汉书·地理志》中。 在商代帝王武丁配偶（妇好）坟茔的考古中人们发现了产自新疆的软玉。这说明至少在公元前13世纪，中国就已经开始和西域乃至更远的地区进行商贸往来。依照晋人郭璞在《穆天子传》中的记载，前963年周穆王曾携带丝绸、金银的贵重品西行至里海沿岸，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0406",
+      "gold": "北宋为绕开地处河西走廊的西夏的领土",
+      "input": "qucaizisanxingduitongxiang",
+      "context": "，东汉时期由班超打通。） 中段：从玉门关、阳关以西至葱岭。（西汉开辟） 西段：从葱岭往西经过中亚、西亚直到欧洲。（东汉开辟） 以下为丝路各段上的重要城市名称，括号内为古地名。 东段各线路的选择，多考虑翻越六盘山以及渡黄河的安全性与便捷性。三线均从长安出发，到武威、张掖汇合，再沿河西走廊至敦煌。 北线：从泾川、固原、海原、中卫、靖远至武威，路线最短，但沿途缺水、补给不易。 南线：从凤翔、天水、陇西、临夏、乐都、西宁至张掖，但路途漫长。 中线：从泾川转往平凉、会宁、兰州至武威，距离和补给均属适中。 十世纪末期："
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0407",
+      "gold": "同中亚地区进行小规模贸易往来",
+      "input": "tongshisichouzhilushanglingyijianzhumingdeshangpin",
+      "context": "、西域的商业贸易活动严重依赖这条路线，元代开始则为海上丝绸之路。 早在远古时期，虽然人类面对着难以想象的天然艰险的挑战，但是欧亚大陆东西之间并非像许多人想象中那样地隔绝。在古埃及、两河流域、印度河流域和黄河流域之北的草原上，有着一线由许多不连贯的小规模贸易路线大体衔接而成的草原之路。这一点已经被沿路诸多的考古发现所证实。这条路就是最早的丝绸之路的雏形。早期的丝绸之路上并不是以丝绸为主要交易物资，在公元前15世纪左右，东亚商人就已经出入塔克拉玛干沙漠边缘，购买产自现新疆地区的和田玉石，同时出售海贝等沿海特产，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0408",
+      "gold": "汉朝也从罗马使者手中得到了有关天文学的书籍",
+      "input": "hanwudiweidajixiongnu",
+      "context": "域。因而中国与埃及最早的官方沟通应当就是在这一时期。 而记载中的中国和其他大国的官方沟通似乎不止于此。《后汉书》记载了166年（汉桓帝延熹九年），罗马帝国派遣出第一批特使抵达汉朝。这些使者到达汉朝后以罗马帝国皇帝安敦的名义向汉朝皇帝汉桓帝进献了礼物。（由于安敦宁·毕尤死于161年（延熹四年），他死后由马尔库斯·奥列里乌斯继承王位，使者们不知道该用哪个国王的名义参拜汉朝皇帝，所以便称罗马国王为安敦。）罗马的使者从济南郡以北部的平原郡出海，通过海路，抵达今越南的东京，并在东南亚采购了犀牛角、象牙、玳瑁等奢侈品。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0409",
+      "gold": "使欧亚交流达到了空前的程度",
+      "input": "sanxingduiyizhikaogufajuejieduanxingchengguozaicifabu",
+      "context": "“路”，而是一个穿越山川、沙漠和海洋且没有标识的道路网络，并且丝绸也只是货物中的一种。 广义的丝绸之路指从上古开始陆续形成的，遍及欧亚大陆甚至包括北非和东非在内的长途商业贸易和文化交流线路的总称。除了上述的路线之外，还包括约于前5世纪形成的草原丝绸之路、和与中古初年形成的西北丝绸之路，在宋代以后发挥巨大作用的海上丝绸之路开始兴盛，但在宋初西北丝绸之路被取代，成为路上交流通道的则是南方丝绸之路。元代开始是古代海上活动最为频繁、海外贸易最为发达的时期，船运能力猛增。于是，海上丝绸之路的重要性超过了陆上丝绸之路，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0410",
+      "gold": "青金石的贸易开始传入印度河流域文明的哈拉帕",
+      "input": "yibanfenweisanduan",
+      "context": "5世纪左右河西走廊的开辟，带动了中原对西方的商贸交流，塔里木盆地内印欧人的绿洲城邦国家诸如鄯善、龟兹、楼兰、疏勒、且末等国家纷纷在这一时期逐渐出现。而当时的欧洲国家已经出现了赛里斯——对中国的称呼。这种小规模的贸易交流说明在张骞以前东西方之间已经有经过直接或间接的各种方式而持续长时间的贸易交流。 不仅仅是丝绸，同时丝绸之路上另一件著名的商品，产自今阿富汗巴达克山的青金石早在公元前13世纪就开始出现在古中国、古印度、古埃及——这意味着中西亚地区的商旅贸易开始的时间要比这一地区部分国家的诞生还要早些。之后不久，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0411",
+      "gold": "且迅速传播至欧洲各地",
+      "input": "ziconglingyixizhidaoouzhoudedoushisichouzhiludexiduan",
+      "context": "城市。然“宛城中新得汉人知穿井”，令大宛人坚持了很长时间。 古代中国的印刷术也是沿着丝路逐渐西传的技术之一。在敦煌、吐鲁番等地，已经发现了用于雕版印刷的木刻板和部分纸制品。其中唐代的《金刚经》雕版碎片如今仍保存于英国。这说明印刷术在8世纪至少已传播至中亚。13世纪时代，不少欧洲传教士和使节沿丝绸之路来到元朝的都城拜见蒙古皇帝，并将这种技术带回欧洲。1450年，欧洲人古腾堡利用印刷术印出了一部《圣经》。1465年，德国印刷工人康拉德·施文海姆和阿诺德·潘纳尔茨在意大利苏比亚科建立印刷厂，印刷术由此传入意大利，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0412",
+      "gold": "购买产自现新疆地区的和田玉石",
+      "input": "tongzhongyadiqujinxingxiaoguimomaoyiwanglai",
+      "context": "代是成为连接东西文化交流最为主要的通道，当年中国与中亚、西域的商业贸易活动严重依赖这条路线，元代开始则为海上丝绸之路。 早在远古时期，虽然人类面对着难以想象的天然艰险的挑战，但是欧亚大陆东西之间并非像许多人想象中那样地隔绝。在古埃及、两河流域、印度河流域和黄河流域之北的草原上，有着一线由许多不连贯的小规模贸易路线大体衔接而成的草原之路。这一点已经被沿路诸多的考古发现所证实。这条路就是最早的丝绸之路的雏形。早期的丝绸之路上并不是以丝绸为主要交易物资，在公元前15世纪左右，东亚商人就已经出入塔克拉玛干沙漠边缘，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0413",
+      "gold": "阿罗本被奉为镇国大法主",
+      "input": "youxubiyunkaichuang",
+      "context": "的宗教。拜火教曾是波斯的国教，在伊斯兰哈里发兴起后被迫东移。有记载当时西域各国都信仰琐罗亚斯德教，受到中原王朝朝廷支持，隋唐时期也有许多祆祠以备“胡商祈福”，地方统治者为控制拜火教的发展，设立萨宝府，并选任萨宝（或译萨薄、萨甫）以管理，试图将宗教纳入国家管理体系中。但该教于九世纪中叶回纥人西迁塔里木盆地后则基本消失。 景教则是叙利亚基督教聂斯脱里教派的一个分支，史料记载景教在唐太宗贞观九年（635年）博得皇帝好感，并准许教徒在长安兴建庙寺一所，初称“波斯寺”，后更名为“罗马寺”、“大秦寺”；到唐高宗在位时，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0414",
+      "gold": "张骞一行在途中被匈奴俘虏",
+      "input": "bingzhunxujiaotuzaichanganxingjianmiaosiyisuo",
+      "context": "欧西德姆斯领导时期（前230-200年）时，大夏控制的最东部国界线不仅推进并超过了苦盏，有证据显示他们的侦察队在前200年左右已经到达过疏勒，这是有史以来最早的，有据可考的一次连接中原与西方的活动。古希腊历史学家斯特拉波曾这样评价这次行动：“他们甚至将自己国家的国土拓展至塞里斯（中国）和弗林尼。” 前2世纪，中国的西汉王朝经过文景之治后国力日渐强盛。汉武帝为打击匈奴，计划策动西域诸国与汉朝联合，于是派遣张骞前往此前被冒顿单于逐出故土的大月氏。建元二年（前139年），张骞带一百多随从从长安出发，日夜兼程西行。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0415",
+      "gold": "说明埃及人已经开始沿着这条被称为丝绸之路的道路上",
+      "input": "zhezhongzhenguideshangpincengshiliangheliuyugeguocaifudexiangzheng",
+      "context": "时间的贸易交流。 不仅仅是丝绸，同时丝绸之路上另一件著名的商品，产自今阿富汗巴达克山的青金石早在公元前13世纪就开始出现在古中国、古印度、古埃及——这意味着中西亚地区的商旅贸易开始的时间要比这一地区部分国家的诞生还要早些。之后不久，青金石的贸易开始传入印度河流域文明的哈拉帕。后来成为佛教七宝之一。 作为世界上最早出现国家的文明之一，目前很多考古发现证明古埃及人在很早以前就开始从事北非、地中海及西亚的贸易。人们相信，在前14世纪，埃及人已经造出了海船。 在埃及，人们发现了距今5000余年，产自阿富汗的青金石，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0416",
+      "gold": "草原驿站与蒙古帝国扩张一道延伸至西亚和东欧",
+      "input": "shiwutaiyanchuzuijihuidexianxiangzhiyi",
+      "context": "间接运送丝绸也需要数月的时间，而且成本要高得多。 丝路在第四次十字军攻陷君士坦丁堡后没落，而卡斯提亚、葡萄牙开始企图绕过被威尼斯、热那亚和比萨共和国以及奥斯曼帝国控制的地中海航线与旧有的丝绸之路，要经由海路接通南亚和东亚，并希望能从中获得比丝路贸易更大的利润。一些国家也希望将本国的所信仰的宗教传至东方。 由于西夏阻隔令丝绸之路一度中断，到13世纪初成吉思汗西征与四大汗国建立后，使经由河西走廊通往西域的草原丝绸之路重新畅通无阻：传教士和商人追随派往大蒙古国特使的脚步，开始踏入亚洲。蒙古人在辖境内推行驿站交通，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0417",
+      "gold": "在会昌法难之后",
+      "input": "buyijianwaduanleyimeiyisiguyuhuanzhiwu",
+      "context": "甫）以管理，试图将宗教纳入国家管理体系中。但该教于九世纪中叶回纥人西迁塔里木盆地后则基本消失。 景教则是叙利亚基督教聂斯脱里教派的一个分支，史料记载景教在唐太宗贞观九年（635年）博得皇帝好感，并准许教徒在长安兴建庙寺一所，初称“波斯寺”，后更名为“罗马寺”、“大秦寺”；到唐高宗在位时，阿罗本被奉为镇国大法主，往后教堂亦挂上历代大唐皇帝像。唐玄宗天宝十四年（公元755年）安史之乱爆发后，景教徒伊斯曾协助郭子仪平乱，后被赐紫衣袈裟。从635年开始，景教在中原顺利发展了2百年，与祆教及摩尼教并称唐代“三夷教”。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0418",
+      "gold": "后来对日本韩国方面产生了全方位的影响",
+      "input": "daidonglezhongyuanduixifangdeshangmaojiaoliu",
+      "context": "萨尔马提亚人据传在公元前31世纪左右即开始饲养马。双峰骆驼则在不久后也被运用在商贸旅行中。 另外，欧亚大陆腹地是广阔的草原和肥沃的山谷，对于游牧民族和商队运输的牲畜而言可以随时随地安定下来，就近补给水、食物和燃料。这样一来一支商队、旅行队或军队可以在沿线各君主制国家没有注意到他们的存在或激发敌意的情况下，进行长期，持久而路途遥远的旅行。 重要的海上航线也很早就有，于公元前200年左右。最初的海上丝绸之路“东海航线”已形成于秦汉之际，即是沿着辽东半岛及朝鲜半岛的海岸线南下，然后越过对马海峡到达日本列岛的北部。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0419",
+      "gold": "由海上丝绸之路承担对外贸易主力",
+      "input": "sanxingduiyizhizhengminglesichuanzaishanggushiqibingfeishimanhuangzhidi",
+      "context": "丝绸之路、海上丝绸之路有空前发展。 1492年，受命于卡斯提亚女王伊莎贝尔一世的资助的热那亚人克里斯托弗·哥伦布远航的一个目标就是最终能到达印度，并开创另一条比丝路更好的贸易要道，但他却在失望中发现了美洲的巴哈马群岛，在后来的屡次航行中始终认为是发现了印度，并且至死都相信他所到的地方是印度，后来才证实是发现了新大陆美洲。于是哥伦布之后的西班牙和葡萄牙帝国的探险家在美洲开启了新世界的殖民地时代。 17世纪之后，荷兰与英国也陆续在非洲、美洲、南太平洋扩展他们的势力。航海贸易兴起后，中亚的陆上丝路逐渐被取而代之，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0420",
+      "gold": "因为人们相信",
+      "input": "beinalidefojiaotugongfengweifojiaoqibaozhiyi",
+      "context": "至少在公元前13世纪，中国就已经开始和西域乃至更远的地区进行商贸往来。依照晋人郭璞在《穆天子传》中的记载，前963年周穆王曾携带丝绸、金银的贵重品西行至里海沿岸，并将和田玉带回中国。虽然这种说法的真实性还没有定论，但是目前在丝绸之路东段沿线的考古中，确实出土了部分在这一时期的丝绸制品。 在战国时期，中原地区已经存在了相当规模的对外经济交流。《史记·赵世家》中记录了苏厉与赵惠文王的一段对话：“马、胡犬不东下，昆山之玉不出，此三宝者非王有已。”苏厉用赵国通过对外贸易得到的财富威胁赵惠文王一段从侧面说明了这一点："
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0501",
+      "gold": "先在新都桥或丹巴适应一晚",
+      "input": "meitianwanfanhouquanjiayiqifangxiashoujianjingkanbanxiaoshishu",
+      "context": "国庆节想去川西自驾小环线，你去年深秋刚跑过一趟，路上有没有什么容易忽略的高反注意事项和路况提醒？ 第一晚千万别直接住海拔四千米以上的垭口小镇，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0502",
+      "gold": "今晚咱们都别熬夜加班了",
+      "input": "xiacijianmianqingnihewosicangdeguixia",
+      "context": "，前后反复拉扯了两周总算没白费功夫。 不容易啊，我听说移动端和后端之前在时间格式和分页游标上分歧挺大，最后是按哪套方案拍板的？ 最后大家还是被实测数据说服了，统一改成单调递增游标分页，彻底解决了高并发翻页漏数据的问题。 这个决定很明智，旧的页码偏移查询数据量一大就慢得离谱，早晚得重构，现在一步到位反而省心。 接下来三天我把服务端接口和集成测试补齐，周五上午咱们就能联调完整链路，争取下周二灰度上线。 没问题，我这边前端状态层已经按新协议搭好框架了，明天先把模拟数据跑通，顺便把边界报错提示打磨一下。 太靠谱了，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0503",
+      "gold": "傍晚下班快走四十分钟",
+      "input": "xingkuitiqianzhaonibalebaguan",
+      "context": "最近为了改善睡眠质量，我试着晚上十一点就把手机放进客厅充电，卧室里只留一个普通机械小闹钟。 坚持多久了，感觉入睡速度和第二天早上起床的精神状态有没有实实在在的变化？ 才坚持了一周效果就惊到我了，以前躺在床上刷短视频不知不觉就熬到凌晨两点，现在翻几页纸质书十分钟就犯困。 屏幕蓝光确实会抑制褪黑素分泌，更要命的是信息流算法不断刺激大脑兴奋，放下手机等于直接切断了多巴胺陷阱。 我现在还把午后咖啡截止时间提前到了两点以前，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0504",
+      "gold": "我原本攻略里还打算第一天傍晚一口气开到理塘住呢",
+      "input": "danxiangqushandingyingdikanrizhaojinshanhaishiqiangliejianyisiquchepeifanghualian",
+      "context": "国庆节想去川西自驾小环线，你去年深秋刚跑过一趟，路上有没有什么容易忽略的高反注意事项和路况提醒？ 第一晚千万别直接住海拔四千米以上的垭口小镇，先在新都桥或丹巴适应一晚，洗澡洗头尽量推迟到第二天。 这条经验太实用了，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0505",
+      "gold": "提前三周买双新鞋跑几次轻松慢跑适应脚感最稳妥",
+      "input": "mingmingshuiwenyeyangekongzhizaijiushierdu",
+      "context": "个月准备参加半程马拉松，最近每周坚持跑三次十公里，但跑到最后两公里膝盖外侧总会有点发紧。 你先别急着往上加跑量，膝盖外侧发紧多半是臀中肌力量偏弱加上跑后拉伸不够充分导致的髂胫束紧张。 说得太准了，我平时跑完图省事压两下腿就去冲澡了，核心和臀腿力量训练几乎从来没认真练过。 接下来两周把一次长跑换成靠墙静蹲、蚌式开合和单腿硬拉，跑完务必用泡沫轴把大腿外侧滚松十五分钟。 另外跑鞋也检查一下吧，我那双缓震跑鞋穿了一年半鞋底外侧磨损挺严重，是不是也该提前换双新的磨合？ 肯定该换了，中底泡棉衰减后冲击力全传导给关节了，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0506",
+      "gold": "多亏你提醒",
+      "input": "tingqilaijianzhiwanmei",
+      "context": "近水库的院子环境挺不错，还记得具体怎么预约吗？ 记得呀，他们家周末特别抢手，最好周四下午就提前给老板娘打电话留包间，院子里能直接看到整片山谷。 那太好了，爸妈平时在城里住久了就想找个安静地方呼吸呼吸新鲜空气，顺便尝尝柴火炖土鸡和现摘青菜。 对了他家后山还有一条特别平缓的竹林步道，老人走起来一点都不费劲，午饭后散步消食再合适不过。 听起来简直完美，我们准备周六早上九点出发避开早高峰，路上正好还能去镇上早市买点刚出炉的烧饼。 记得提醒阿姨带件防风薄外套，山里傍晚太阳落山以后降温比市区快多了，别一不小心着凉感冒。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0507",
+      "gold": "我今晚就把力量训练计划排进日程表",
+      "input": "tiqiansanzhoumaishuangxinxiepaojiciqingsongmanpaoshiyingjiaoganzuiwentuo",
+      "context": "外侧总会有点发紧。 你先别急着往上加跑量，膝盖外侧发紧多半是臀中肌力量偏弱加上跑后拉伸不够充分导致的髂胫束紧张。 说得太准了，我平时跑完图省事压两下腿就去冲澡了，核心和臀腿力量训练几乎从来没认真练过。 接下来两周把一次长跑换成靠墙静蹲、蚌式开合和单腿硬拉，跑完务必用泡沫轴把大腿外侧滚松十五分钟。 另外跑鞋也检查一下吧，我那双缓震跑鞋穿了一年半鞋底外侧磨损挺严重，是不是也该提前换双新的磨合？ 肯定该换了，中底泡棉衰减后冲击力全传导给关节了，提前三周买双新鞋跑几次轻松慢跑适应脚感最稳妥。 太感谢你的专业建议了，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0508",
+      "gold": "旧的页码偏移查询数据量一大就慢得离谱",
+      "input": "woganjinbaganyingdengdaihechoulashilongtouyejiajinshuidianjiaodiqingdan",
+      "context": "今天下午那场跨部门接口对齐会终于把字段标准敲定了，前后反复拉扯了两周总算没白费功夫。 不容易啊，我听说移动端和后端之前在时间格式和分页游标上分歧挺大，最后是按哪套方案拍板的？ 最后大家还是被实测数据说服了，统一改成单调递增游标分页，彻底解决了高并发翻页漏数据的问题。 这个决定很明智，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0509",
+      "gold": "它现在每天主动喝水的次数翻了一倍",
+      "input": "zaizhansannianrichangkaifahaowuyali",
+      "context": "你家那只小蓝猫最近胃口怎么样，上次听你说换粮之后有点软便，后来去宠物医院检查没大碍吧？ 去查过了，医生说就是换粮太急肠胃没适应过来，开了几天益生菌调理，现在精神头十足天天满屋子跑酷。 那就放心了，猫咪肠胃确实比想象中娇气得多，我每次换新牌子猫粮都要严格按七天比例慢慢过渡。 可不是嘛，这次真是长记性了，我还顺便买了台静音循环饮水机，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0510",
+      "gold": "再下载好沿途离线地图",
+      "input": "nanijuedeshujiazhelianggeyuezuizhidezhongdianpeiyangdeshinajixiangrichangxiguan",
+      "context": "接住海拔四千米以上的垭口小镇，先在新都桥或丹巴适应一晚，洗澡洗头尽量推迟到第二天。 这条经验太实用了，我原本攻略里还打算第一天傍晚一口气开到理塘住呢，幸亏提前找你把了把关。 另外高原昼夜温差极大且天气瞬息万变，防晒霜墨镜和轻量羽绒服必须同时装包，车里备两罐便携氧气以防万一。 租车的话普通两驱城市越野车够不够走鱼子西和冷嘎措附近的非铺装碎石路，还是必须选四驱车型？ 柏油主干道轿车都能轻松开，但想去山顶营地看日照金山还是强烈建议四驱车配防滑链，雨雪天安心得多。 收到，我现在就把住宿节点重新规划成阶梯式海拔爬升，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0511",
+      "gold": "周五上午咱们就能联调完整链路",
+      "input": "xianzaiyibudaoweifanershengxin",
+      "context": "今天下午那场跨部门接口对齐会终于把字段标准敲定了，前后反复拉扯了两周总算没白费功夫。 不容易啊，我听说移动端和后端之前在时间格式和分页游标上分歧挺大，最后是按哪套方案拍板的？ 最后大家还是被实测数据说服了，统一改成单调递增游标分页，彻底解决了高并发翻页漏数据的问题。 这个决定很明智，旧的页码偏移查询数据量一大就慢得离谱，早晚得重构，现在一步到位反而省心。 接下来三天我把服务端接口和集成测试补齐，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0512",
+      "gold": "炖煮的时候你是直接加冷水还是滚开水",
+      "input": "chelibeiliangguanbianxieyangqiyifangwanyi",
+      "context": "昨天在家尝试复刻外婆做的红烧肉，结果炒糖色火候稍微过了一点点，出锅尝起来隐约带了丝微苦味。 新手炒冰糖最容易在最后五秒钟炒过头，看到融化的糖液变成琥珀枣红色、冒出细密小泡就得立刻下肉翻炒。 原来如此，我当时等泡沫全消下去才倒肉块，难怪颜色深得发黑，看来还是得把火调到最小慢慢盯着。 对的，而且焯完水的五花肉一定要用厨房纸把表面水分彻底吸干，小火煸出多余油脂之后炖出来才肥而不腻。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0513",
+      "gold": "现在翻几页纸质书十分钟就犯困",
+      "input": "duoheshuiduiminiaoxitongjiankangtaizhongyaole",
+      "context": "最近为了改善睡眠质量，我试着晚上十一点就把手机放进客厅充电，卧室里只留一个普通机械小闹钟。 坚持多久了，感觉入睡速度和第二天早上起床的精神状态有没有实实在在的变化？ 才坚持了一周效果就惊到我了，以前躺在床上刷短视频不知不觉就熬到凌晨两点，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0514",
+      "gold": "转微火加盖慢焖五十分钟最后大火收浓汤汁",
+      "input": "kanlaiwoyedeiganjinxiangnixuexi",
+      "context": "试复刻外婆做的红烧肉，结果炒糖色火候稍微过了一点点，出锅尝起来隐约带了丝微苦味。 新手炒冰糖最容易在最后五秒钟炒过头，看到融化的糖液变成琥珀枣红色、冒出细密小泡就得立刻下肉翻炒。 原来如此，我当时等泡沫全消下去才倒肉块，难怪颜色深得发黑，看来还是得把火调到最小慢慢盯着。 对的，而且焯完水的五花肉一定要用厨房纸把表面水分彻底吸干，小火煸出多余油脂之后炖出来才肥而不腻。 炖煮的时候你是直接加冷水还是滚开水？我看网上有博主说加冷水肉质会突然收缩变柴怎么炖都不烂。 必须加热水没过肉面，加两片香叶一颗八角和少许黄酒，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0515",
+      "gold": "我现在就把住宿节点重新规划成阶梯式海拔爬升",
+      "input": "duiletajiahoushanhaiyouyitiaotebiepinghuandezhulinbudao",
+      "context": "略的高反注意事项和路况提醒？ 第一晚千万别直接住海拔四千米以上的垭口小镇，先在新都桥或丹巴适应一晚，洗澡洗头尽量推迟到第二天。 这条经验太实用了，我原本攻略里还打算第一天傍晚一口气开到理塘住呢，幸亏提前找你把了把关。 另外高原昼夜温差极大且天气瞬息万变，防晒霜墨镜和轻量羽绒服必须同时装包，车里备两罐便携氧气以防万一。 租车的话普通两驱城市越野车够不够走鱼子西和冷嘎措附近的非铺装碎石路，还是必须选四驱车型？ 柏油主干道轿车都能轻松开，但想去山顶营地看日照金山还是强烈建议四驱车配防滑链，雨雪天安心得多。 收到，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0516",
+      "gold": "别冲刷滤纸边缘",
+      "input": "xianzaijingshentoushizutiantianmanwuzipaoku",
+      "context": "刚入手了一套手冲咖啡器具，但这两天冲出来的耶加雪菲总觉得后段发涩，明明水温也严格控制在九十二度。 发涩大概率是研磨刻度偏细或者最后注水搅动太猛导致过萃了，你可以把磨豆机调粗两格再试一杯看看。 我用的是十五克豆子配二百四十毫升水，总萃取时间拉到了将近三分钟，怪不得尾段杂味全被泡出来了。 浅烘水洗豆一般两分十秒到两分二十秒收尾风味最干净，闷蒸三十秒后分两段绕圈小水流注水，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0517",
+      "gold": "昨晚本来打算早睡结果刷着刷着技术帖子又看到快一点",
+      "input": "wodangshidengpaomoquanxiaoxiaqucaidaoroukuai",
+      "context": "最近为了改善睡眠质量，我试着晚上十一点就把手机放进客厅充电，卧室里只留一个普通机械小闹钟。 坚持多久了，感觉入睡速度和第二天早上起床的精神状态有没有实实在在的变化？ 才坚持了一周效果就惊到我了，以前躺在床上刷短视频不知不觉就熬到凌晨两点，现在翻几页纸质书十分钟就犯困。 屏幕蓝光确实会抑制褪黑素分泌，更要命的是信息流算法不断刺激大脑兴奋，放下手机等于直接切断了多巴胺陷阱。 我现在还把午后咖啡截止时间提前到了两点以前，傍晚下班快走四十分钟，深度睡眠时长直接多了将近一小时。 看来我也得赶紧向你学习，"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0518",
+      "gold": "台面高度我也打算按家里常做饭的身高定制成高低台",
+      "input": "diyiwanqianwanbiezhijiezhuhaibasiqianmiyishangdeyakouxiaozhen",
+      "context": "家里老厨房翻新改造最纠结的就是选集成灶还是传统分体油烟机，平时中式爆炒辣椒做得挺勤的。 如果你家经常猛火颠勺爆炒，近吸下排结构的油烟吸净率确实高，但前提是确认公共烟道开口位置和检修空间。 我最担心的就是以后万一某个模块出故障维修会不会很麻烦，传统顶侧双吸油烟机换配件好像更通用一些。 说到了点子上，把灶具、蒸烤箱和油烟机分开买虽然少了一点柜体空间，但各自寿命独立、清理油网和日后换新都灵活。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0519",
+      "gold": "浅烘水洗豆一般两分十秒到两分二十秒收尾风味最干净",
+      "input": "wonashuanghuanzhenpaoxiechuanleyinianbanxiediwaicemosuntingyanzhong",
+      "context": "刚入手了一套手冲咖啡器具，但这两天冲出来的耶加雪菲总觉得后段发涩，明明水温也严格控制在九十二度。 发涩大概率是研磨刻度偏细或者最后注水搅动太猛导致过萃了，你可以把磨豆机调粗两格再试一杯看看。 我用的是十五克豆子配二百四十毫升水，总萃取时间拉到了将近三分钟，怪不得尾段杂味全被泡出来了。"
+    },
+    {
+      "suite": "sem_ctx.long_cloze",
+      "id": "ctx_0520",
+      "gold": "买个几十块钱的机械静音闹钟放床头",
+      "input": "zhiyaozhunbeihaoduiyingxinghaodejingmiluosidaohefangjingdianqiaopianqishihenjiandan",
+      "context": "机械小闹钟。 坚持多久了，感觉入睡速度和第二天早上起床的精神状态有没有实实在在的变化？ 才坚持了一周效果就惊到我了，以前躺在床上刷短视频不知不觉就熬到凌晨两点，现在翻几页纸质书十分钟就犯困。 屏幕蓝光确实会抑制褪黑素分泌，更要命的是信息流算法不断刺激大脑兴奋，放下手机等于直接切断了多巴胺陷阱。 我现在还把午后咖啡截止时间提前到了两点以前，傍晚下班快走四十分钟，深度睡眠时长直接多了将近一小时。 看来我也得赶紧向你学习，昨晚本来打算早睡结果刷着刷着技术帖子又看到快一点，今天上午开会直打哈欠。 今晚就行动起来吧，"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0001",
+      "gold": "今年开源社区最受关注的国产大模型团队之一是深度求索",
+      "input": "jinniankaiyuanshequzuishouguanzhudeguochandamoxingtuanduizhiyishishenduqiusuo",
+      "context": "全球人工智能领域竞争日趋激烈，越来越多初创实验室通过架构创新大幅降低了训练与推理成本。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0002",
+      "gold": "我们正在对比端侧小尺寸通义千问模型的量化速度",
+      "input": "womenzhengzaiduibiduancexiaochicuntongyiqianwenmoxingdelianghuasudu",
+      "context": "本地桌面应用对响应延迟要求极高，挑选合适的开源底座模型必须实测内存占用与吞吐。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0003",
+      "gold": "长文本窗口突破让月之暗面迅速走红科技圈",
+      "input": "changwenbenchuangkoutuporangyuezhianmianxunsuzouhongkejiquan",
+      "context": "几年前处理几十万字财报还需要手工切分，如今长上下文推理已经成为各大助手的标配。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0004",
+      "gold": "很多科研团队习惯用智谱清言快速整理文献摘要",
+      "input": "henduokeyantuanduixiguanyongzhipuqingyankuaisuzhengliwenxianzhaiyao",
+      "context": "日常学术检索与多语言论文精读正在全面转向人工智能辅助工作流。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0005",
+      "gold": "春晚舞台上灵活扭秧歌的机器人来自宇树科技",
+      "input": "chunwanwutaishanglinghuoniuyanggedejiqirenlaiziyushukeji",
+      "context": "四足机器狗和通用双足人形机器人的运动控制算法这两年取得了肉眼可见的飞跃。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0006",
+      "gold": "产业界普遍认为下一个十年属于具身智能",
+      "input": "chanyejiepubianrenweixiayigeshinianshuyujushenzhineng",
+      "context": "当大语言模型走出纯文本对话框、接入物理世界的视觉传感器和灵巧手之后，机器人迎来了新拐点。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0007",
+      "gold": "去年引爆全球玩家热潮的国产单机大作是黑神话悟空",
+      "input": "qunianyinbaoquanqiuwanjiarechaodeguochandanjidazuoshiheishenhuawukong",
+      "context": "精细考究的古建筑扫描与传统陕北说书配乐让海内外玩家纷纷开始研读西游记原著。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0008",
+      "gold": "春节档票房一路打破影史纪录的是哪吒之魔童闹海",
+      "input": "chunjiedangpiaofangyiludapoyingshijiludeshinezhazhimotongnaohai",
+      "context": "高水准三维特效渲染和紧凑饱满的情感叙事让这部国产动画片在海外院线同样一票难求。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0009",
+      "gold": "零售行业纷纷派高管前往河南许昌学习胖东来",
+      "input": "lingshouhangyefenfenpaigaoguanqianwanghenanxuchangxuexipangdonglai",
+      "context": "坚持透明定价、善待一线员工并提供极致售后保障，反而让区域商超跑出了惊人的复购率。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0010",
+      "gold": "商场一楼最显眼的位置新开了一家霸王茶姬",
+      "input": "shangchangyilouzuixianyandeweizhixinkaileyijiabawangchaji",
+      "context": "现制原叶鲜奶茶赛道竞争白热化，清淡茶香加低糖配方成为年轻上班族午后的热门选择。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0011",
+      "gold": "多地政府工作报告把无人机物流纳入低空经济",
+      "input": "duodizhengfugongzuobaogaobawurenjiwuliunarudikongjingji",
+      "context": "电动垂直起降飞行器适航取证加速推进，城市空中交通与农林植保正在打开万亿级新市场。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0012",
+      "gold": "不少主流金融和社交应用已经完成适配纯血鸿蒙",
+      "input": "bushaozhuliujinrongheshejiaoyingyongyijingwanchengshipeichunxuehongmeng",
+      "context": "剥离传统兼容层之后，全栈自研微内核操作系统在分布式流转和能效比上有了更大发挥空间。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0013",
+      "gold": "内分泌科门诊经常有患者咨询减重药物司美格鲁肽",
+      "input": "neifenmikemenzhenjingchangyouhuanzhezixunjianzhongyaowusimeigelutai",
+      "context": "胰高血糖素样肽受体激动剂原本用于控制二型糖尿病血糖，后来在体重管理领域引发全球关注。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0014",
+      "gold": "实验室最新论文展示了表面码在超导比特上的量子纠错",
+      "input": "shiyanshizuixinlunwenzhanshilebiaomianmazaichaodaobiteshangdeliangzijiucuo",
+      "context": "物理量子比特极易受环境噪声退相干干扰，只有跨越纠错阈值才能构建真正实用的容错量子计算机。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0015",
+      "gold": "新一代办公助手已经全面支持图文音视频多模态",
+      "input": "xinyidaibangongzhushouyijingquanmianzhichituwenyinshipinduomotai",
+      "context": "用户不再需要把图表截图转成枯燥的文字描述，直接拖进对话框即可完成跨模态分析。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0016",
+      "gold": "软件工程正在从自动补全演进到自主编程智能体",
+      "input": "ruanjiangongchengzhengzaicongzidongbuquanyanjindaozizhubianchengzhinengti",
+      "context": "能够自己阅读仓库代码、运行单元测试并迭代修复缺陷的自动化工作流显著提升了交付效率。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0017",
+      "gold": "写清楚约束条件和输出格式就能显著优化提示词",
+      "input": "xieqingchuyueshutiaojianheshuchugeshijiunengxianzhuyouhuatishici",
+      "context": "很多人觉得模型回答不够精准，其实往往是因为问题背景交代得太过含糊。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0018",
+      "gold": "开启深度推理模式后模型会先生成完整思维链",
+      "input": "kaiqishendutuilimoshihoumoxinghuixianshengchengwanzhengsiweilian",
+      "context": "在解答复杂数学证明和代码排查任务时，把中间推演步骤显式展开能大幅减少逻辑跳跃错误。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0019",
+      "gold": "复杂代码架构评审如今更适合交给推理模型",
+      "input": "fuzadaimajiagoupingshenrujingengshihejiaogeituilimoxing",
+      "context": "与追求瞬时流畅续写的对话模型不同，经过强化学习训练的新一代系统更擅长多步验证。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0020",
+      "gold": "兼顾隐私保护与零网络延迟必须走端侧部署",
+      "input": "jianguyinsibaohuyulingwangluoyanchibixuzouduancebushu",
+      "context": "桌面和手机芯片的统一内存带宽越来越高，几十兆到几百兆的量化模型已经可以本地丝滑运行。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0021",
+      "gold": "桌面芯片能直接跑大模型很大程度得益于统一内存",
+      "input": "zhuomianxinpiannengzhijiepaodamoxinghendachengdudeyiyutongyineicun",
+      "context": "处理器与图形单元共享同一块高带宽物理地址空间，彻底省去了主机与显存之间反复拷贝的开销。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0022",
+      "gold": "小批量自回归解码的真正瓶颈往往在于显存带宽",
+      "input": "xiaopiliangzihuiguijiemadezhenzhengpingjingwangwangzaiyuxiancundaikuan",
+      "context": "每次生成一个新词元都需要把整套模型权重从内存搬运进计算单元，压缩权重量化位宽收益巨大。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0023",
+      "gold": "把整本技术手册塞进超长上下文窗口",
+      "input": "bazhengbenjishushoucesaijinchaochangshangxiawenchuangkou",
+      "context": "过去需要搭建复杂向量数据库才能检索长文档，现在许多场景可以直接在单次会话里全文理解。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0024",
+      "gold": "在单张消费级显卡上定制垂直风格常用低秩微调",
+      "input": "zaidanzhangxiaofeijixiankashangdingzhichuizhifenggechangyongdizhiweitiao",
+      "context": "冻结庞大的预训练主干参数、只训练极小比例的旁路矩阵就能以极低成本完成领域适配。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0025",
+      "gold": "头戴式超高清显示设备重新定义了空间计算",
+      "input": "toudaishichaogaoqingxianshishebeichongxindingyilekongjianjisuan",
+      "context": "手眼协同交互让三维设计模型和巨幕影院直接悬浮在真实客厅环境之中。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0026",
+      "gold": "外卖配送倒计时和航班登机口实时显示在灵动岛",
+      "input": "waimaipeisongdaojishihehangbandengjikoushishixianshizailingdongdao",
+      "context": "把前置摄像头挖孔区域巧妙融入系统通知交互之后，高频轻量状态一目了然。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0027",
+      "gold": "年轻人消费时越来越看重产品带来的情绪价值",
+      "input": "nianqingrenxiaofeishiyuelaiyuekanzhongchanpindailaideqingxujiazhi",
+      "context": "除了冰冷的硬件参数对比，贴心的交互细节、温暖的陪伴感和审美共鸣往往更能打动人心。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0028",
+      "gold": "这部海边慢生活纪录片拍出了难得的松弛感",
+      "input": "zhebuhaibianmanshenghuojilupianpaichulenandedesongchigan",
+      "context": "远离城市快节奏内卷与无休止的日程提醒，人们越来越向往自然舒展的日常状态。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0029",
+      "gold": "这只总爱抢镜头的柯基犬成了全场的显眼包",
+      "input": "zhezhizongaiqiangjingtoudekejiquanchenglequanchangdexianyanbao",
+      "context": "聚会合照每次快门按下那一刻，它总会突然吐着舌头歪起脑袋吸引所有人的目光。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0030",
+      "gold": "休完两周海岛年假回来整个人总算洗掉了班味",
+      "input": "xiuwanliangzhouhaidaonianjiahuilaizhenggerenzongsuanxidiaolebanwei",
+      "context": "连轴转加班几个月之后眼神疲惫、聊天三句不离排期和需求，确实该彻底放空休息一下。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0031",
+      "gold": "这段长达三分钟的一镜到底打戏把我彻底硬控",
+      "input": "zheduanchangdasanfenzhongdeyijingdaodidaxibawochediyingkong",
+      "context": "从开场第一个镜头起就节奏拉满、毫无废话，观众连喝口水的空档都舍不得移开视线。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0032",
+      "gold": "各大车企都在密集公布全固态电池量产时间表",
+      "input": "gedacheqidouzaimijigongbuquangutaidianchiliangchanshijianbiao",
+      "context": "用不可燃的无机固态电解质替代传统液态电解液，有望同时解决能量密度和热失控安全隐患。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0033",
+      "gold": "可回收液体运载火箭试飞成功点燃了商业航天",
+      "input": "kehuishouyetiyunzaihuojianshifeichenggongdianranleshangyehangtian",
+      "context": "随着单公斤入轨发射成本持续下探，低轨宽带星座组网和卫星直连手机正加速照进现实。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0034",
+      "gold": "柔性微电极植入技术推动临床侵入式脑机接口",
+      "input": "rouxingweidianjizhirujishutuidonglinchuangqinrushinaojijiekou",
+      "context": "高位截瘫患者已经能够依靠解码运动皮层神经电信号，用意念流畅控制电脑光标打字。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0035",
+      "gold": "利用工程菌株发酵生产稀缺原料属于合成生物学",
+      "input": "liyonggongchengjunzhufajiaoshengchanxiqueyuanliaoshuyuhechengshengwuxue",
+      "context": "通过精准编辑微生物代谢通路，过去依赖石油化工或珍稀植物提取的化合物如今可以绿色量产。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0036",
+      "gold": "跨区域协同调度西部绿色电力离不开算力网络",
+      "input": "kuaquyuxietongdiaoduxibulvsedianlilibukaisuanliwangluo",
+      "context": "随着人工智能推理需求爆发，把东部实时业务与西部低成本数据中心高效互联成为基础设施重点。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0037",
+      "gold": "贵州和宁夏的绿色超算中心正是服务于东数西算",
+      "input": "guizhouheningxiadelvsechaosuanzhongxinzhengshifuwuyudongshuxisuan",
+      "context": "充分利用气候凉爽与风光清洁能源优势，大幅降低超大规模数据中心的制冷能耗比。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0038",
+      "gold": "取消手写规控规则后车企全面转向端到端智驾",
+      "input": "quxiaoshouxieguikongguizehoucheqiquanmianzhuanxiangduandaoduanzhijia",
+      "context": "让统一神经网络直接从多路摄像头原始像素映射到行驶轨迹，在复杂无保护左转路口表现更拟人。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0039",
+      "gold": "新一代中央计算平台主打单颗大算力芯片实现舱驾融合",
+      "input": "xinyidaizhongyangjisuanpingtaizhudadankedasuanlixinpianshixiancangjiaronghe",
+      "context": "把智能座舱娱乐系统与高阶辅助驾驶域控制器合二为一，能够显著精简整车线束与硬件成本。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0040",
+      "gold": "配备八百伏高压碳化硅架构后五分钟即可完成超快充",
+      "input": "peibeibabaifugaoyatanhuaguijiagouhouwufenzhongjikewanchengchaokuaichong",
+      "context": "高速服务区液冷超充桩越建越密，长途自驾纯电出行的补能焦虑正在迅速消退。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0041",
+      "gold": "消费者呼吁餐饮门店明确公示哪些菜品用了预制菜",
+      "input": "xiaofeizhehuyucanyinmendianmingquegongshinaxiecaipinyongleyuzhicai",
+      "context": "大家并非一概反对标准化中央厨房，而是希望花现炒的价钱时享有充分的知情权与选择权。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0042",
+      "gold": "适老化家居改造和康养旅居正在催生庞大的银发经济",
+      "input": "shilaohuajiajugaizaohekangyanglvjuzhengzaicuishengpangdadeyinfajingji",
+      "context": "随着人口结构变化，聚焦老年群体健康监测、无障碍出行和精神文化需求的优质产品供不应求。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0043",
+      "gold": "商场地下一层挤满购买动漫徽章和立牌的谷子经济",
+      "input": "shangchangdixiayicengjimangoumaidongmanhuizhanghelipaideguzijingji",
+      "context": "二次元周边衍生品零售店接连入驻核心商圈，成为拉动年轻群体线下打卡消费的新亮点。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0044",
+      "gold": "这条老街新开了好几家很有调性的独立咖啡馆主理人",
+      "input": "zhetiaolaojiexinkailehaojijiahenyoudiaoxingdedulikafeiguanzhuliren",
+      "context": "从选豆烘焙到空间陈设全凭个人审美打理，小而美的社区小店逐渐取代了千篇一律的连锁店。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0045",
+      "gold": "绿色钢铁和零碳园区建设都是为了早日实现碳中和",
+      "input": "lvsegangtiehelingtanyuanqujianshedoushiweilezaorishixiantanzhonghe",
+      "context": "从光伏储能并网到航空可持续燃料替代，全产业链都在围绕减排目标重构生产工艺。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0046",
+      "gold": "量子信息国家实验室的核心团队主要依托中科大",
+      "input": "liangzixinxiguojiashiyanshidehexintuanduizhuyaoyituozhongkeda",
+      "context": "合肥这座低调的科教名城凭借长期深耕基础物理和人工智能，孵化出了一大批硬科技企业。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0047",
+      "gold": "人工智能与机器人联合研究院今年落户上海交大",
+      "input": "rengongzhinengyujiqirenlianheyanjiuyuanjinnianluohushanghaijiaoda",
+      "context": "闵行校区新建的交叉学科实验大楼汇聚了计算机、机械控制与生物医学多个方向的顶尖导师。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0048",
+      "gold": "聚焦基础生命科学与前沿工科的新型研究型大学西湖大学",
+      "input": "jujiaojichushengmingkexueyuqianyangongkedexinxingyanjiuxingdaxuexihudaxue",
+      "context": "打破传统院系壁垒、推行独立实验室负责制，吸引了众多海外归国青年科学家全职加盟。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0049",
+      "gold": "依托大湾区产业创新生态快速崛起的高校是南科大",
+      "input": "yituodawanquchanyechuangxinshengtaikuaisujueqidegaoxiaoshinankeda",
+      "context": "小班化书院制培养模式结合丰富的本科生进实验室机会，让毕业生深造率连年走高。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0050",
+      "gold": "深中通道正式通车后极大拉近了粤港澳大湾区",
+      "input": "shenzhongtongdaozhengshitongchehoujidalajinleyuegangaodawanqu",
+      "context": "原本绕行虎门大桥需要两个小时的跨海车程如今缩短到三十分钟以内，两岸通勤成为日常。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0051",
+      "gold": "看完那部散文改编的电视剧后无数游客奔赴新疆阿勒泰",
+      "input": "kanwannabusanwengaibiandedianshijuhouwushuyoukebenfuxinjiangaletai",
+      "context": "广袤的夏牧场、澄澈的雪山溪流和质朴游牧生活，治愈了无数久居钢筋水泥森林里的都市人。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0052",
+      "gold": "越来越多美院毕业生带着窑炉和设计草图搬去景德镇",
+      "input": "yuelaiyueduomeiyuanbiyeshengdaizheyaoluheshejicaotubanqujingdezhen",
+      "context": "在千年瓷都的创意市集里，传统青花技艺与当代极简美学碰撞出无数令人爱不释手的器物。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0053",
+      "gold": "保留着宋元海洋商贸遗风与满城烟火气的古城是泉州",
+      "input": "baoliuzhesongyuanhaiyangshangmaoyifengyumanchengyanhuoqideguchengshiquanzhou",
+      "context": "清晨一碗热气腾腾的面线糊配上油条，午后漫步东西塔和浔埔渔村，整座城市处处是故事。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0054",
+      "gold": "冬天冰雪大世界开园后全国各地游客热情奔赴尔滨",
+      "input": "dongtianbingxuedashijiekaiyuanhouquanguogediyoukereqingbenfuerbin",
+      "context": "精致冻梨摆盘、松花江气垫船和满街热情好客的本地市民，让北国冰城收获了现象级口碑。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0055",
+      "gold": "手擀粉裹满甘谷油泼辣子让全国吃货记住了天水麻辣烫",
+      "input": "shouganfenguomanganguyoupolazirangquanguochihuojizhuletianshuimalatang",
+      "context": "一碗看似家常的西北街头小吃，凭借地道食材本味带火了整座丝路古城的麦积山石窟文旅。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0056",
+      "gold": "解决风电太阳发电间歇性波动的关键在于光伏储能",
+      "input": "jiejuefengdiantaiyangfadianjianxiexingbodongdeguanjianzaiyuguangfuchuneng",
+      "context": "随着磷酸铁锂电芯成本大幅下降，工商业园区配建储能电站的经济回收期已经明显缩短。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0057",
+      "gold": "现代变换器架构能够捕捉长距离语义依赖全靠注意力机制",
+      "input": "xiandaibianhuanqijiagounenggoubuzhuochangjuliyuyiyilaiquankaozhuyilijizhi",
+      "context": "通过分组键值共享与旋转位置编码优化，即便上下文拉长到数千词元也能保持极低显存占用。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0058",
+      "gold": "让模型在可验证数学与代码环境中自我博弈属于强化学习",
+      "input": "rangmoxingzaikeyanzhengshuxueyudaimahuanjingzhongziwoboyishuyuqianghuaxuexi",
+      "context": "脱离昂贵的人工逐条标注之后，系统依靠客观对错奖励信号不断涌现出反思与回溯能力。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0059",
+      "gold": "把大模型深层语义能力迁移到轻量级端侧网络常用知识蒸馏",
+      "input": "badamoxingshencengyuyinengliqianyidaoqingliangjiduancewangluochangyongzhishizhengliu",
+      "context": "先训练高上限的教师网络确保天花板，再用软概率分布指导小模型拟合复杂决策边界。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0060",
+      "gold": "脱离真实用户改选反馈的系统很难转起正向数据飞轮",
+      "input": "tuolizhenshiyonghugaixuanfankuidexitonghennanzhuanqizhengxiangshujufeilun",
+      "context": "只有建立起干净的隐私本地学习闭环与独立盲测校准，输入法质量才会越用越顺手。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0061",
+      "gold": "归档原始母带音频和医学影像时必须采用无损压缩",
+      "input": "guidangyuanshimudaiyinpinheyixueyingxiangshibixucaiyongwusunyasuo",
+      "context": "任何肉眼或人耳难以察觉的细节丢失在后续二次编辑和诊断分析中都可能被无限放大。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0062",
+      "gold": "在不暴露各方原始明文数据的前提下联合建模需要隐私计算",
+      "input": "zaibubaolugefangyuanshimingwenshujudeqiantixialianhejianmoxuyaoyinsijisuan",
+      "context": "多方安全计算与联邦学习正在医疗联合科研和跨行反欺诈风控场景中逐步落地。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0063",
+      "gold": "海外仓前置备货和柔性小单快反模式彻底改变了跨境电商",
+      "input": "haiwaicangqianzhibeihuoherouxingxiaodankuaifanmoshichedigaibianlekuajingdianshang",
+      "context": "义乌和珠三角的源头工厂如今可以直接触达全球终端消费者，实现几天内门到门履约。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0064",
+      "gold": "全球版权法与内容溯源规范正围绕生成式人工智能",
+      "input": "quanqiubanquanfayuneirongsuyuanguifanzhengweiraoshengchengshirengongzhineng",
+      "context": "当文字、代码、图像与视频都能在数秒内批量合成，如何界定原创贡献与防止虚假信息成了关键议题。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0065",
+      "gold": "出口欧盟的动力电池和钢铁制品必须提供全生命周期碳足迹",
+      "input": "chukououmengdedonglidianchihegangtiezhipinbixutigongquanshengmingzhouqitanzuji",
+      "context": "从上游矿产开采冶炼到海运物流的每一度电耗，都需要可核查的数字化台账精确追踪。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0066",
+      "gold": "把一百四十瓦多口充电头做到掌心大小全靠氮化镓",
+      "input": "bayibaisishiwaduokouchongdiantouzuodaozhangxindaxiaoquankaodanhuajia",
+      "context": "高频功率器件大幅缩小了变压器和电容体积，出差时带一个插头就能同时给电脑和手机快充。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0067",
+      "gold": "大型水利枢纽和风电整机在投运前都会构建高保真数字孪生",
+      "input": "daxingshuilishuniuhefengdianzhengjizaitouyunqiandouhuigoujiangaobaozhenshuziluansheng",
+      "context": "通过海量物联网传感器实时同步物理实体状态，运维人员可以在虚拟空间提前预演极端故障。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0068",
+      "gold": "主动在预发集群随机注入网络丢包和节点宕机叫做混沌工程",
+      "input": "zhudongzaiyufajiqunsuijizhuruwangluodiubaohejiediandangjijiaozuohundungongcheng",
+      "context": "与其等双十一流量洪峰把隐藏单点故障打爆，不如平时定期演练验证系统的自愈韧性。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0069",
+      "gold": "大型企业级后台把不同业务线的页面解耦独立部署常用微前端",
+      "input": "daxingqiyejihoutaibabutongyewuxiandeyemianjieoudulibushuchangyongweiqianduan",
+      "context": "各团队可以按自己的节奏升级框架版本并灰度上线，不再因为一次小改动牵连整站回归。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0070",
+      "gold": "按实际毫秒级调用次数计费且自动扩缩容的是无服务器架构",
+      "input": "anshijihaomiaojidiaoyongcishujifeiqiezidongkuosuorongdeshiwufuwuqijiagou",
+      "context": "对于潮汐波动剧烈的图片缩略图处理和定时数据清洗任务，能够省去大量闲置虚拟机开销。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0071",
+      "gold": "秒杀抢票和演唱会开售瞬间对订单系统考验最大的就是高并发",
+      "input": "miaoshaqiangpiaoheyanchanghuikaishoushunjianduidingdanxitongkaoyanzuidadejiushigaobingfa",
+      "context": "合理的缓存分层、异步队列削峰与乐观锁扣减库存，是避免超卖和雪崩的基本功。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0072",
+      "gold": "以底层科技创新驱动产业高端化绿色化跃迁正是新质生产力",
+      "input": "yidicengkejichuangxinqudongchanyegaoduanhualvsehuayueqianzhengshixinzhishengchanli",
+      "context": "从精密制造到生物医药，摆脱低端同质化价格战的唯一出路是持续提升全要素生产率。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0073",
+      "gold": "许多细分赛道隐形冠军企业都入选了国家级专精特新",
+      "input": "xuduoxifensaidaoyinxingguanjunqiyedouruxuanleguojiajizhuanjingtexin",
+      "context": "它们或许不为大众消费者熟知，却在特种轴承、精密传感器和工业阀门领域握有不可替代的技术壁垒。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0074",
+      "gold": "今年夏天街头随处可见高饱和度撞色的多巴胺穿搭",
+      "input": "jinnianxiatianjietousuichukejiangaobaoheduzhuangsededuobaanchuanda",
+      "context": "亮黄、明橙和草绿的大胆碰撞打破了沉闷的黑白灰，单是看着就让人心情跟着明快起来。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0075",
+      "gold": "入秋之后橱窗里焦糖棕配浅卡其的服饰主打美拉德风",
+      "input": "ruqiuzhihouchuchuanglijiaotangzongpeiqiankaqidefushizhudameiladefeng",
+      "context": "灵感源自烘焙咖啡豆和牛排焦化时的温暖色调，自带低调复古又显质感的秋日氛围。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0076",
+      "gold": "看到摄影博主实拍的暗光样张后我瞬间就被种草",
+      "input": "kandaosheyingbozhushipaideanguangyangzhanghouwoshunjianjiubeizhongcao",
+      "context": "原本没打算今年换相机，但那轻巧的机身和直出胶片色彩实在让人越看越心动。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_mod_0077",
+      "gold": "与其反复纠结已经发生无法改变的小失误陷入内耗",
+      "input": "yuqifanfujiujieyijingfashengwufagaibiandexiaoshiwuxianruneihao",
+      "context": "不如把精力立刻放到下一步可执行的补救方案上，行动往往是缓解焦虑最有效的解药。"
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_idiom_0078",
+      "gold": "这套新架构从词典设计到解码打分坚持极简原则做到一以贯之",
+      "input": "zhetaoxinjiagoucongcidianshejidaojiemadafenjianchijijianyuanzezuodaoyiyiguanzhi",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_idiom_0079",
+      "gold": "排查复杂并发死锁就像破案一样需要耐心抽丝剥茧",
+      "input": "paichafuzabingfasisuojiuxiangpoanyiyangxuyaonaixinchousibojian",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_idiom_0080",
+      "gold": "简洁的数学模型与高效的硬件指令集彼此配合可谓相得益彰",
+      "input": "jianjiedeshuxuemoxingyugaoxiaodeyingjianzhilingjibicipeihekeweixiangdeyizhang",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_idiom_0081",
+      "gold": "做端侧打字延迟测试就应该对每一毫秒抖动保持吹毛求疵",
+      "input": "zuoduancedaziyanchiceshijiuyinggaiduimeiyihaomiaodoudongbaochichuimaoqiuci",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_idiom_0082",
+      "gold": "优秀工程师修完一个边界空指针缺陷后总会习惯性举一反三",
+      "input": "youxiugongchengshixiuwanyigebianjiekongzhizhenquexianhouzonghuixiguanxingjuyifansan",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_idiom_0083",
+      "gold": "上线前把降级开关和全链路压测提前演练好才是真正的未雨绸缪",
+      "input": "shangxianqianbajiangjikaiguanhequanlianluyacetiqianyanlianhaocaishizhenzhengdeweiyuchoumou",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_idiom_0084",
+      "gold": "只顾着炫耀晦涩学术概念却无视真实用户手感的产品注定曲高和寡",
+      "input": "zhiguzhexuanyaohuisexueshugainianquewushizhenshiyonghushougandechanpinzhudingqugaohegua",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_idiom_0085",
+      "gold": "审查报告关于数据泄露与伪独立纠错的批评可谓一针见血",
+      "input": "shenchabaogaoguanyushujuxieluyuweidulijiucuodepipingkeweiyizhenjianxie",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_idiom_0086",
+      "gold": "拿十年前静态新闻语料衡量今天的科技与社交表达无异于刻舟求剑",
+      "input": "nashinianqianjingtaixinwenyuliaohengliangjintiandekejiyushejiaobiaodawuyiyukezhouqiujian",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_idiom_0087",
+      "gold": "对待二进制文件头字节对齐与端序校验必须做到一丝不苟",
+      "input": "duidaierjinzhiwenjiantouzijieduiqiyuduanxujiaoyanbixuzuodaoyisibugou",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_idiom_0088",
+      "gold": "强大的基础词库覆盖与敏锐的语境语义理解二者相辅相成",
+      "input": "qiangdadejichucikufugaiyuminruideyujingyuyilijieerzhexiangfuxiangcheng",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_idiom_0089",
+      "gold": "给轻量级因果模型装上开放式个人记忆库后真是如虎添翼",
+      "input": "geiqingliangjiyinguomoxingzhuangshangkaifangshigerenjiyikuhouzhenshiruhutianyi",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_idiom_0090",
+      "gold": "老教授回忆起四十年前在简陋机房写第一行汇编代码的故事娓娓道来",
+      "input": "laojiaoshouhuiyiqisishinianqianzaijianloujifangxiediyihanghuibiandaimadegushiweiweidaolai",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_idiom_0091",
+      "gold": "这片高原盆地里大大小小的冰川融水海子犹如宝石般星罗棋布",
+      "input": "zhepiangaoyuanpendilidadaxiaoxiaodebingchuanrongshuihaiziyourubaoshibanxingluoqibu",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_idiom_0092",
+      "gold": "苏轼在黄州写下的那几首豪放旷达的词作千年以来始终脍炙人口",
+      "input": "sushizaihuangzhouxiexiadenajishouhaofangkuangdadecizuoqiannianyilaishizhongkuaizhirenkou",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_rare_0093",
+      "gold": "喆",
+      "input": "zhe",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_rare_0094",
+      "gold": "镕",
+      "input": "rong",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_rare_0095",
+      "gold": "堃",
+      "input": "kun",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_rare_0096",
+      "gold": "淼",
+      "input": "miao",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_rare_0097",
+      "gold": "犇",
+      "input": "ben",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_rare_0098",
+      "gold": "骉",
+      "input": "biao",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_rare_0099",
+      "gold": "龘",
+      "input": "da",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.entities",
+      "id": "lex_rare_0100",
+      "gold": "垚",
+      "input": "yao",
+      "context": ""
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0001",
+      "gold": "我用Raycast快速启动本地脚本",
+      "input": "woyongraycastkuaisuqidongbendijiaoben",
+      "context": "桌面效率工具配置好快捷键后几乎不用碰鼠标。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0002",
+      "gold": "在Obsidian里整理每日技术笔记",
+      "input": "zaiobsidianlizhenglimeirijishubiji",
+      "context": "双链知识库配合本地纯文本存储让人非常安心。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0003",
+      "gold": "最近把终端换成了Ghostty体验很丝滑",
+      "input": "zuijinbazhongduanhuanchengleghosttytiyanhensihua",
+      "context": "原生图形渲染管线让滚屏和真彩色输出几乎零延迟。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0004",
+      "gold": "数据清洗脚本改用Polars快了十倍",
+      "input": "shujuqingxijiaobengaiyongpolarskuaileshibei",
+      "context": "多线程列式执行引擎处理千万行表格毫不费力。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0005",
+      "gold": "本地分析日志直接上DuckDB非常方便",
+      "input": "bendifenxirizhizhijieshangduckdbfeichangfangbian",
+      "context": "不用起任何后台数据库服务，单条查询直接扫压缩文件。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0006",
+      "gold": "实时指标聚合我们选了ClickHouse集群",
+      "input": "shishizhibiaojuhewomenxuanleclickhousejiqun",
+      "context": "列式压缩与向量化查询引擎轻松扛住亿级写入。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0007",
+      "gold": "原型项目后端直接托管在Supabase上",
+      "input": "yuanxingxiangmuhouduanzhijietuoguanzaisupabaseshang",
+      "context": "内置鉴权与实时订阅让小团队一天就能拉起完整服务。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0008",
+      "gold": "边缘缓存和静态站点全部挂在Cloudflare上",
+      "input": "bianyuanhuancunhejingtaizhandianquanbuguazaicloudflareshang",
+      "context": "全球节点就近回源大幅降低了海外用户的首包耗时。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0009",
+      "gold": "生产主库依然稳稳运行在Postgres上",
+      "input": "shengchanzhukuyiranwenwenyunxingzaipostgresshang",
+      "context": "丰富的索引类型和事务隔离保证让核心业务非常踏实。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0010",
+      "gold": "训练代码基于PyTorch实现并开启混合精度",
+      "input": "xunliandaimajiyupytorchshixianbingkaiqihunhejingdu",
+      "context": "动态计算图调试直观，配合编译优化吞吐提升显著。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0011",
+      "gold": "手写融合注意力算子用Triton效率很高",
+      "input": "shouxieronghezhuyilisuanziyongtritonxiaolvhengao",
+      "context": "无需直接啃底层汇编也能把显存带宽吃满。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0012",
+      "gold": "端侧推理对比了CoreML和纯CPU量化",
+      "input": "duancetuiliduibilecoremlhechuncpulianghua",
+      "context": "小批量单字解码下调度开销往往比算力本身更关键。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0013",
+      "gold": "桌面候选窗界面打算用SwiftUI重写",
+      "input": "zhuomianhouxuanchuangjiemiandasuanyongswiftuichongxie",
+      "context": "声明式布局配合毛玻璃材质和动态字体适配更自然。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0014",
+      "gold": "矩阵预填充阶段准备调用Accelerate加速",
+      "input": "juzhenyutianchongjieduanzhunbeidiaoyongacceleratejiasu",
+      "context": "直接走系统原生矩阵协处理器能把长前文压到十毫秒内。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0015",
+      "gold": "多机微服务编排统一迁到了Kubernetes上",
+      "input": "duojiweifuwubianpaitongyiqiandaolekubernetesshang",
+      "context": "声明式副本管理与滚动发布让集群维护轻松不少。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0016",
+      "gold": "前端聚合查询接口改成了GraphQL方案",
+      "input": "qianduanjuhechaxunjiekougaichenglegraphqlfangan",
+      "context": "按需声明字段有效减少了移动端冗余流量开销。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0017",
+      "gold": "双向实时推送通道基于WebSocket维持长连接",
+      "input": "shuangxiangshishituisongtongdaojiyuwebsocketweichizhanglianjie",
+      "context": "加上心跳保活与断线重连后消息延迟稳定在几十毫秒。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0018",
+      "gold": "登录系统今年全面升级支持Passkey免密认证",
+      "input": "dengluxitongjinnianquanmianshengjizhichipasskeymianmirenzheng",
+      "context": "基于硬件安全芯片的公钥签名彻底告别短信验证码。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0019",
+      "gold": "浏览器端运行轻量模型开始尝试WebGPU加速",
+      "input": "liulanqiduanyunxingqingliangmoxingkaishichangshiwebgpujiasu",
+      "context": "脱离旧图形接口限制后前端也能调用通用并行计算。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0020",
+      "gold": "多步骤工具调用编排试了一下LangGraph框架",
+      "input": "duobuzhougongjudiaoyongbianpaishileyixialanggraphkuangjia",
+      "context": "显式状态图和断点恢复让长流程排错清晰很多。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0021",
+      "gold": "本地一键拉起量化模型常用Ollama命令行",
+      "input": "bendiyijianlaqilianghuamoxingchangyongollamaminglingxing",
+      "context": "拉取权重和暴露本地兼容接口一条指令全部搞定。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0022",
+      "gold": "开源模型权重和数据集大多托管在HuggingFace上",
+      "input": "kaiyuanmoxingquanzhongheshujujidaduotuoguanzaihuggingfaceshang",
+      "context": "版本管理和模型卡片让学术界复现实验方便了许多。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0023",
+      "gold": "数仓分析平台近期在评估Databricks和自建方案",
+      "input": "shucangfenxipingtaijinqizaipinggudatabrickshezijianfangan",
+      "context": "湖仓一体架构把批处理和机器学习特征库打通了。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0024",
+      "gold": "跨云分析查询团队以前用过Snowflake服务",
+      "input": "kuayunfenxichaxuntuanduiyiqianyongguosnowflakefuwu",
+      "context": "存算分离弹性扩容在月底报表高峰期非常省心。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0025",
+      "gold": "组件库样式全部统一成了Tailwind原子类",
+      "input": "zujiankuyangshiquanbutongyichengletailwindyuanzilei",
+      "context": "不再需要来回翻找层叠样式表，重构页面快了很多。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0026",
+      "gold": "轻量级静态博客站点我用Astro搭的",
+      "input": "qingliangjijingtaibokezhandianwoyongastrodade",
+      "context": "默认零前端脚本输出让首屏加载分数直接拉满。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0027",
+      "gold": "包管理和脚本运行最近换成了Bun工具链",
+      "input": "baoguanlihejiaobenyunxingzuijinhuanchenglebungongjulian",
+      "context": "原生编译实现把冷启动和依赖安装压缩到一秒以内。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0028",
+      "gold": "底层系统工具越来越多人在关注Zig语言",
+      "input": "dicengxitonggongjuyuelaiyueduorenzaiguanzhuzigyuyan",
+      "context": "显式内存分配器与无隐藏控制流设计非常克制优雅。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0029",
+      "gold": "高并发消息路由服务用Elixir写起来很稳",
+      "input": "gaobingfaxiaoxiluyoufuwuyongelixirxieqilaihenwen",
+      "context": "轻量级隔离进程与监督树天生适合容错长连接。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0030",
+      "gold": "缓存集群从旧版本平滑迁移到了Valkey分支",
+      "input": "huancunjiquncongjiubanbenpinghuaqianyidaolevalkeyfenzhi",
+      "context": "协议完全兼容且社区开源治理路线更加透明。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0031",
+      "gold": "海量埋点事件削峰填谷全部交给Kafka队列",
+      "input": "hailiangmaidianshijianxuefengtianguquanbujiaogeikafkaduilie",
+      "context": "顺序磁盘追加与分区消费保证了百万级吞吐稳定。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0032",
+      "gold": "实时流式风控特征计算跑在Flink作业上",
+      "input": "shishiliushifengkongtezhengjisuanpaozaiflinkzuoyeshang",
+      "context": "精确一次状态快照让分钟级统计结果分毫不差。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0033",
+      "gold": "离线特征定时编排调度目前还在用Airflow管理",
+      "input": "lixiantezhengdingshibianpaidiaodumuqianhaizaiyongairflowguanli",
+      "context": "有向无环图依赖视图和失败重试告警一目了然。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0034",
+      "gold": "多云基础设施编排统一用Terraform声明维护",
+      "input": "duoyunjichusheshibianpaitongyiyongterraformshengmingweihu",
+      "context": "所有网络策略与实例规格纳入版本控制审计留痕。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0035",
+      "gold": "监控面板把延迟分位数全部画在了Grafana上",
+      "input": "jiankongmianbanbayanchifenweishuquanbuhuazailegrafanashang",
+      "context": "一眼就能看出每次发版前后尾延迟有没有异常毛刺。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0036",
+      "gold": "服务指标采集底层接入了Prometheus时序库",
+      "input": "fuwuzhibiaocaijidicengjieruleprometheusshixuku",
+      "context": "拉取模型配合多维标签查询定位异常节点非常快。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0037",
+      "gold": "线上崩溃堆栈和异常告警第一时间进Sentry看板",
+      "input": "xianshangbengkuiduizhanheyichanggaojingdiyishijianjinsentrykanban",
+      "context": "自动聚合相似堆栈并关联提交记录大大缩短了排障时间。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0038",
+      "gold": "敏捷迭代需求看板团队换成了Linear管理",
+      "input": "minjiediedaixuqiukanbantuanduihuanchenglelinearguanli",
+      "context": "极速键盘流操作和清爽界面让工程师真正愿意更新进度。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0039",
+      "gold": "日常办公协作文档和日程全部跑在Feishu上",
+      "input": "richangbangongxiezuowendangherichengquanbupaozaifeishushang",
+      "context": "多维表格与会议妙记大幅减少了跨部门同步成本。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0040",
+      "gold": "周末和朋友出门扫码买单主要用Alipay付款",
+      "input": "zhoumohepengyouchumensaomamaidanzhuyaoyongalipayfukuan",
+      "context": "绑定地铁公交卡之后出门几乎不需要带实体钱包。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0041",
+      "gold": "做旅行攻略和探店打卡现在习惯刷Xiaohongshu看实拍",
+      "input": "zuolvxinggonglvehetandiandakaxianzaixiguanshuaxiaohongshukanshipai",
+      "context": "最新路况和真实避坑帖比传统游记更新快得多。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0042",
+      "gold": "晚上下班懒得做饭直接打开Meituan点一份轻食",
+      "input": "wanshangxiabanlandezuofanzhijiedakaimeituandianyifenqingshi",
+      "context": "半小时送到门口还能顺便把次日早餐牛奶一起买了。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0043",
+      "gold": "新款纯电轿跑试驾预约排满了Xiaomi展厅",
+      "input": "xinkuanchundianjiaopaoshijiayuyuepaimanlexiaomizhanting",
+      "context": "生态互联座舱加上扎实底盘调校吸引了大批科技爱好者。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0044",
+      "gold": "全球新能源销量榜首依然稳居BYD旗下车型",
+      "input": "quanqiuxinnengyuanxiaoliangbangshouyiranwenjubydqixiachexing",
+      "context": "全栈自研电池与混动技术构筑了极强的成本护城河。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0045",
+      "gold": "人形机器人开源控制代码参考了Unitree仓库",
+      "input": "renxingjiqirenkaiyuankongzhidaimacankaoleunitreecangku",
+      "context": "清晰的工具链文档让高校实验室上手验证快了不少。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0046",
+      "gold": "代码补全插件之外我也在对比Windsurf和编辑器内置助手",
+      "input": "daimabuquanchajianzhiwaiwoyezaiduibiwindsurfhebianjiqineizhizhushou",
+      "context": "多文件上下文联动编辑能力决定了一线开发真实体验。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0047",
+      "gold": "欧洲开源大模型生态里Mistral表现一直很亮眼",
+      "input": "ouzhoukaiyuandamoxingshengtailimistralbiaoxianyizhihenliangyan",
+      "context": "紧凑高效的混合专家架构在同等算力下极具竞争力。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0048",
+      "gold": "查技术资料做深度溯源搜索我经常用Perplexity辅助",
+      "input": "chajishuziliaozuoshendusuyuansousuowojingchangyongperplexityfuzhu",
+      "context": "每条结论后面直接附上原始出处链接核验非常方便。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0049",
+      "gold": "开源语音转文字本地部署首选Whisper模型",
+      "input": "kaiyuanyuyinzhuaiwenzibendibushushouxuanwhispermoxing",
+      "context": "中英混合口语识别准确率高且支持多种量化体积。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "mix_0050",
+      "gold": "端侧小模型推理评测这次重点测了Qwen和Gemma系列",
+      "input": "duancexiaomoxingtuilipingcezhecizhongdianceleqwenhegemmaxilie",
+      "context": "词表效率与多语言覆盖直接影响中英混输流畅度。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0121",
+      "gold": "我爱你中国",
+      "input": "woainizhongguo",
+      "context": "每年国庆节广场上响起熟悉的旋律时，大家都会情不自禁轻声唱起。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0122",
+      "gold": "你别再打他了",
+      "input": "nibiezaidatale",
+      "context": "两个小朋友为了抢一只玩具卡车闹起了别扭，妈妈赶紧走过来劝架说。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0123",
+      "gold": "这款迷你音箱音质不错",
+      "input": "zhekuanminiyinxiangyinzhibucuo",
+      "context": "桌面空间本来就紧张，选外设的时候我最看重小巧精致不占地方。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0124",
+      "gold": "你先得摸清楚底细",
+      "input": "nixiandeimoqingchudixi",
+      "context": "接手陌生遗留系统千万别一上来就盲目删代码，一定要先理顺依赖。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0125",
+      "gold": "大家都很爱吃这道菜",
+      "input": "dajiadouhenaichizhedaocai",
+      "context": "外婆拿手的红烧狮子头肥而不腻、汤汁浓郁，每次家庭聚餐最先光盘。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0126",
+      "gold": "他长得不高但是跑得很快",
+      "input": "tazhangdebugaodanshipaodehenkuai",
+      "context": "校运会百米赛道上，这个起跑反应最快的少年冲刺阶段连超三人。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0127",
+      "gold": "这个办法其实并不复杂",
+      "input": "zhegebanfaqishibingbufuza",
+      "context": "把复杂问题拆解成几个独立小模块逐个验证，思路一下子就通透了。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0128",
+      "gold": "秋天到了天气渐渐变凉",
+      "input": "qiutiandaoletianqijianjianbianliang",
+      "context": "早晚出门骑车已经能明显感觉到秋风吹在脸上带着一丝凉意。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0129",
+      "gold": "请把大门关好再出去",
+      "input": "qingbadamenguanhaozaichuqu",
+      "context": "楼道里风很大，临走前顺手检查一下窗户和电源开关更安心。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0130",
+      "gold": "我们之间没有任何秘密",
+      "input": "womenzhijianmeiyourenhemimi",
+      "context": "认识十多年的老同学聚在一起聊天，什么真心话都能坦诚直说。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0131",
+      "gold": "那个小孩很爱看科普书",
+      "input": "nagexiaohaihenaikankepushu",
+      "context": "每次去图书馆他都会在天文和恐龙绘本架前安静坐上一整个下午。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0132",
+      "gold": "她是我最敬爱的语文老师",
+      "input": "tashiwozuijingaideyuwenlaoshi",
+      "context": "中学三年正是因为她的耐心鼓励，我才真正爱上了阅读与写作。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0133",
+      "gold": "这里离大海只有几步路",
+      "input": "zhelilidahaizhiyoujibulu",
+      "context": "推开民宿二楼阳台推拉门，咸湿的海风和浪涛声立刻扑面而来。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0134",
+      "gold": "这件衣服有点肥大不合身",
+      "input": "zhejianyifuyoudianfeidabuheshen",
+      "context": "网购尺码表偏大了一号，试穿完我决定直接联系客服换小一码。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0135",
+      "gold": "请你把这份材料递给我",
+      "input": "qingnibazhefencailiaodigeiwo",
+      "context": "会议马上就要开始了，我先把待会儿汇报要用的图表再过一遍。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0136",
+      "gold": "他们一家人生活得很幸福",
+      "input": "tamenyijiarenshenghuodehenxingfu",
+      "context": "周末一起逛菜市场做顿热乎饭，平淡安稳的日子其实最难得。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0137",
+      "gold": "这个方案看起来非常靠谱",
+      "input": "zhegefangankanqilaifeichangkaopu",
+      "context": "预算清晰、周期合理且风险兜底措施完备，评审组一致通过。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0138",
+      "gold": "明天上午十点准时开会",
+      "input": "mingtianshangwushidianzhunshikaihui",
+      "context": "请各位提前把本周测试报告汇总发到群里，免得现场浪费时间。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0139",
+      "gold": "我待会儿给你回个电话",
+      "input": "wodaihuiergeinihuigedianhua",
+      "context": "现在正好在地铁车厢里信号断断续续听不清楚，出站后立刻联系你。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0140",
+      "gold": "大家一起去食堂吃午饭吧",
+      "input": "dajiayiqiqushitangchiwufanba",
+      "context": "一上午连着改了三个底层模块，肚子早就咕咕叫了，赶紧去补充能量。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0141",
+      "gold": "慢一点开车注意安全",
+      "input": "manyidiankaichezhuyianquan",
+      "context": "刚下过一场小雨路面有点打滑，过弯道和斑马线时记得提前减速。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0142",
+      "gold": "今天下午阳光格外温暖",
+      "input": "jintianxiawuyangguanggewaiwennuan",
+      "context": "趁着难得的好天气，我把阳台的被子和地毯都抱出去晒了晒。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0143",
+      "gold": "这个箱子太沉了我搬不动",
+      "input": "zhegexiangzitaichenlewobanbudong",
+      "context": "里面装满了精装专业词典和旧杂志，得找个人搭把手一起抬上楼。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0144",
+      "gold": "他把所有旧账都算清楚了",
+      "input": "tabasuoyoujiuzhangdousuanqingchule",
+      "context": "离职交接讲究有始有终，财务和物资清单逐项签字确认才放心。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0145",
+      "gold": "山顶的风吹得人神清气爽",
+      "input": "shandingdefengchuiderenshenqingqishuang",
+      "context": "沿着石阶一口气爬了两个小时，看到云海翻涌那一刻所有疲惫全消了。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0146",
+      "gold": "半天没回消息大概在忙",
+      "input": "bantianmeihuixiaoxidagaizaimang",
+      "context": "他下午要连续参加两场客户答辩，咱们先发留言等他空了再看。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0147",
+      "gold": "南山公园的梅花全都开了",
+      "input": "nanshangongyuandemeihuaquandoukaile",
+      "context": "周末一早不少摄影爱好者架着长焦镜头在林间小道拍照赏花。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0148",
+      "gold": "咱们先去买两张高铁票",
+      "input": "zanmenxianqumailiangzhanggaotiepiao",
+      "context": "清明小长假车票特别紧俏，放票那一刻一定要定好闹钟提前抢。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0149",
+      "gold": "老干妈拌面条真是太香了",
+      "input": "laoganmabanmiantiaozhenshitaixiangle",
+      "context": "加班到深夜回家懒得开火炒菜，煮一把挂面加勺辣椒酱最解馋。"
+    },
+    {
+      "suite": "lex_open.mixed_alnum",
+      "id": "zhg_0150",
+      "gold": "可大可小的事情别太纠结",
+      "input": "kedakexiaodeshiqingbietaijiujie",
+      "context": "抓大放小才能守住主线进度，没必要在边角细节上耗费整整两天。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0001",
+      "gold": "索引跟字段有着相应的关系",
+      "input": "suoyingenziduanyouzhexiangyingdeguanci",
+      "context": "成了数据库技术的大势所趋。 Web数据管理是一个很松散的概念，大体上它是指在Web环境下对各种复杂信息的有效组织与集成，进行方便而准确的信息查询和发布。当前Web数据管理的研究开发方向主要包括：半结构化数据管理、Web数据查询、Web信息集成、XML数据管理等。到目前为止，XML 与 Web 数据管理的研究工作中主要集中在如下的一些方面。 随着移动通信技术的迅速发展和投入使用，加上移动智能电话、移动计算机的大量普及，国内外许多研究机构都展开了对移动数据库的研究，并获取了许多有价值的成果。移动数据库技术涉及数据库技术、分布式计算技术以及移动通信技术等多个学科领域，具有较高的学术起点。 数据库的架构可以大致区分为三个概括层次：内层、概念层和外层。 内层：最接近实际存储体，亦即有关数据的实际存储方式。 外层：最接近用户，即有关个别用户观看数据的方式。 数据索引的观念由来已久，像是一本书前面几页都有目录，目录也算是索引的一种，只是它的分类较广，例如车牌、身份证字号、条码等，都是一个索引的号码，当我们看到号码时，可以从号码中看出其中的端倪，若是要找的人、车或物品，也只要提供相关的号码，即可迅速查到正确的人事物。 另外，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0002",
+      "gold": "具有自更新属性",
+      "input": "juuouzigengxinshuxing",
+      "context": "hn D. Gearhart在约翰·霍普金斯大学领导的另一个研究小组也从人类胚胎组织中建立了干细胞株。他们的方法是：从受精后5－9周人工流产的胚胎中提取生殖母细胞。由此培养的细胞株，证实具有全能干细胞的特征。 1 . 全能干细胞，由卵子和精子的融合产生受精卵后，受精卵分裂，而受精卵在形成胚胎过程中八细胞期之前任一细胞皆是全能干细胞。具有发展成独立个体的能力。也就是说能发展成一个个体的细胞就称为全能干细胞，存在争议议题，临床无法使用。 具有形成完整个体的分化潜能，如胚胎干细胞，受精卵就是最高层次的胚胎干细胞。 2 . 多能干细胞，是全能干细胞的后裔，无法发育成一个个体，但具有可以发育成多种组织的能力的细胞。 具有分化出多种细胞组织的潜能，如神经干细胞。一种或多种组织的起源细胞，它能分化出多种类型细胞，但不可能分化出足以构成完整个体的所有细胞。 3 . 次多能干细胞，具有增殖与分化的能力。类似多能干细胞却不相同，多能干细胞的胚胎干细胞可以无限次复制而且尚未分化；多潜能干细胞的前驱细胞仅可有限次数的复制，而且已是较分化的，较接近形成目标细胞。如造血干细胞、神经干细胞 4 . 单能干细胞，只能产生一种细胞类型；但是，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0003",
+      "gold": "公认的技术天才",
+      "input": "gongrendejishutancai",
+      "context": "支撑几年。 特斯拉把车卖给你，就不再拥有车辆硬件，变成了运营你的车辆，从重资产公司变成轻资产公司。在你睡觉的时候，你的车还能帮它挣钱。 戴森公司，就是生产吸尘器和电吹风的那家公司，推出了电动牙刷。 它的特别之处在于，牙刷上有一个摄像头，还有一个照明灯。 它不仅可以让你用手机查看口腔情况，更重要的是，它会根据摄像头拍到的景象，自动判断需要向哪里喷水，加大清洁力度。 我觉得，都已经做到这个程度了，不如做一个自动刷牙器，你张开嘴，它自动就把牙刷完了。 哈佛大学工程学院的工程师，为盲人和视障人士，发明了一款 AI 手杖。 它需要跟手机配合使用。手机利用摄像头、GPS、运动和方向传感器捕捉到实时数据，再结合导航软件，自动找到下一步前进的方向，传给手杖。 手杖则发出各种哔哔声，提示用户到底是向前走，还是向左走或向右走。如果用户走错方向，它还会发出警报声。 我感觉，这个发明确实对于盲人很有价值，但需要手机全程打开，且摄像头还要能拍到街面。这还不如把手机功能集成到手杖上，就可以做出更强的智能手杖。 1、李·霍洛威的悲剧故事（英文） 1981年出生的李·霍洛威（Lee Holloway）是 Cloudflare 的创始工程师，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0004",
+      "gold": "以预测片段如何继续",
+      "input": "yiyucepianduanruhjeixu",
+      "context": " token 的上下文窗口。 在其中等版本中，它有 3.45 亿个参数，包含 24 层，每层有 12 个注意力头。对于梯度下降的训练，使用的批处理大小为 512。 最大的模型，例如 2024 年 2 月推出的 Google Gemini 1.5，可以有一个大小高达 100 万的上下文窗口（1000 万的上下文窗口也“成功测试”）。 其他具有大上下文窗口的模型包括 Anthropic 的 Claude 2.1，其上下文窗口最多有 20 万个 token。 请注意，此最大值指的是输入 token 的数量，输出 token 的最大数量与输入不同，并且通常较小。例如，GPT-4 Turbo 模型的最大输出为 4096 个 token。 模型在生成下一个答案时可以考虑的对话长度也受到上下文窗口大小的限制。如果对话的长度长于其上下文窗口，则在生成下一个答案时只会考虑上下文窗口内的部分，或者模型需要应用某种算法来总结对话中太远的部分。 使上下文窗口变大的缺点包括计算成本更高，并且可能削弱对局部上下文的关注，而使上下文窗口变小可能会导致模型错过重要的长距离依赖关系。平衡它们是一个实验和特定领域的考虑问题。 模型可以预先训练，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0005",
+      "gold": "计算机不仅能学会国际跳棋策略",
+      "input": "jksuanjibujinnengxuehuiguojitiaoqicelve",
+      "context": "务上，系统的表现已能达到甚至超越人类的水平。人工智能的通用性，意味着同一个AI程序能解决上述多种问题，不必为每项任务重新开发算法，这与人类的处理方式相似；但要做到具备思考能力的强人工智能还需时日，比较流行的路线包括统计方法、计算智能和传统意义上的AI。如今已有大量工具用到人工智能，包括搜索和数学优化、逻辑推演。基于仿生学、认知心理学以及概率论、经济学的算法等，也还在逐步探索之中。 对机器或“形式”推理的研究，起源于古代的哲学家和数学家。逻辑学的研究直接催生了艾伦·图灵的计算理论，他提出，一台只要操作简单符号“0”和“1”的机器，就能模拟任意复杂的数学推理过程。这一理论，连同控制论、信息论及神经生物学方面的同期发现，让研究人员开始考虑能不能造一台“电子大脑”。 此外，他们还开辟了日后成为人工智能一部分的多个研究分支，比如1943年沃伦·麦卡洛克与沃尔特·皮茨设计了“人工神经元”，图灵则在1950年提出了“图灵测试”，说明“机器智能”是可能的。 人工智能研究领域正式成立于1956年，标志是达特茅斯学院举行的“达特茅斯会议”。 与会者在20世纪60年代成了该领域的先驱。 他们和学生开发的程序被媒体誉为“令人惊叹”："
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0006",
+      "gold": "几项研究已经证实",
+      "input": "hixiangyanjiuyijingzhengshi",
+      "context": "卵双胞胎的研究也提供了一些人类表观遗传影响的证据。 细菌广泛利用DNA甲基化的表观遗传，控制DNA-蛋白的相互作用。细菌利用DNA腺嘌呤甲基化作为一种表观遗传信号。DNA腺嘌呤甲基化对于细菌在有机体内的毒力很重要，如大肠杆菌，沙门氏菌属，弧菌属，耶尔森氏菌属，嗜血杆菌属和布氏杆菌属。对于甲型变形菌，腺嘌呤甲基化可调节从细胞周期和配对基因转录到DNA复制。对于丙型变形菌，腺嘌呤甲基化为DNA复制，染色体分离，错配修复，噬菌体包装，转座酶活性和基因表达控制提供了信号。 丝状真菌粗糙链孢霉有助于理解胞核嘧啶甲基化在一个突触的模型系统中的控制和功能。在这个有机体内，DNA甲基化抑制转录延伸，与RIP（重复诱导点突变）的基因组防御系统的残余物和沉默基因表达有关。 酵母菌感染性蛋白由一种翻译终止因子的某一构象改变而产生，其子细胞可继承这种改变，并在不利条件下提供一种生存优势。这是表观遗传调节使单细胞有机体能够快速对环境应激产生反应的一个范例。朊病毒可被视为能够诱导表型改变而不修饰基因组的表观遗传中介。 用单分子实时排序方法可以在微生物中直接检查表观遗传标志，聚合酶的敏感性允许在测序时测量一个DNA分子的甲基化和其他修饰。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0007",
+      "gold": "内存大小和内存带宽",
+      "input": "neixundaxiaoheneicundaikuan",
+      "context": "是这种统一内存架构，其他厂商现在也跟进了，AMD 的 Strix Halo、NVIDIA 的 DGX Spark、Intel 的 Core Ultra 和高通的 Snapdragon X 都采用这种架构。除了内存容量大，它的价格也比独立显卡低。 读到这里，你可能会问，既然板载芯片组有这些优点，还有必要购买独立显卡吗？ 回答是，内存有两个指标，除了容量大小，还有一个指标内存带宽。板载芯片组的弱点，恰恰就是内存带宽。 所谓内存带宽，指的是内存向处理器传送数据的速度。虽然 RTX 5090 显存不多，但是内存带宽极大，达到了 1792GB/s，而 AMD 的内存带宽只有 256GB/s。 AI 模型每生成一个 Token，需要处理器从内存中读取整个模型，进行计算。如果内存带宽是 256GB/s，那么 40GB 大小的模型，处理器一秒只能读取6次（256除以40），也就是说每秒只能生成6个 Token（这是理论值，实际可能还达不到）。这样的龟速，谁能忍受？ 即使是内存带宽最大的苹果 M3 Ultra 芯片，带宽为 819GB/s，每秒可以生成20个 Token，远不如 RTX 5090 的 1792GB/s。 所以，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0008",
+      "gold": "可能会使用合成数据",
+      "input": "knenghuishiyonghechengshuju",
+      "context": "对（先前合并的）n-gram 再次合并为更长的 n-gram，直到获得规定大小的词汇表。 训练标记器后，任何文本都可以被它标记，只要它不包含未出现在初始 uni-gram 集中的字符。 基于从主要英语语料库中提取的频率的标记词汇表对一个普通英语单词使用尽可能少的标记。然而，由这种针对英语优化的标记器编码的另一种语言的普通单词被分成次优数量的标记。对于某些语言，例如缅甸掸语，GPT-2 标记器每个单词最多可以使用 15 倍的标记。与英语相比，葡萄牙语和德语等更广泛使用的语言也“溢价 50%”。 贪心标记化还会导致文本补全出现微妙的问题。 在训练 LLM 的背景下，数据集通常通过删除低质量、重复或有害数据来清理。 清理后的数据集可以提高训练效率并提高下游性能。训练过的 LLM 可用于清理数据集以训练进一步的 LLM。 随着网络上 LLM 生成内容的比例不断增加，未来的数据清理可能包括过滤掉此类内容。如果内容与人类文本相似（使过滤变得困难）但质量较低（降低在其上训练的模型的性能），则 LLM 生成的内容可能会带来问题。 训练最大的语言模型可能需要比自然可用的更多的语言数据，或者自然发生的数据质量不够。在这些情况下，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0009",
+      "gold": "提出土地利用方案",
+      "input": "richutudiliyongfangan",
+      "context": "等各种学习方法。 指的是人类产生新思想、新发现、新方法、新理论、新设计，创造新事物的能力。它由知识、智力、能力、个性及潜意识等各种因素共同作用而成。这个领域人类目前仍遥遥领先AI，但AI也在急起直追，主要方向包括AI作曲、AI作诗、AI小说、AI绘画、AI设计等。 智能指的是人类深刻了解人、事、物的真相，能探求真理、明辨是非，进而过上有意义的生活的能力。这个领域牵涉人类的自我意识、自我认知与价值观，是目前AI尚未触及、也最难模仿的部分。 人工智能在机器视觉、指纹识别、人脸识别、视网膜识别、虹膜识别、掌纹识别、专家系统、自动规划、无人载具等上面得到了应用。 人工智能也被用于许多不同领域。机器人可以在餐馆和商店工作，参与城市基础设施的维护；人工智能用于管理运输系统和自动驾驶车辆，也出现在垃圾收集、空气质量监测等城市服务中。许多城市主动利用大数据和人工智能，通过改善基础设施的能源、计算能力和连接性来换取更高的经济回报。 人工智能降低了行政成本、缩短了处理时间，许多政府开始把它用于各种公共服务。例如，移民流程的自动化减少了处理时间并提高了效率。人工智能代理还能协助城市规划者，基于目标导向的蒙特卡罗树搜索进行场景规划，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0010",
+      "gold": "如神经干细胞",
+      "input": "rushenjinggansibao",
+      "context": "美国有两个小组分别培养出了人类的多功能干细胞： James A. Thomson在威斯康星大学领导的研究小组从人类胚胎组织中培养出了干细胞株。他们使用的方法是：人卵体外受精后，将胚胎培育到囊胚阶段，提取inner cell mass细胞，建立细胞株。经测试这些细胞株的细胞表面marker和酶活性，证实他们就是全能干细胞。用这种方法，每个胚胎可取得15－20干细胞用于培养。 John D. Gearhart在约翰·霍普金斯大学领导的另一个研究小组也从人类胚胎组织中建立了干细胞株。他们的方法是：从受精后5－9周人工流产的胚胎中提取生殖母细胞。由此培养的细胞株，证实具有全能干细胞的特征。 1 . 全能干细胞，由卵子和精子的融合产生受精卵后，受精卵分裂，而受精卵在形成胚胎过程中八细胞期之前任一细胞皆是全能干细胞。具有发展成独立个体的能力。也就是说能发展成一个个体的细胞就称为全能干细胞，存在争议议题，临床无法使用。 具有形成完整个体的分化潜能，如胚胎干细胞，受精卵就是最高层次的胚胎干细胞。 2 . 多能干细胞，是全能干细胞的后裔，无法发育成一个个体，但具有可以发育成多种组织的能力的细胞。 具有分化出多种细胞组织的潜能，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0011",
+      "gold": "称由于各大人工智能公司不负责任地竞争",
+      "input": "chengyouyugedarengongzhinenggongsibuhuzerendejingzheng",
+      "context": "工智能导致的失业、基于人工智能的舆论操纵、自主武器的开发、人工智能辅助的网络攻击，以及利用人工智能设计生物武器等。此外，该领域还讨论了一些更具推测性的长远风险，例如未来通用人工智能脱离人类控制，或人工智能被用于创建永久性的专制政权。 并非所有研究者都认同对通用人工智能的担忧。吴恩达在2015年曾提出一个广为人知的类比，认为这种忧虑好比“人类尚未登陆火星，便开始忧虑火星上的人口过剩问题”，意指当前担心还为时过早。另一方面，斯图尔特·J·罗素则主张采取更谨慎的立场，认为回顾人类在技术上的创造力，不应轻易断言此类风险不可能出现。 关于人工智能技术所带来风险的严重性及其主要根源，研究者们之间存在着显著的观点分歧 ，尽管调查显示专家们对后果严重的风险非常重视。在两项针对人工智能研究人员的调查中，受访者总体上对人工智能持乐观态度，但认为高级人工智能造成“极其糟糕（例如人类灭绝）”后果的可能性仅为5% 。在2022年一项针对自然语言处理领域的调查中，37%的受访者同意或勉强同意人工智能的决策有可能导致“至少与全面核战争一样糟糕”的灾难。曾任职于OpenAI的Anthropic研究人员雅各布·考克森在2026年9月发出警告，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0012",
+      "gold": "动画研究是曲面或其他的对象",
+      "input": "donghuayanjiushiqumiianhuoqitadeduixiang",
+      "context": "关系。事实上，图形学也把可以表示几何场景的曲线曲面造型技术和实体造型技术作为其主要的研究内容。同时，真实感图形计算的结果是以数字图象的方式提供的，计算机图形学也就和图像处理有着密切的关系。 图形与图像两个概念间的区别越来越模糊，但还是有区别的：图像纯指计算机内以位图形式存在的灰度信息，而图形含有几何属性，或者说更强调场景的几何表示，是由场景的几何模型和景物的物理属性共同组成的。 计算机图形学的研究内容非常广泛，如图形硬件、图形标准、图形交互技术、光栅图形生成算法、曲线曲面造型、实体造型、真实感图形计算与显示算法、非真实感绘制，以及计算可视化、计算机动画、自然景物仿真、虚拟现实等。 这个科学广义的分支学科，可大致可分为以下几类 影像拟真/渲染：研究模拟光线传递效果的算法 几何学的一个分支，研究将三维对象用离散数字表示。因为模型的外观很大程度上取决于它的外表面，所以边界表示法是最常用的。对于大多数模型来说二维表面很好的表示方法，虽然他们可能是非流形。 多边形网格是最常见的表示形式，尽管基于点的表示方法最近开始变得受欢迎，这些表示方法被称作拉格朗日。另外，一些变形曲面可以进行许多拓扑变化（如流体就是最显著的例子）。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0013",
+      "gold": "用来过滤掉机器人",
+      "input": "yonglaifuolvdiaojiqiren",
+      "context": "（@yanghan-pp 投稿） 4、GPS 是不是美军的通信中转站？（英文） GPS 信号包含一些随机序列，没人知道它们的含义。一位密码学家最近提出，这可能是美军在向某些设备发送新的密钥。 虽然没有证据，但在技术上，这是完全可行的，而且是很聪明的主意。 5、我希望 Deno 继续走它的路（英文） Deno 最近一直在向 node.js 靠拢，作者认为这是错的，Deno 应该坚持它自己的方式，变成另一个 node.js 并无意义。 6、你绝对猜不到，谁发明了第一部无线电话（英文） 一般认为，电话是亚历山大·贝尔发明的，但你可能不知道，第一部无线电话也是他发明。 他发现，对着镜子说话，镜子里的形状发生了极其细微的变化。他由此想到，可以通过反射光来传递声音。 上图是他对着镜子说话，再将光反射到另一面镜子，最后还原出声音。但是这需要晴天，以及准确的光学对焦，根本无法推广。 一个基于网页的视频编辑器，全部离线操作，底层是 ffmpeg.wasm。 一个开源的本地中间人代理，用来拦截本地流量，查看通信细节，有网页操作界面。 一个 React 组件库，提供 AI 应用开发所需的各种组件。 开源的 Captcha 替代品，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0014",
+      "gold": "对低阶层者而言",
+      "input": "duidijiscengzheeryan",
+      "context": "及时搬迁到较便宜的地区。也有人认为指数中的购屋部分极度低估了日常生活费用对房价的冲击，亦极度低估了医疗费用在退休者的日常费用中的重要性。 凯恩斯曾经说过一句话：“透过连续的通货膨胀过程，政府可以秘密地、不为人知地没收公民财富的一部分。用这种办法可以任意剥夺人民的财富，在使多数人贫穷的过程中，却使少数人暴富。” 稳定的小幅度通货膨胀一般会被认为对经济有益。其中一个原因是某些价格难以重新谈判降价，特别是对薪资与合同而言更是如此。所以物价若缓步上涨，则相关的价格便较易于调整。有多种物价会抗拒降价（黏性价格），而倾向于不断上涨。所以试图达到零通货膨胀（物价维持平准）的做法会导致其他行业的价格、盈利、与雇员数降低。所以，若干公司的执行部门视温和的通货膨胀为“润滑商业巨轮”。追求完完全全的价格稳定会带来极具毁灭性的通货紧缩（物价持续降低），将导致破产与经济衰退，甚至是经济萧条。 金融体系视通货膨胀之“潜在风险”为高于储蓄累积财富的基本投资诱因。换句话说，通货膨胀就是市场对金钱的时间价值之措辞。也就是说，因为今天的一元较明年的一元更具价值，所以未来的资本价值在经济学上有所扣减。此种观点视通货膨胀为对未来资本价值的不确定性。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0015",
+      "gold": "也警示了人们基因编辑技术可能具有的伦理问题",
+      "input": "yejingshilerenmenjiyinbianjijishukenengjyuoudelunliwenti",
+      "context": "因操作所涉及的基本机制，是由限制酶内切核酸酶识别目标基因组位点并结合效应DNA结合域、目标DNA中的双股DNA断裂，并透过同源定向重组或非同源性末端接合修复双股DNA断裂。 基因组编辑技术始于1990年代，早于目前常见的基于核酸酶的基因编辑平台的出现，但由于编辑效率低下，其应用受到限制。利用工程核酸酶进行基因组编辑，通过三类的人工核酸酶—— 包括锌指核酸酶、类转录活化因子核酸酶和 CRISPR-Cas9 ——进行基因编辑的技术被Nature Methods选为2011年年度技术 。其中，CRISPR-Cas9技术也被Science选为2015年度重要技术突破。 至2015年，除以上三类酶以外，归巢核酸内切酶也成为基因编辑技术所使用的酶之一。到2017年，已有九类酶可用于基因编辑技术。 基因编辑中使用的核酸酶通过选择性切断DNA上的特异性位点产生双股DNA断裂，随后经由非同源性末端接合或同源重组修复断裂，在此过程中引入碱基改变。 2019年3月，中国科学家贺建奎声称其通过 CRISPR-Cas9 技术实现了对两名婴儿的 CCR5基因编辑从而使其获得了艾滋病的天生抗性。此做法引起了相关学界的巨大震动和对其的指责，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0016",
+      "gold": "这当然做不到",
+      "input": "zhedangrsnzuobudao",
+      "context": "三角形。 这意味着，这个三角形可以放进一个更大的相似三角形。 这个更大的三角形，内部每个三角形成员都可以做同样的分割。 因此，这个相似三角形可以用来无限平铺，比如作为地板和墙壁的瓷砖。这被称为风车平铺（Pinwheel tiling）。 一位瑞士艺术家专门创作碎玻璃艺术品。 他的作品远看是一幅画作，近看却是敲碎的玻璃。 我加入谷歌时，被要求去负责谷歌文档的安卓 App。 这个产品原来由澳大利亚团队负责，我们从他们手里，拿到了 App 的控制权，但是没人跟我们交接，没人告诉我们应该如何处理这些代码、哪些地方需要注意等等。 我们团队都是新人，主要是应届毕业生，还有一些是从公司其他部门调来的。所以，大家都不了解这个 App 现有的技术基础设施。我们遇到问题，也没人可问。 谷歌的管理非常分散，我的经理同时监管大约25个项目。每过三周，我和她见面半个小时讨论工作。 就这样过了几个月，她都不记得我的项目名称。我看出来了，在现在的项目组里获得晋升是不可能的。 整个部门极度以产品为导向。产品经理做出所有决定，工程师对产品几乎没有影响，只是负责实现产品经理的决定。 很多功能需要两到三个季度来开发，但是排给我们的开发时间是两周。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0017",
+      "gold": "同时其原理大量涉及信息论",
+      "input": "tongshiqiyualnidaliangshejixinxilun",
+      "context": "密码学可分为古典密码学和现代密码学。在西方语文中，密码学一词源于希腊语kryptós“隐藏的”，和gráphein“书写”。古典密码学主要关注信息的保密书写和传递，以及与其相对应的破译方法。而现代密码学不只关注信息保密问题，还同时涉及信息完整性验证（消息验证码）、信息发布的不可抵赖性（数字签名）、以及在分布式计算中产生的来源于内部和外部的攻击的所有信息安全问题。古典密码学与现代密码学的重要区别在于，古典密码学的编码和破译通常依赖于设计者和敌手的创造力与技巧，作为一种实用性艺术存在，并没有对于密码学原件的清晰定义。而现代密码学则起源于20世纪末出现的大量相关理论，这些理论使得现代密码学成为了一种可以系统而严格地学习的科学。 密码学是数学和计算机科学的分支，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0018",
+      "gold": "一位经常采访他的主持人问他",
+      "input": "yiweijingchangcaifangtadezhuchirenweenta",
+      "context": "以获得55.6美元的利润，其次是微软36.1美元，第三是谷歌的32.8美元。 苹果公司的利润率26.9美元，只排名第五。但是，它是硬件公司，更新换代极快的 IT 制造业能有这样的利润率，其实更惊人。 致 AI 代理：去其他地方冲击高分吧，没必要黑我们。 我的收入来自图书销售，2024年还足以维持我的生活，2026年却变为零。 我的博客和书籍都是免费在线阅读，它们的访问量增长迅猛，已经超出了我的承受能力。几乎所有流量都来自 AI 爬虫，所以没有任何广告收入。 因此，我决定将我的博客和书籍下线，以便决定下一步该怎么做。 Axel Rauschmayer，著名的技术作家，解释为什么将自己的网站下线 我觉得，AI 个人助理用处不大。我一年也就点五次外卖，根本不需要它代劳，我平时也不怎么收到邮件，自己管理日程安排也挺方便的。 我真正觉得它好用的地方是，它可以自动收集和处理网上的大量数据。它能够快速扫描1000个 Youtube 频道，找到匹配我兴趣的视频。 《Meta 的 Muse 非常适合网页抓取》 几乎所有人都夸大了中国模型对美国模型公司的威胁，其实那只是美国模型供不应求的结果。 一个艺术家得了晚期癌症，即将死去。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0019",
+      "gold": "因为理论上随着每一电闸记录比特数的增加",
+      "input": "yinweiljlunshangsuizhemeiyidianzhajilubiteshudezengjia",
+      "context": "读取，会导致在同一区块中相近的记忆单元内容改变（变成写入动作）。这即是所谓的读取干扰。会导致读取干扰现象的读取次数门槛介于区块被抹除间，通常为10万次。假如连续从一个记忆单元读取，此记忆单元将不会受损，而受损却是接下来被读取的周围记忆单元。 为避免读取干扰问题，闪存控制器通常会计算从上次抹除动作后的区块读取动作总次数。当计数值超过所设定的目标值门槛时，受影响的区块会被复制到一个新的区块，然后将原区块抹除后释放到区块回收区中。原区块在抹除动作后就会像新的一样。若是闪存控制器没有即时介入时读取干扰错误就会发生，如果错误太多而无法被ECC机制修复时就会伴随着可能的数据丢失。目前此物理现象问题透过SSD上控制芯片的算法改善。 闪存的另一个问题是掉速，会随着写入次数增加而降低速度，若接近装满时速度也会下降，所以使用时尽量让其保留一定的空闲空间较好，是用户必须改变的使用习惯。同时厂商设计上会通过OP（冗余资源）、磨损均衡等等技术来减缓掉速。 原因包括耗损平均技术的副作用、控制芯片及固件的优劣等。目前较佳的解决方案是Secure Erase及提高更换频率。在量产之前TLC架构相较于SLC和MLC产品的速度，原本也令人质疑，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0020",
+      "gold": "而且是夜行性动物",
+      "input": "erqieshuyexingxingdongwu",
+      "context": "满了，但那都是准备提交给机器的一些下意识的念头。真正属于我的东西，我还在摸索着寻找它，就像你在曾经居住过但已搬走的公寓里摸索着寻找电灯开关一样。 我努力回想上次不用 AI 生成东西是什么时候，大概六个月前吧。 我还想了一下周末的安排。我打开了四个浏览器标签页，其中三个是 AI 的对话页，另一个是给我妹妹的生日祝福，写了一半，这种内容最好不要让 AI 写，但我又觉得自己根本想不出来应该怎么写。 周五，我又回去上班了。电脑屏幕显示，老张本周蝉联 Token 排行榜榜首，这是他连续第九周蝉联了。 首席执行官从我桌前走过，拍了拍我的肩膀，又回来了，他说，你的 Token 消耗量怎么样？ 人类已经有几千年没有驯化新的动物了，现在可能出现了一种新的驯化动物，那就是浣熊。 一项研究发现，生活在美国城市里面、依靠人类垃圾填饱肚子的浣熊，生理性格特征发生了一些变化。 它的脸变小了，鼻子变短、也不再害怕人，表明正处在驯化的早期阶段。 查尔斯·达尔文在19世纪发现，驯化的动物会出现一些明显特点，比如脸短、大脑缩小、耳朵下垂、皮毛上有白色斑块，这些被称为驯化综合征。 但是，浣熊好奇心极强，会持续抓咬拆家，喜欢翻垃圾桶，也没有服从性，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0021",
+      "gold": "便成为一个程式",
+      "input": "bianchengweigigechengshi",
+      "context": "合成生物学是将生物科学应用到日常生活中的一种崭新方式。英国伦敦的皇家科学院认为：合成生物学结合了其他领域的知识与工具，涉及的领域包括系统生物学、基因工程、机械工程、机电工程、信息论、物理学、纳米技术及电脑模拟等等。 目前，合成生物学已在多个行业落实应用，例如农业、能源、制造业及医学等等。 合成生物学家试图创造出一种以脱氧核糖核酸编写的语言。为了达此目的，需要设计脱氧核糖核酸片段，而这些脱氧核糖核酸片段已经获得标准化处理，能与其他片段轻易连结。每个片段代表着个别指示，而将它们组合起来，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0022",
+      "gold": "但他没有发现空气中的物质也参与了有机物的形成",
+      "input": "dantameiyoufaxiankongqizhongdewuzhiyecanyuleyoujiwueexingcheng",
+      "context": "后通过食物链将生物能传递给其它营养级更高的生物供其生存和种群繁衍。光合作用因此是除深海以外绝大多数生态系统赖以维持的关键，也是地球碳循环和氧循环中最重要的一环。 许多现生的微生物仍保留了不产氧光合作用的初级生产方式。一些厌氧菌（如绿硫细菌、紫细菌、酸杆菌和太阳杆菌）主要用菌绿素分解硫化氢获取氢离子和二氧化碳发生固碳反应并产生碳水化合物和硫，这种光合方式曾在硫化缺氧的元古宙中期十亿年期间占据生物圈主流；除此之外，一些古菌（如盐杆菌）可以用基于视黄醛的视紫质（菌紫质）来吸收绿光（因此呈现紫色）驱动离子泵直接生产三磷酸腺苷，这种更简单直接的光合作用很可能在古太古代就已经出现（参见紫色地球假说），是地球史上最早的一种利用光能生产有机物的生化现象，但在大氧化事件和休伦大冰期之后被彻底边缘化，现今这类古菌只能作为嗜极生物存在于其它生物都难以生存的火山硫磺温泉与缺氧的高盐湖泊和盐田中。 虽然一些在光合作用中的步骤仍不能被完全理解，但是整体的光合方程式自19世纪以来是已知的。 古希腊哲学家亚里士多德认为，植物生长所需的营养全来自土中。 1642年比利时人范·海尔蒙特做了“柳树实验”，推论植物的重量主要不是来自土壤而是来自水。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0023",
+      "gold": "从而在极少量特定任务数据下实现或增强特定功能",
+      "input": "congerzqijishaoliangtedingrenwushujuxiashixianhuozengqiangtedinggongneng",
+      "context": "大型语言模型，也称大语言模型，简称大模型，是一种基于人工神经网络的语言模型。其名称中的“大型”指模型具有庞大的参数量以及巨大的训练数据规模。大语言模型通常采用自监督机器学习，能够在海量无标注的文本上训练。大语言模型专为自然语言处理任务而设计，尤其是语言生成。其中包含Gemini和GPT-4o在内的部分模型具有多模态功能，能够同时处理文字、图片、音频和视频等不同输入形式。大多数LLM采用了生成式预训练变换器 ，它们为ChatGPT、Gemini和Claude等聊天机器人提供了核心功能。这些模型能够预测人类语言语料库中固有的句法、语义和本体信息，且展示出相当多训练期间“记住”的关于世界的常识。但它们也继承了训练数据中存在的误差和偏差。 由于大语言模型的记忆和泛化能力强大，其通常能用作通用模型：即使在没有针对特定任务（例如情感分析、命名实体识别、文本翻译、摘要生成或数学推理）进行训练的情况下，LLM往往也能够在这些任务中表现出色。 而这些功能以往通常需要定制系统才能实现。 此外，基于其跨任务泛化能力，也可以针对特定任务对LLM进行微调，或通过提示工程进行引导，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0024",
+      "gold": "有助于推断谁在车上",
+      "input": "youzhuyutiiduansheizaicheshang",
+      "context": "话的间隔特别久，下一次输入跟上一次之间超过了10分钟，缓存就被删除了，模型收到上一轮的提示词，就不得不重新计算，收取的费用就变成了1元。 由于缓存命中与未命中之间，有巨大的价差。用户的 AI Agent 工具往往会想办法，尽可能延长缓存的保存时间。 当用户长时间不操作、也不退出的时候，大多数 AI Agent 会每隔30秒，自动向服务器发送一个请求，让缓存保存激活状态。 有些模型有专门的缓存激活接口，还有一些没有。这时可以用笨办法，Agent 自动重复发送一次以前的提示词，确保缓存激活。 不过，激活请求也会产生费用。每隔30秒发送一次，如果10分钟没有输入，就会发送20个激活请求。时间一长，费用也不低。 前面说过了，现在各家模型的实际缓存期限，最短也有5分钟，因此30秒一次的激活请求，似乎频率太高了。所以，最新的建议是，可以改成每4分钟自动激活一次缓存。 1、带蓝牙识别的交通摄像头 一家美国创业公司推出一种交通摄像头，不仅能识别车牌号，还能识别蓝牙设备。 公路上的交通摄像头，一般来说只能拍到车牌，不能识别谁在开车。 这个新型摄像头就能解决这个问题。它还能捕捉蓝牙信号，从而将蓝牙设备的 MAC 地址跟车牌绑定，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0025",
+      "gold": "以绕过安全措施",
+      "input": "yiraogguoanquancuoshi",
+      "context": "度地错误分类。在2017年的一项研究中发现尽管扰动通常足够大，可以被感知，但这仍然是神经网络面临的一个问题。 对抗鲁棒性与系统安全性密切相关。研究者已证实，一段听上去正常的音频，可以在不被人类察觉的情况下被精确修改，使语音转文本系统将其转录为攻击者预设的任意文字。网络入侵检测系统和恶意软件检测系统同样需要具备对抗鲁棒性，因为攻击者会专门设计绕过检测的手段。 用于评估其他人工智能系统输出的模型（称为奖励模型）同样需要具备对抗鲁棒性。在训练语言模型时，奖励模型通常用于评估模型回复的质量，语言模型则被训练以最大化这一评分。研究者发现，如果语言模型训练时间过长，它会逐渐发现并利用奖励模型评分机制中的漏洞，从而获得高分，但在真正需要完成的任务上表现反而变差。这一问题可通过提高奖励模型自身的对抗鲁棒性来缓解。 更广泛而言，任何用于评估其他AI系统的人工智能系统都必须具备对抗鲁棒性——即在面对恶意输入时仍能保持可靠性能的能力。这一要求同样适用于监控工具，因为它们也可能成为被攻击者篡改以获取更高奖励评分的突破口。 大型语言模型可能容易受到提示注入和模型窃取的攻击，并可能被用于生成虚假信息。提示注入是指将指令嵌入到提示信息中，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0026",
+      "gold": "在纤毛虫像是四膜虫和草履虫中",
+      "input": "zaixianmaochongxianghsisimochonghecaolvchongzhong",
+      "context": "制作用。这些长非编码 RNA 也有助于基因组印记和 X 染色体失活。 在蜜蜂群居昆虫等无脊椎动物中，长非编码 RNA 被检测为一种可能的表观遗传机制，通过等位特异性基因（来自父系或母系）决定攻击行为。 朊毒体是蛋白质有传染性的部分。通常，蛋白质折叠成执行不同细胞功能的不相关的单元，但有些蛋白质也能形成有传染性的构象状态，如已知的感染性蛋白质。虽然曾经认为朊毒体具备将相同蛋白质的其他原生状态催化转变为一种有传染性构象状态的能力，但在以后的研究中，又认为其是表观遗传的代理，具有不修饰基因组而引起表型改变的能力。 真菌朊毒体被认为具有表观遗传，原因是由感染性蛋白质引起的感染性表型能够不修饰基因组而遗传。1965年和1971年在酵母菌中发现的PSI+和URE3，是这种感染性蛋白质中研究最为充分的两个。朊毒体可以通过抑制表型效应蛋白的聚集,从而降低蛋白质的活性。在PSI +细胞,Sup35蛋白质的损失(参与翻译终止)导致核糖体终止密码子翻译率更高,抑制其他基因中无意义突变。Sup35形成朊毒体的能力可能一直存在。它可以赋予细胞适应性优势，使之能够切换到PSI+状态，表达休眠基因，而通常，这些特性被终止密码子突变所抑制。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0027",
+      "gold": "即能量密度与频率无关",
+      "input": "jinengliangmiduyupinkvwuguan",
+      "context": "力随机背景辐射的观测是引力波天文学最重要的课题之一。 与一般情形下的引力波用平均振幅描述不同，引力波的随机背景辐射通常用波场的能量密度描述，这种随机背景辐射可以来自任何天体（例如双白矮星等双星发出的迷惑噪声），也可以来自大爆炸。对于宇宙学中的场，一般要将这个场的能量密度归一化到宇宙的临界密度。尽管现在还不确定引力波场的能量密度的具体数值，但在当代宇宙学的框架下，背景辐射的能量密度受到太初核合成、微波背景辐射以及脉冲星计时的约束：太高的能流密度会破坏太初核合成理论的成立，太高的能量涨落则与实际各向异性非常小的微波背景辐射不符，而对毫秒脉冲星计时的观测证实了引力波的背景辐射强度不足以高到使脉冲星信号间隔发生可观测变化的程度。 在描述早期宇宙的暴胀模型中，引力子在普朗克时期内产生，并有可能按照引力场和其他场的自由度均分，这就形成了其温度相当于微波背景辐射的引力波的热背景辐射。其后宇宙进入暴胀时期，暴胀对最初质量密度的形成提供了足够大的微扰，这种机制使星系能够形成。而这些微扰则以引力场微扰的形式传播至整个宇宙形成了随机背景辐射。引力波形成的随机背景辐射被认为是各向同性、静态且无偏振的。而暴胀理论预言下的频谱是平坦的，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0028",
+      "gold": "非人类的人工智能",
+      "input": "feirenleidrengongzhineng",
+      "context": "吁国际合作以应对人工智能带来的挑战和风险。 2024年5月，在AI首尔峰会上，16家全球人工智能科技公司同意在人工智能发展方面做出安全承诺。 2026年3月，联合国召开了独立国际人工智能科学小组的首次会议，该小组是一个由40名专家组成的机构，根据《全球数字契约》设立，旨在就人工智能的社会影响编制年度循证报告。 人工智能是自然科学和社会科学的一门交叉学科。 人工智能一个比较流行的定义、也是该领域较早的定义，来自当时麻省理工学院的约翰·麦卡锡。他在1956年的达特茅斯会议上提出：人工智能就是要让机器的行为看起来就像是人表现出的智能行为。不过这个定义似乎忽略了强人工智能的可能性（见下）。另一个定义则指，人工智能是人造机器所表现出来的智能。总体来讲，目前对人工智能的定义大多可分为四类，即机器“像人一样思考”、“像人一样行动”、“理性地思考”和“理性地行动”。这里的“行动”应广义理解为采取行动、或制定行动的决策，而不是肢体动作。 强人工智能观点认为“有可能”制造出“真正”能推理和解决问题的智能机器，而且这样的机器将被认为是有知觉、有自我意识的。强人工智能可以有两类： 人类的人工智能，即机器的思考和推理就像人的思维一样。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0029",
+      "gold": "常用于视觉图像分析",
+      "input": "changoyngyushijuetuxiangfenxi",
+      "context": "神经网络是在动物、人类或计算机系统中形成神经系统结构的神经元互联群或神经元模拟，可能指： 神经回路，是由生物的神经元、细胞、触点等组成的神经网络。 动物神经网，是一种径向对称的生物神经系统。 人工神经网络，是一种应用类似于大脑神经突触联接的结构进行信息处理的数学模型。在工程与学术界也常直接简称为“神经网络”或“类神经网络”。 卷积神经网络，一种深度神经网络，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0030",
+      "gold": "而前者则是在特定位置插入基因片段",
+      "input": "erqianzhezeshizaitedingweizhicharujiyinpiansuan",
+      "context": "基因组编辑又称基因组工程、基因编辑，是基因工程的一种，指在活体基因组中进行DNA插入、删除、修改或替换的一项技术。基因组编辑与早期的基因工程技术不同处是在：后者在宿主的基因组中进行随机插入基因物质，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0031",
+      "gold": "这件事的启示是",
+      "input": "zhejianshideqishihsi",
+      "context": "文件，成为了源码的一部分。 以后，我们必须要习惯，Markdown 文档也是源码。 据传，苹果公司最近将发布一款智能家居摄像头。 这款产品最奇特的地方在于，它虽然是摄像头，但是不能录制视频。 你能想象吗，摄像头不能摄像，那还叫摄像头吗？ 它完全依靠 AI 分析周围环境，并报告检测到的内容。比如，陌生人敲门。其他摄像头会提供视频，它只会提供详细的文字描述。 虽然文字处理比较方便，但是很多时候确实需要视频记录（入室盗窃、包裹被盗等等），不知道苹果会如何处理这些情况。 RSA 是一种常用的密钥算法。如果被破解，许多软件顿时就毫无秘密可言了。 RSA 的破解难度，完全取决于它的公钥能否被因数分解。加密位数越多，越难破解，RSA 密钥破解以前的最高纪录是768位（二进制位）。 就是今年9月20日，Anthropic 公司的一位软件工程师宣布，他在 Claude 模型的帮助下，破解了896位的 RSA 密钥。 下面就是他放出来的被破解的密钥，以及这个密钥分解后的两个质因子。 据他透露，他用 Claude 模型将质因数分解的软件库 CADO-NFS 移植到 GPU 运行，在2048个 GPU 上运行了10天，就得到了结果。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0032",
+      "gold": "行星的特性可以由它们的力场",
+      "input": "xingxingdetexingkeyioyutamendelichang",
+      "context": "月球、火星和小行星的样品存在地球上，从它们的母体以陨石的型态来自地球。其中一些因为地球大气的氧化作用和生物圈的渗透已经受到污染，但过去几十年在南极洲采集的陨石几乎完全是原始状态。 来自小行星带的陨石几乎涵盖了所有结构变异类型的陨石：甚至存在来自核-地幔边界的陨石（橄榄陨铁）。地球化学和天文观测的结合，使得HED陨石得以具体的追溯到小行星带的灶神星。 相对已知数量较少的火星陨石提供了洞察火星地壳地球化学的组成，然而无可避免的是缺乏源自火星地壳的何处，也就意味着不能提供约束火星岩石圈演变理论的多变条件。截至2013年7月24日，以在地球上发现65颗来自火星的陨石，多数不是来自南极洲，就是撒哈拉沙漠。 在阿波罗时代，阿波罗计划带回了384公斤的月球样品，3艘前苏联的鲁纳机器人也从月球搜集和送回一些风化层的样本。这些样本提供太阳系在地球旁边的天体成分最全面的记录。过去这几年，月球陨石的数量增加得很快，在2008年4月公认的月球陨石还只有54颗，11颗是美国从南极洲收集的，6颗是日本在南极洲采集的，其余37颗来自非洲、澳洲和中东的沙漠，总质量接近50公斤。 太空探测器不仅能收集可见光的资料，也能收集其它领域的电磁频谱。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0033",
+      "gold": "变成一张线条图",
+      "input": "bianchenygizhangxiantiaotu",
+      "context": " AI 编程开发环境（ADE），有配套的 iPhone 版本。（@jiweiyuan 投稿） 跨平台的图片压缩工具，支持本地文件夹监控、图片格式转换、批量压缩、添加水印、上传图床等功能。（@amiaoapp 投稿） 这个 Chrome 插件以多行平铺的形式，显示当前窗口的所有标签页。（@hezhizheng 投稿） 开源的电子发票整理与报销的桌面工具，连接用户自己的 QQ 或 163 邮箱，批量收集邮件中的发票，完成 OCR 识别、分类归档，并生成 Excel 汇总。（@EthanYoQ 投稿） 在浏览器中搭建场景框架、摆放角色姿势、编写镜头运动和剪辑，然后交给 AI 视频模型更准确生成视频。（@HaD0Yun 投稿） 这个网站提供电子邮件模板，用户只需填入 MarkDown 格式，就会生成一封格式化的电子邮件。 一个统计服务器，记录和监控各种事件，基于 Go 语言和 SQLite 数据库，内置 Web 界面。 SpaceX 公司要在路易斯安那州新建一个星舰基地，这是它的官网，看上去就像科幻电影一样。 一款网页游戏，让用户在实景的旧金山街景地图上漫游，可以指定地点，非常酷。 这个网站可以将某个城市的所有道路，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0034",
+      "gold": "就是经济体所耗货币总量取决于现存货币总量",
+      "input": "jiushijingjitisuohaohuobizonglisngqujueyuxiancunhuobizongliang",
+      "context": "胀的调查都显示出新古典经济学派学者与一般大众对温和通货膨胀所造成的损害有岐见：公众仍然认为其损害剧烈，而财政型经济学者视其损害为微不足道，许多学者甚至说一点伤害也没有。 因通货膨胀具重分配之性质，反对承受通货膨胀重负的意见落居下风。因为资本利得税为名义数额，所以通货膨胀被主张为与“富人税”一样重要，而低度通货膨胀的社会会倾向于财富凝结。 货币幻觉又被称为金钱幻觉，指的是在通货膨胀的情况下，人们误以为自己的财富提升了。举例来说，当劳工薪水提高2%，但通货膨胀率为3%（物价上涨3%），名义薪资收入提升2%此时劳工们会认为薪水比以往增加，由于物价也上涨，实际上薪资价值削减了1%。经济家认为货币幻觉是心理问题，当人们认为自己获得的货币提高，但却忽略了通货膨胀(物价上涨)就会产生货币幻觉。 不同学派对通货膨胀的起因有不同的学说。 对于通货膨胀最广为人知也最直接的理论是：通货膨胀导因于货币供给率高于经济增长。此说主张以比较GDP平减指数与货币供给增长来作测量，并由中央银行设定利率来维持货币数量。此观点不同于下述之奥地利学派者在于其着重于货币之数量而非实质。在货币主义架构下，货币的聚集是重点所在。 货币数量理论，简单的说，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0035",
+      "gold": "人们开发了几种实验性质的编译器",
+      "input": "renmenkaifalejizhongshiyanxingzhedebianyiqi",
+      "context": "编译器是一种计算机程序，它会将某种编程语言写成的源代码（原始语言）转换成另一种编程语言（目标语言）。 它主要的目的是将便于人编写、阅读、维护的高级计算机语言所写作的源代码程序，翻译为计算机能解读、运行的低阶机器语言的程序，也就是可执行文件。编译器将原始程序作为输入，翻译产生使用目标语言的等价程序。源代码一般为高级语言，如Pascal、C、C++、C# 、Java等，而目标语言则是汇编语言或目标机器的目标代码，有时也称作机器代码。 源代码→ 预处理器→ 编译器→ 汇编程序→ 目标代码→ 链接器→ 可执行文件，最后打包好的文件就可以给电脑去判读执行了。 早期的计算机软件都是用汇编语言直接编写的，这种状况持续了数年。当人们发现为不同类型的中央处理器编写可重用软件的开销要明显高于编写编译器时，人们发明了高级编程语言。由于早期的计算机的内存很少，当大家实现编译器时，遇到了许多技术难题。 大约在20世纪50年代末期，与机器无关的编程语言被首次提出。随后，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0036",
+      "gold": "若干国家实施禁止粮食出口政策",
+      "input": "ruoganguojiashishijinzhiliangshichukouizhengce",
+      "context": "问题。”但他也提醒，粮食安全问题比表面看来的要复杂得多。他指出，不论粮食100%由自己生产或是100%进口，只要供应顺畅，从粮食安全的角度来说都没有根本的差异，差别仅是自己生产由自己控制，而进口粮食比较便宜却受控于人。 日本狭长岛屿领土中山地面积广大，可耕地狭小，日本于1961年制定战后“农业基本法”将农业扩大为“粮食、农业及农村”三大面向， 1999年7月修定为“粮食．农业．农村基本法”，内容包含明订粮食自给率目标。透过农业补贴极大优先确保稻米类主食的自给自足，其余再依赖进口。根据农水省于2008 年 12 月及 2009 年 11 月公布的“强化粮食自给率暨提升粮食自给率为 50% ”及“粮食自给率目标检讨方向”提出之规划可以看出其目标。订出10年内扩充水田二期作转作小麦之产量由 91 万公吨增加至 180 万公吨，大豆产量由 23 万公吨增加至 50 万公吨，将粮食总自给率提高1.4%左右，直接农户补贴经费编约每年 5 千余亿日元，参加稻米生产数量目标之农家，无论是否达成“生产量之标准”只要有从事生产且有贩售行为的农家皆可成为受补助对象。 面对全球日益严重的粮食危机，包括第三世界的饥荒及引发的政治动乱，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0037",
+      "gold": "板载芯片组的弱点",
+      "input": "banzaixinpianzuderuodiasn",
+      "context": "诉你，正确的答案其实是不确定。很多时候，板载芯片组的迷你 PC，才是更好的本地 AI 模型解决方案。 原因很简单，大多数的 AI 模型（只要参数规模稍大），RTX 5090 根本运行不了。 问题出在它的 32GB 显存实在太少了。一个 70B 参数的模型，如果每个参数使用4位精度，那么将所有参数的权重读入内存，大约需要 32.6GB 的内存，这超出了 RTX 5090 的显存大小，它根本跑不起来。 相比之下，AMD 迷你电脑的板载内存有 128GB，载入模型毫无困难。板载芯片组的内存是显卡和 CPU 共用的，所以称为统一内存。它的好处是可以分出尽可能多的内存给单个处理器，所以能处理内存消耗量很大的 AI 模型。 苹果的 M 系列芯片一直是这种统一内存架构，其他厂商现在也跟进了，AMD 的 Strix Halo、NVIDIA 的 DGX Spark、Intel 的 Core Ultra 和高通的 Snapdragon X 都采用这种架构。除了内存容量大，它的价格也比独立显卡低。 读到这里，你可能会问，既然板载芯片组有这些优点，还有必要购买独立显卡吗？ 回答是，内存有两个指标，除了容量大小，还有一个指标内存带宽。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0038",
+      "gold": "很喜欢这种做法",
+      "input": "henxohuanzhezhongzuofa",
+      "context": "业活动等。（via） 下面是一篇老外写的超短篇小说，也可能是 AI 写的，我不确定，但觉得很有趣，分享给大家。 为了易读，我做了一些修改，把内容中国化了。 十四个月之前，我加入了一家叫做智念 AI的公司。 入职不久，公司进行新员工培训。首席执行官对我们说，公司的使命是为用户打造 AI 时代的个人品牌，帮助用户重新建立基于 AI 的认知。 现在想起来，虽然我已经在这家公司呆了14个月，依然无法解释这段话的含义。 首席执行官还向我们展示了一幅画。那是一个漫步者走在一片云雾里，向着远方凝视，远方有一个数据分析软件 Grafana 的仪表板。不用说，这幅画也是 AI 生成的。首席执行官解释说，我们这些人就是那个漫游者，那片云雾就是云端，里面有各种传统的 SaaS 产品。 进入公司办公区，你首先会注意到墙上有一台65英寸电视机，实时显示 Token 消耗排行榜。 目前，排名第一的是老张。他每周的 Token 费用，简直堪比一个太平洋小岛的 GDP。 我看过老张的电脑屏幕，那是一个 Tmux 软件分隔出的窗格布局，里面同时运行着六个编程代理。他用《西游记》地名为这些代理起了别名，因为他在 GitHub 上看到有人这么做，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0039",
+      "gold": "形成于红巨星或超新星爆发时内部的引力坍缩",
+      "input": "xingchengyuhongjuxinguochaoxinxingbaofashineibudeyinlitansuo",
+      "context": "引力辐射振幅约为10−20，持续时间为几个毫秒。新一代地面探测器的灵敏度应该可以达到相应的水平。 伽玛射线暴是短时间（几毫秒至几分钟）内极高强度的伽玛射线辐射突然爆发事件，按持续时间分为长短两类。根据大多数观测所得出的结论来看，伽玛射线暴很可能是高速自转的黑洞诞生时所产生的。果真如此的话，相对于引力坍缩来说，这种高速自转的非对称性结构会形成高度稳定的引力辐射，因而有可能在观测到其电磁辐射爆发的同时探测到相应的引力辐射。不过这种事件应该并不多见，所以需要一个很广的观测距离（至少约3吉秒差距），以及相当比例的辐射能量。然而，2007年2月发生了一次来自仙女座星系方向的GRB 070201短伽玛射线暴，而LIGO并没有探测到引力辐射的存在。这可能是因为GRB 070201发生地点比仙女座星系更为遥远，但也可能暗示伽玛射线暴并非源于黑洞或中子星的形成过程，而是来自如磁星这样带有极强磁场的软伽玛射线复发源。 天文学家现在认识到宇宙中存在数量丰富的黑洞，根据质量可分为恒星质量黑洞和位于河外星系中心的超大质量黑洞。这两类黑洞的质量非常不同，因此它们的引力辐射的机制和频率存在很大差别：恒星质量黑洞一般具有10倍左右太阳质量，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0040",
+      "gold": "观鸟爱好者会加入线上观鸟小组",
+      "input": "guanniaoaehaozhehuijiaruxianshangguanniaoxiaozu",
+      "context": "） 在浏览器中搭建场景框架、摆放角色姿势、编写镜头运动和剪辑，然后交给 AI 视频模型更准确生成视频。（@HaD0Yun 投稿） 这个网站提供电子邮件模板，用户只需填入 MarkDown 格式，就会生成一封格式化的电子邮件。 一个统计服务器，记录和监控各种事件，基于 Go 语言和 SQLite 数据库，内置 Web 界面。 SpaceX 公司要在路易斯安那州新建一个星舰基地，这是它的官网，看上去就像科幻电影一样。 一款网页游戏，让用户在实景的旧金山街景地图上漫游，可以指定地点，非常酷。 这个网站可以将某个城市的所有道路，变成一张线条图，支持缩放。 伦敦有好几处小型的公共雕塑，让人意想不到。 一条商业街的一楼街面最高处，有两只老鼠偷奶酪的雕塑。 据说，这是为了纪念一个悲剧事件。 19世纪时，两个工人在此处为了一块丢失的奶酪大打出手，闹出了命案，事后发现奶酪是被老鼠偷掉了。 伦敦还有一处老鼠之家的雕塑。 这是因为这家店的店主发现，街道的门牌号少了一个，他就做了这个雕塑，把少掉的门牌号给了这个老鼠之家。 下面是其他一些微型雕塑。 社交媒体的一个根本属性是它们会催生同质性网络。 同质性指的是用户会遇到相似的人。比如，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0041",
+      "gold": "以气候变化为例",
+      "input": "yiqihoubianhuaeeili",
+      "context": "低这种风险，一些人倡导更加重视网络防御。此外，软件安全对于防止强大的人工智能模型被窃取和滥用至关重要。近期研究表明，人工智能可以通过自动化日常任务和提高整体效率，显著增强技术和管理方面的网络安全工作。人工智能安全研究还探讨了在训练过程中保护机器学习系统免受数据投毒攻击的防御技术。特别是，标签翻转攻击会降低模型性能，同时难以使用传统的数据验证方法检测到。为了应对这种风险，近期研究提出了与模型无关的检测流程，该流程监控学习行为并结合多个检测器来识别可疑的训练样本。这些方法旨在通过提高在对抗性环境下运行的人工智能系统的弹性和可信度来加强网络防御。 人工智能在经济和军事领域的进步，可能带来前所未有的政治挑战。一些学者将当前的人工智能竞赛比作冷战时期的军备竞赛，在那段历史中，少数决策者在紧要关头的谨慎判断，常常直接决定了局势走向是维持稳定还是滑向灾难。人工智能研究者认为，人工智能技术本身也可用于改善决策质量，例如人工智能预测系统和政策咨询系统。 许多全球性的重大威胁，如核战争和气候变化，本质上都属于合作难题。正如经典的囚徒困境模型所示，即使每个参与者都理性地以自身利益为出发点采取行动，最终的结果仍可能是所有人共同受损。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0042",
+      "gold": "饥荒于是更形严重",
+      "input": "jihuangyushigengxinghanzhong",
+      "context": "给自足的国家，不得不进口粮食以供给所需；僧多粥少的情形日趋严重，到了1975年，非洲的谷物年产量，已经低于联合国粮食暨农业组织所规定的每人每年最低榖量140公斤以下。 造成严重饥荒的另一原因，是“沙漠化”。以埃塞俄比亚为例，远古时期全境有70%的面积被广大的森林所覆盖；在1950年代，埃塞俄比亚所生产的粮食，不仅自给自足，甚至还有余力对外输出。但到了1981年，埃塞俄比亚有40%的国土，已经变为沙漠，原有牧地的52%遭到沙漠侵蚀，农地只占全国总面积的3.1%，且沙漠化仍在继续扩大之中。在非洲，有90%的人口仍然以木炭、树枝作为加热、炊食的主要燃料，农民用“火耕”取得耕地，在合理的开发程度下尚不影响环境生态，但快速的人口成长造成开发规模日益扩大，严重破坏自然森林，加速了沙漠化。 1983－1985年间东非大饥荒，受到举世瞩目，埃塞俄比亚、苏丹、索马里等国的居民甚至拆毁房屋，以建筑材料换取食物；但到了1991年苦旱灾情非但没有转轻，反而因为内战问题而更形严重。究其原因，主要是因为农民都被征调去当兵，庄稼无人看管，而除了原有的600万饥民外，另有来自邻国的难民、因政变而流离失所的百姓、返乡的战后军人等，亦急需粮食，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0043",
+      "gold": "沿着铅笔则无",
+      "input": "yanzhewianbizewu",
+      "context": "自然频率相关，自然频率定义为 这里ρ¯是波源的能量-质量的平均密度。在双星系统中这个频率和其轨道频率有相同的数量级。 很显然波源的质量M和尺寸半径R决定了它的自然频率，对球体而言有ρ¯=3M4πR3。对一个质量为1.4倍太阳质量，半径为10千米的中子星，其自然频率为1.9千赫兹；对一个质量为10倍太阳质量，视界半径为30千米的黑洞，其自然频率为1千赫兹；而对于质量为2.5×106倍太阳质量，位于银河系中心的超大质量黑洞，其自然频率为4毫赫兹，因为其密度反而更低。从自然频率估计的引力辐射频率一般来说在数量级上是正确的，本质上是一个快捷但很粗略的估计，得到是其真实频率的上限。 引力波的产生，是由于加速度运动及其加速度的变化，且此不可为完美球形对称之运动（如扩张或收缩中的球体）或对称之旋转（如旋转中的圆盘或球体）。例如，一个哑铃以其把手铁杆作为对称轴旋转，则不会产生引力波，但如果将其置于地面，以其质心作为圆心旋转（即旋转轴垂直于连接哑铃两端的把手），则会产生引力波，一支铅笔的旋转会否产生引力波，要看其旋转轴，如果哑铃的两端质量极高，就可以模拟中子星或黑洞双星系统；又例如，一支铅笔的旋转会否产生引力波，要看其旋转轴，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0044",
+      "gold": "与人体组织及器官作更佳结合",
+      "input": "yurentizuzhijiqiguznzuogengjiajiehe",
+      "context": "确程度及反应时间等各方面，一直得到迅速改善。在可见将来，即使要从零开始来创造基因组，亦会变得轻而易举。 合成生物学是以过去三十年来研制而成的工具为发展基础。基因工程学则专门运用分子生物学来制造脱氧核糖核酸（例如复制及聚合酶链式反应），并以自动定序形式来读取脱氧核糖核酸。合成生物学增添了脱氧核糖核酸自动合成、标准设定、抽象概念应用以及人工设计组合等功能，大大简化整个设计程序。 进行细胞工程，将糖、淀粉质、纤维素（农业废物）及二氧化碳中的碳，转化为具效益的产物，包括交通工具所需燃料。利用可再生原料进行碳中和化合作用，有助减少温室气体的排放。 传统塑胶及纺织制造业牵涉的制作过程，往往需用上高温和有害溶剂，更会产生污染物。就上述步骤进行细胞工程将可以引伸出一系列程序，其中一些更可以在室温的环境下进行，最后不会产生有害的副产品。 现时，合成生物学获应用于植物工程学，将有助科学家设计一系列能带来更丰硕收成、具抗病能力，及能抵抗极端或恶劣环境的农作植物品种。 可重新改造细菌及酵母，达致低成本制药的目的，例如采用经基因重组的细菌生产抗疟疾。上述过程将有效大幅降低生产成本，从而将药物推广于发展中国家的庞大市场。 重整人类细胞，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0045",
+      "gold": "使量子计算机运作更为稳定",
+      "input": "shiliangzijisuanjiyunzuogengewiwending",
+      "context": "设备“D-Wave One”，含有128个量子位。2011年5月25日，洛克希德·马丁同意购买D-Wave One。南加州大学洛克希德马丁量子计算机研究中心证明D-Wave One不遵循古典物理学法则的模拟退火运算模型，而是量子退火法。该论文《可编程量子退火的实验特性》发表于《自然通信》期刊。该量子设备是否真的实现了量子计算目前还没有得到学术界广泛认同，只能有证据显示D-Wave系统在运作时逻辑不同于传统计算机。 2013年5月D-Wave 系统公司宣称NASA和Google共同预定了一台采用512量子位的D-Wave Two量子计算机。该计算机执行特定算法时比传统计算机快上亿倍，但换用算法解相同问题时却又输给传统计算机，所以实验色彩浓厚并延续了学术界争论。 2013年5月，谷歌和NASA在加利福尼亚的量子人工智能实验室发布D-Wave Two。 2015年5月，IBM在量子运算上获取两项关键性突破，开发出四量子比特型电路，成为未来10年量子计算机基础。另外一项是，可以同时发现两项量子的错误类型，分别为bit-flip（比特翻转）与phase-flip（相位翻转），不同于过往在同一时间内只能找出一种错误类型，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0046",
+      "gold": "并非单纯的提供资金",
+      "input": "bingfwidanchundetigongzijin",
+      "context": "投资了218亿美元（而非筹集）。该行业继续显示出惊人的增长，在2020年达到800亿美元的新资本。 风险投资之所以被称为风险投资，是因为在风险投资中有很多的不确定性，给投资及其回报带来很大的风险。一般来说，风险投资都是投资于拥有高新技术的初创企业，这些企业的创始人都具有很出色的技术专长，但是在公司管理上缺乏经验。另外一点就是一种新技术能否在短期内转化为实际产品并为市场所接受，这也是不确定的。还有其他的一些不确定因素导致人们普遍认为这种投资具有高风险性，但是不容否认的是风险投资的高回报率。多数的风投基金大多数投资都会以失败告终，然而只要有一间被投企业成功，就能够补足其他亏损。 也许最被人们熟悉但却也最不被人理解的一种投资风险是市场风险。在一个高度流通的市场，比如说在世界各地的股票交易市场，股票的价格取决于供求关系。假设对于一个特定的股票或者债券，如果它的需求上升，价格会随之上调，因为每个购买者都愿意为股票付出更多。 风险投资家既是投资者又是经营者。风险投资家一般都有很强的技术背景，同时他们也拥有专业的经营管理知识，这样的知识背景帮助他们能够很好的理解高科技企业的商业模式，并且能够帮助创业者改善企业的经营和管理，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0047",
+      "gold": "在所有大陆和海洋区域都可以观察到其影响",
+      "input": "zaisuoyoudaluhehaiyangqhyudoukeyiguanchadaoqiyingxiang",
+      "context": "陆地和淡水物种向两极和更高海拔地区迁移。 例如，在过去55年中，数百种北美鸟类的活动范围以平均每年1.5公里的速度向北移动。 较高的大气CO2水平和延长的生长季节导致了全球绿化。然而，热浪和干旱在某些地区降低了生态系统的生产力。这些相反效应的未来平衡尚不清楚。 一个与气候变化相关的现象是木本植物入侵，影响全球高达5亿公顷的土地。 气候变化促使了较干燥气候区的扩张，例如副热带地区沙漠的扩张。 全球变暖的规模和速度使得生态系统发生突变的可能性越来越大。 总体而言，预计气候变化将导致许多物种的灭绝。 海洋的升温速度比陆地慢，但海洋中的动植物向较冷极地迁移的速度比陆地物种更快。 与陆地一样，由于气候变化，海洋热浪发生的频率更高，对珊瑚、海带和海鸟等各种生物造成了伤害。 海洋酸化使得海洋生物钙化生物，如贻贝、藤壶和珊瑚，更难生成外壳和骨骼；热浪也导致了珊瑚礁的白化。 由气候变化和富营养化加剧的有害藻华会降低氧气水平，扰乱食物网，并导致海洋生物大量死亡。 沿海生态系统承受着特别大的压力。由于气候变化和其他人类影响，全球近一半的湿地已经消失。 植物也因昆虫的损害而面临更大的压力。 气候变化的影响正冲击着世界各地的每一个人。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0048",
+      "gold": "在两个星系合并后",
+      "input": "zailianggexingxihebinthou",
+      "context": "可能脱离星团开始独立演化，其稳定时间一般在1010年之内。现在的研究对于恒星质量黑洞的合并几率还不很确定，但一般认为在15兆秒差距的范围内每年至少会发生几次。 来自大质量和超大质量黑洞（即“星系质量”）的引力辐射存在两种形式：一种是超大质量黑洞的合并，另一种情形是大质量黑洞对小质量致密天体的俘获所释放的引力辐射。两者的合并模式不同，因此所发出的引力波形、理论的预测能力以及侦测方法都有所不同。 两个特大质量黑洞的合并，就是恒星质量黑洞合并的加强版。由于参与的质量很大，其引力辐射的频率很低，但振幅却相当高。因为有效信号振幅和黑洞质量基本成近似线性关系，在相同距离下质量为106倍太阳质量的大质量黑洞的引力辐射振幅约为10倍太阳质量的黑洞引力辐射的105倍。这意味着空间探测器对于这类信号会具有非常高的信噪比，无论这类波源位于宇宙间哪个角落。现在一般认为在大多数星系中心都存在质量至少在106倍太阳质量以上的大质量或超大质量黑洞，并有证据表明超大质量黑洞的质量与其宿主星系核的质量成正比关系。与恒星不同的是，星系之间发生碰撞的概率相当高，例如蛇夫座的星系碰撞残留物NGC 6240，当中含有两个分别来自原星系的特大质量黑洞。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0049",
+      "gold": "几乎所有的互联网用户都可访问到优良的密码学",
+      "input": "jihusuoyoudehulianwangyonghudoukefangwendaoyouliangdenimaxue",
+      "context": "色，也期待密码学可以持续在国家安全上效力，许多西方国家政府严格规范密码学的出口。二战之后，在美国散布加密科技到国外曾是违法的。事实上，加密技术曾被视为军需品，就像坦克与核武。直到个人电脑和互联网问世后情况才改变。好的密码学与坏的密码学对绝大部分用户来说是没有差别的，其实多数情况下，大部分现行密码技术普遍缓慢而且易出错。然而当互联网与个人电脑日益成长，优良的加密技术逐渐广为人知。可见出口管制将成为商务与研究上的阻碍。 在1990年代发生了数件挑战美国出口规范的事件。其中一件是菲尔·齐默尔曼的PGP加密程序，于1991年6月在美国连源代码一并发布于互联网。在RSA Security公司提出抗议后，Zimmermann被商务部和联邦调查局侦讯达数年。接着，柏克莱加州大学的研究生Daniel Bernstein发起了对美国政府的法律诉讼，以言论自由挑战禁令的某些观点。1995年的伯恩斯坦诉合众国案促成了在1999年判决印出密码算法的源代码属美国宪法言论自由保障范围内。在1996年，39个国家签订处理军武出口的华沙公约。该公约约定使用短密钥长度的密码学不再受到出口管制。从2000年后，美国出口密码学已经宽松许多。现在，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0050",
+      "gold": "根据不同的社会经济情景和减缓情景",
+      "input": "genjubutongdeshehuijingjiqingjnghejianhuanqingjing",
+      "context": "，因为它们变得更加酸化，并且温盐环流和浮游植物的分布也发生了变化。 反馈的不确定性，特别是云层的反馈， 是不同气候模型对相同排放量预测出不同暖化程度的主要原因。 气候模型是对影响气候系统的物理、化学和生物过程的模拟。 模型包含了自然过程，如地球轨道的变化、太阳活动的历史变化和火山强迫。 模型被用来估计未来排放在考虑到气候反馈强度的情况下会导致多大程度的暖化。 模型还能预测海洋的环流、季节的年循环，以及陆地表面与大气之间的碳流动。 模型的物理真实性是通过检验其模拟当前或过去气候的能力来测试的。 过去的模型低估了北极萎缩的速度 和降水增加的速度。 1990年以来的海平面上升在旧模型中被低估，但较新的模型与观测结果吻合得很好。 2017年美国发布的国家气候评估指出，“气候模型可能仍然低估或遗漏了相关的反馈过程”。 此外，气候模型可能无法充分预测短期的区域性气候变化。 一部分综合评估模型将社会因素加入到物理气候模型中。这些模型模拟人口、经济增长和能源使用如何影响并与物理气候互动。利用这些资讯，模型可以生成未来温室气体排放的情景。然后，这些情景被用作物理气候模型和碳循环模型的输入，以预测大气中温室气体浓度可能如何变化。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0051",
+      "gold": "被写入的机会就越高",
+      "input": "beixierhdejihuijiuyuegao",
+      "context": "距，固态硬盘短时间内依旧无法在容量用途上取代机械硬盘，更多人的电脑上处于两者并存的状态。对于台式机及大型笔记本电脑的用户来说，使用两台硬盘是成本效益比最佳的方法：小容量SSD安装操作系统及常用数据，大容量机械碟存储不常用数据及做为SSD备份用。但是对于薄型笔电、超极本及平板电脑的用户来说，SSD的高成本仍是问题：容量够大的SSD很贵，而且紧凑的电脑通常无法自行更换SSD而需专业拆机。 固态硬盘数据损坏后是难以修复救回数据的。当负责存储数据的闪存颗粒有毁损时，现在的数据修复技术很难在损坏的半导体芯片中救回数据，传统机械硬盘则能通过扇区恢复技术挽回数据，不过机械硬盘的数据救回服务收费高昂，通常只有企业在挽救重要价值数据时会使用。 虽然逐渐有厂商开发SSD轻度损坏时的救援方法，但传统的备份习惯还是万全之法，不论是机械碟或SSD，只要无备份习惯都将承受数据损失的风险。 寿命方面，由于闪存上每一个电闸都有一定的写入次数限制，寿命结束后会无法写入变成只读状态；而且随着使用的闪存从SLC架构到MLC、TLC，若电闸的质量不变，理论上电闸寿命呈现6：3：2的衰退（因为其原理是在同一个电闸上记录1、2或3个比特，记录越多比特，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0052",
+      "gold": "一般来说只能拍到车牌",
+      "input": "yibanlaishuoxhinengpaidaochepai",
+      "context": "样。 OpenAI：10分钟～30分钟逐步失效 以 DeepSeek 为例，在10分钟以内，缓存就是有效的，命中缓存只收取2分钱。如果对话的间隔特别久，下一次输入跟上一次之间超过了10分钟，缓存就被删除了，模型收到上一轮的提示词，就不得不重新计算，收取的费用就变成了1元。 由于缓存命中与未命中之间，有巨大的价差。用户的 AI Agent 工具往往会想办法，尽可能延长缓存的保存时间。 当用户长时间不操作、也不退出的时候，大多数 AI Agent 会每隔30秒，自动向服务器发送一个请求，让缓存保存激活状态。 有些模型有专门的缓存激活接口，还有一些没有。这时可以用笨办法，Agent 自动重复发送一次以前的提示词，确保缓存激活。 不过，激活请求也会产生费用。每隔30秒发送一次，如果10分钟没有输入，就会发送20个激活请求。时间一长，费用也不低。 前面说过了，现在各家模型的实际缓存期限，最短也有5分钟，因此30秒一次的激活请求，似乎频率太高了。所以，最新的建议是，可以改成每4分钟自动激活一次缓存。 1、带蓝牙识别的交通摄像头 一家美国创业公司推出一种交通摄像头，不仅能识别车牌号，还能识别蓝牙设备。 公路上的交通摄像头，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0053",
+      "gold": "中底泡棉衰减后冲击力全传导给关节了",
+      "input": "zhongdipaomianshuaijiahnouchongjiliquanchuandaogeiguanjiele",
+      "context": "下个月准备参加半程马拉松，最近每周坚持跑三次十公里，但跑到最后两公里膝盖外侧总会有点发紧。 你先别急着往上加跑量，膝盖外侧发紧多半是臀中肌力量偏弱加上跑后拉伸不够充分导致的髂胫束紧张。 说得太准了，我平时跑完图省事压两下腿就去冲澡了，核心和臀腿力量训练几乎从来没认真练过。 接下来两周把一次长跑换成靠墙静蹲、蚌式开合和单腿硬拉，跑完务必用泡沫轴把大腿外侧滚松十五分钟。 另外跑鞋也检查一下吧，我那双缓震跑鞋穿了一年半鞋底外侧磨损挺严重，是不是也该提前换双新的磨合？ 肯定该换了，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0054",
+      "gold": "从而可以更准确地将其还原出来",
+      "input": "congerjeyigengzhunquedejiangqihuanyuanchulai",
+      "context": "》。 我分享一些自己的学习笔记，用来理清对于 AI 技术的理解。我尽量写得通俗，希望对大家有用。 今天谈一个基本问题：AI 为什么能够回答我们的提问，它怎么会知道答案？ 你可以找到很多这方面的论文和书籍，详细解释大模型的运作，通常非常难懂。但是，对于非专业人士，只要简单知道 AI 的三个机制，就可以了。 在宏观层面，所有大模型都是对人类知识的建模。它建立了一个数学模型，用来描述所有的人类知识。 怎么描述呢？它使用的是一种参数机制，将知识分解成一个个词元（token），然后计算所有词元之间的数学关系。这个过程称为训练。 这种数学关系使用无数个参数来表示。举例来说，大模型 GLM 5.3 有7440亿个参数，这些参数用来构建所有词元之间的关系（也就是权重）。所谓训练，其实就是找出这个7440亿个权重，描述人类知识的构成，也就是所有词元之间的关联。 一旦训练完成，我们向大模型提问时，它就会根据这些权重，找出最可能的词元，从而生成符合概率的答案。 所以，大模型本质上是一种压缩-生成机制，将人类知识抽象在无数参数之中，后期再生成出来。 不难理解，参数越多，模型的效果越好。因为更多的参数意味着，可以更精确地描述各种知识，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0055",
+      "gold": "长期影响的时间尺度为数百年至数千年",
+      "input": "changqiyingxiangdeahijianchiduweishubainianzhishuqiannian",
+      "context": "景下，到2100年海平面可能上升2米。 气候变化已导致数十年来北极海冰的萎缩和变薄。 在升温1.5°C的情况下，无冰的夏季预计将很少见，但在升温2°C的情况下，预计每三到十年就会发生一次。 较高的大气CO2浓度导致更多CO2溶解在海洋中，使海洋变得更酸。 由于氧气在较暖的水中溶解度较低， 海洋中的氧气浓度正在海洋缺氧，死亡区也在扩大。 全球变暖程度越高，跨越“临界点”的风险就越大——这些阈值一旦超过，即使温度恢复到先前状态，某些重大影响也无法避免。 例如，格陵兰冰原已经在融化，但如果全球变暖达到1.7°C至2.3°C的水平，其融化将持续到完全消失。即使之后暖化降至1.5°C或更低，它仍将比从未达到该阈值的情况下损失更多的冰。 虽然冰盖的融化需要数千年，但其他临界点的发生速度更快，留给社会的应对时间更少。像大西洋经向翻转环流这样的主要洋流的崩溃，以及对亚马逊雨林和珊瑚礁等关键生态系统的不可逆转的损害，可能在几十年内发生。 AMOC的崩溃将是一场严重的气候灾难，会导致北半球冷却。 气候变化对海洋的长期气候变化对海洋的影响包括进一步的冰融化、海洋暖化、海平面上升、海洋酸化和海洋缺氧。 由于CO2在大气中的寿命很长，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0056",
+      "gold": "弱人工智能仍然有意义",
+      "input": "ruorengonfzhinengrengranyouyiyi",
+      "context": "二元论的争论。核心问题是：如果一台机器唯一的工作原理就是转换编码数据，那这台机器有没有思维？希尔勒认为不可能。他举了中文房间的例子来说明：如果机器只是转换数据，而数据本身是对某些事情的编码表现，那么在不理解编码与实际事情的对应关系的前提下，机器不可能对处理的数据有任何理解。基于这一论点，希尔勒认为，即使有机器通过了图灵测试，也不一定就真的像人一样有自我思维和自由意识。 也有哲学家持不同看法。丹尼尔·丹尼特在《意识的解释》里认为，人也不过是一台有灵魂的机器，那为什么我们觉得“人可以有智能，普通机器就不能”呢？他认为，像上述那种数据转换机器，是有可能有思维和意识的。 有的哲学家认为，如果弱人工智能是可实现的，强人工智能也是可实现的。比如西蒙·布莱克本在哲学入门教材Think里说，一个人“看起来”智能的行动，并不能真正说明这个人就是智能的；我们永远不可能知道另一个人是否真的像自己一样智能，还是她／他仅仅是“看起来”智能。基于这个论点，既然弱人工智能能让机器“看起来”智能，那就不能完全否定这机器真的有智能。布莱克本认为，这是个主观认定的问题。 需要指出的是，弱人工智能并非和强人工智能完全对立：即使强人工智能是可能的，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0057",
+      "gold": "天文学家现在认识到宇宙中存在数量丰富的黑洞",
+      "input": "toanwenxuejiaxianzairenshidaoyuzhouzhongcunzaishuliangfengfudeheidong",
+      "context": "是一个未能解决的问题，现在一般认为辐射能量不会超过超新星总质量的10−6，当前的引力波探测器还没有能力探测到河外星系内的超新星爆发。这类事件在银河系内的发生概率大概有几十年一次，根据计算，来自10千秒差距外引力坍缩的引力辐射振幅约为10−20，持续时间为几个毫秒。新一代地面探测器的灵敏度应该可以达到相应的水平。 伽玛射线暴是短时间（几毫秒至几分钟）内极高强度的伽玛射线辐射突然爆发事件，按持续时间分为长短两类。根据大多数观测所得出的结论来看，伽玛射线暴很可能是高速自转的黑洞诞生时所产生的。果真如此的话，相对于引力坍缩来说，这种高速自转的非对称性结构会形成高度稳定的引力辐射，因而有可能在观测到其电磁辐射爆发的同时探测到相应的引力辐射。不过这种事件应该并不多见，所以需要一个很广的观测距离（至少约3吉秒差距），以及相当比例的辐射能量。然而，2007年2月发生了一次来自仙女座星系方向的GRB 070201短伽玛射线暴，而LIGO并没有探测到引力辐射的存在。这可能是因为GRB 070201发生地点比仙女座星系更为遥远，但也可能暗示伽玛射线暴并非源于黑洞或中子星的形成过程，而是来自如磁星这样带有极强磁场的软伽玛射线复发源。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0058",
+      "gold": "真实感图形计算的结果是以数字图象的方式提供的",
+      "input": "zhenshigantuxingjisuandejieguoshiyishuzituxiangdefsngshitigongde",
+      "context": "计算机图形学是研究计算机在硬件和软件的帮助下创建计算机图形的科学学科，是计算机科学的一个分支领域，主要关注数字合成与操作视觉的图形内容。虽然这个词通常被认为是指三维图形，事实上同时包括了二维图形以及影像处理。 简单地说，计算机图形学的主要研究内容就是研究如何在计算机中表示图形、以及利用计算机进行图形的计算、处理和显示的相关原理与算法。图形通常由点、线、面、体等几何元素和灰度、色彩、线型、线宽等非几何属性组成。从处理技术上来看，图形主要分为两类，一类是基于线条信息表示的，如工程图、等高线地图、曲面的线框图等，另一类是明暗图，也就是通常所说的真实感图形。 计算机图形学一个主要的目的就是要利用计算机产生令人赏心悦目的真实感图形。为此，必须建立图形所描述的场景的几何表示，再用某种光照模型，计算在假想的光源、纹理、材质属性下的光照明效果。所以计算机图形学与另一门学科计算机辅助几何设计有着密切的关系。事实上，图形学也把可以表示几何场景的曲线曲面造型技术和实体造型技术作为其主要的研究内容。同时，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0059",
+      "gold": "避免短时间大量人类被取代的失业大潮",
+      "input": "biminaduanshijiandaliangrenleibeiqudaideshiyedachao",
+      "context": "工智能的托比·沃尔什教授认为，这是一种欺骗，因为机器没有区别对待士兵和平民的技术。 CNN财经网的数字媒体未来学家Amy Webb、美国在线等机构纷纷预测一些即将被机器人取代的职业。日本野村综合研究所也与英国牛津大学的研究学者共同调查，指出10至20年后，日本有49%的职业（235种）可能被机械和人工智能取代而消失，直接影响约2500万人受影响的行业涵盖超市店员、一般事务员、计程车司机、收费站运营商和收银员、市场营销人员、客服人员、制造业工人、金融中间人和分析师、新闻记者、电话公司职员、麻醉师、士兵和保安、律师、医生、软件开发者、操盘手、股票交易员等；其中薪酬较高的脑力职业被认为将最先受到冲击。 2017年6月，马云在美国底特律举行“链接世界”产业大会，会上提出人工智能可能导致第三次世界大战。他的理由是，前两次产业革命都导致了两次大战，战争原因并非创新发明本身，而是发明对社会上许多人生活方式的冲击被处理不当；新科技在社会上既创造新工作也取代旧工作，产生新的输家和赢家。若是输家太多，就会累积成一股不稳定的社会能量，这股能量一旦被有心人利用，可能导致各种事件。他认为各国应强制规定AI机器只能用于人类做不了的工作，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0060",
+      "gold": "从研究植物和动物的基因功能到人类的基因治疗",
+      "input": "fongyanjiuzhiwuhedongwudejiyingongnengdaorenleidejiyinzhiliao",
+      "context": "2007年诺贝尔生理学或医学奖，以表扬他们发现如何利用同源重组，透过胚胎干细胞在小鼠身上进行转基因。 如果一个重要的基因被敲除，它可能会被证明对生物是致命的。为了研究这些基因的功能，我们使用了位点特异性重组酶 。最常见的两种是Cre-Lox重组和Flp-FRT系统。Cre重组酶是一种透过称为Lox-P位点的结合序列之间的同源重组来移除DNA的酶。Flip-FRT系统以类似的方式运作，Flip重组酶可识别FRT序列。将含有重组酶位点的生物与在组织特异性启动子控制下表达SSR的生物进行杂交，就有可能敲除或开启某些细胞中的基因。这些技术也被用来移除转基因动物的标记基因。进一步修改这些系统，研究人员可以只在特定条件下诱导基因重组，允许基因在所需时间或发育阶段被敲除或表达。 截至2012年，高效的基因组编辑技术已经被开发出来，适用于从植物到动物的多种实验系统，通常已超越临床的兴趣范围，逐渐成为研究实验室的标准实验策略。最近产生的大鼠、斑马鱼、玉米和烟草ZFN介导的突变体，以及基于TALEN方法的改进，都证明了这些方法的重要性，而且这个名单还在迅速扩大。使用工程化核酸酶进行基因组编辑很可能会对生命科学的许多领域有所贡献，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0061",
+      "gold": "提供对此设备下令与接收信息的功能",
+      "input": "tigongudicishebeixialingyujieshouxinxidegongneng",
+      "context": "net或FTP，并且设定除了某些自用通道之外阻挡其他所有连线，以达成防堵不良连线的机制。 今日大部分的操作系统都包含图形用户界面。有几类较旧的操作系统将图形用户界面与内核紧密结合，例如最早的Windows与Mac OS实现产品。此种手法可提供较快速的图形回应能力，且实现时不需切割模块因而较为省工，但是会有强烈副作用，例如图形系统崩溃将导致整个系统崩溃，例如蓝屏死机。许多近代的操作系统已模块化，将图形界面的子系统与内核分开。 许多操作系统允许用户安装或创造任何他们喜欢的图形用户界面。大部分的Unix与Unix派生系统通常会安装X Window系统配合GNOME或KDE桌面环境。而某些操作系统就没有这么弹性的图形用户界面，例如Windows。这类的操作系统只能透过外加的程序来改变其图形用户界面，甚至根本只能改变诸如菜单风格或颜色配置等部分。 图形用户界面与时并进，例如Windows在每次新版本上市时就会将其图形用户界面改头换面，而Mac OS的GUI也在Mac OS X上市时出现重大转变。 所谓的驱动程序是指某类设计来与硬件交互的电脑软件。通常是一设计完善的设备交互界面，利用与此硬件连接的电脑汇排流或通信子系统，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0062",
+      "gold": "但是在大西洋的法罗群岛",
+      "input": "danshizaicaxiyangdefaluoqundao",
+      "context": "传 CSV 数据文件，自动生成可视化图形。 一个开源的 CRDT 的同步算法库，用来多人实时同步状态。 一个自托管的、基于 Web 的常见文件格式转换服务，还支持图像 OCR、音频转文字。 非官方的 Hugging Face 开源跨平台客户端，用来浏览和下载模型、数据集等。（@fzlzjerry 投稿） 编程代理 Pi agent 的插件，自动批准低风险的权限确认，高风险依然会交给用户确认。（@Europa2061 投稿） 这个工具将指定网站的内容，抓取成一个 JSON 文件，然后上传到 ChatGPT，从而生成该网站的聊天机器人，允许你跟该网站聊天。 一个模仿 OpenAI 将输入文本进行词元分解（tokenization）的开源实现。 暗网 Tor 网站的网关，使得普通浏览器可以访问 Onion 网址。 一个很有意思的网站，一支美国大学乐队在2001年录制了专辑，随后就解散了。 现在，他们让 AI 将当年的录音改成2026年的风格。该网站就将两种录音同时放出来，让大家比较。 音乐真是很神奇，20多年前的音乐，毫无时光的痕迹，吉他声仿佛还是昨天。 这个网站收集各种迷宫生成算法。 环岛一般都在交通繁忙的路口，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0063",
+      "gold": "这些原则可以应用在地球的固体表面的高山",
+      "input": "zhexieyuanzekyeiyingyongzaidiqiudegutibiaomiandegaoshan",
+      "context": "收集可见光的资料，也能收集其它领域的电磁频谱。行星的特性可以由它们的力场：引力厂和磁场，通过地球物理学和太空物理学进行研究。 测量太空探测器在轨道上所经历的加速度变化，可以让科学家们描绘出行星引力场的具体细节。例如，1970年代对月海月海对通过其上方人造卫星的干扰，导致在雨海、宁静海、危难海、酒海、湿海发现地下高密度的质集。 如果一颗行星的磁场足够强大，就会在和太阳风的交互作用下形成行星的磁层。早期的太空探测器发现了地球的磁场，在朝向太阳的方向延伸约地球半径的10倍。来自太阳的一连串带电粒子流形成的太阳风环绕着地球的磁场，并在背向太阳的后面造成连绵不绝，数百地球半径长的磁尾。在磁层里面，有着太阳风粒子密集的区域，称为范艾伦辐射带。 地球物理学包括地震学、构造物理学、地球物理流体力学、矿物物理学、地球动力学、数学地球物理学和勘探地球物理学。 大地测量学处理与测量太阳系的行星表面特征，他们的引力场和地球动力学现象（极运动在三维的时间相对于空间的变化）。大地测量学的科学有天体物理学和行星行星科学的元素。地球的形状是它自转的结果，导致其赤道的隆起、板块的碰撞和火山活动等地质过程的生存竞争，但受到地球重力场很大的抑制。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0064",
+      "gold": "我们这些人就是那个漫游者",
+      "input": "womenzhexoerenjiushinagemanyouzhe",
+      "context": "这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 内蒙古乌兰察布的草原方舟，内部是一个文化空间，举办艺术展览、文化交流、商业活动等。（via） 下面是一篇老外写的超短篇小说，也可能是 AI 写的，我不确定，但觉得很有趣，分享给大家。 为了易读，我做了一些修改，把内容中国化了。 十四个月之前，我加入了一家叫做智念 AI的公司。 入职不久，公司进行新员工培训。首席执行官对我们说，公司的使命是为用户打造 AI 时代的个人品牌，帮助用户重新建立基于 AI 的认知。 现在想起来，虽然我已经在这家公司呆了14个月，依然无法解释这段话的含义。 首席执行官还向我们展示了一幅画。那是一个漫步者走在一片云雾里，向着远方凝视，远方有一个数据分析软件 Grafana 的仪表板。不用说，这幅画也是 AI 生成的。首席执行官解释说，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0065",
+      "gold": "但觉得很有趣",
+      "input": "danjuedheenyouqu",
+      "context": "这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 内蒙古乌兰察布的草原方舟，内部是一个文化空间，举办艺术展览、文化交流、商业活动等。（via） 下面是一篇老外写的超短篇小说，也可能是 AI 写的，我不确定，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0066",
+      "gold": "但家中却没有空调",
+      "input": "danjizahongquemeiyoukongtiao",
+      "context": "转、缩放、点击标注点，介绍昆虫的身体构造、生活史与生态角色。（@xr843 投稿） 2、图解分布式系统原理（中文） 本系列采用图示和直观解释的方式，深入探讨分布式系统背后的核心思想。（@lichuang 投稿） 练习吹口哨的在线工具，实时检测你吹出的音高，显示当前音符以及与目标音的偏差。（@0647-cyber 投稿） 一个美国收藏家专门收藏回形针。这些藏品放在一起，还有一点艺术感。 很多东西没有装饰时，比有装饰更漂亮。 希腊罗马雕塑现在显得非常高雅，但是它们最初都有彩绘，看上去非常俗艳。 上图是罗马皇帝奥古斯都的雕像，它最初制作的时候是有彩绘的。 我是荷兰人，在中国生活了八年。那些日子里，出租车司机和同事总爱问我：荷兰和中国哪个更好？ 现在，我回到荷兰定居，人们却反过来问我：想念中国的生活吗？ 这两个问题都不容易回答。这是两种不同的生活，很难比较。 住在上海的时候，我曾经瞧不起荷兰那些老旧的科技——银行卡、政府的纸质信件、乏善可陈的基础设施。回到荷兰后，我也确实怀念中国豪华的电动汽车，以及便捷的换电功能。但是，荷兰的自行车基础设施实在太棒了，而且阳光明媚的日子里骑车出行乐趣无穷。 大多数荷兰人比上海人富裕，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0067",
+      "gold": "还能识别蓝牙设备",
+      "input": "hainengshibielanyashebdi",
+      "context": "用文章的测试，各家公司的缓存保存时间不一样。 OpenAI：10分钟～30分钟逐步失效 以 DeepSeek 为例，在10分钟以内，缓存就是有效的，命中缓存只收取2分钱。如果对话的间隔特别久，下一次输入跟上一次之间超过了10分钟，缓存就被删除了，模型收到上一轮的提示词，就不得不重新计算，收取的费用就变成了1元。 由于缓存命中与未命中之间，有巨大的价差。用户的 AI Agent 工具往往会想办法，尽可能延长缓存的保存时间。 当用户长时间不操作、也不退出的时候，大多数 AI Agent 会每隔30秒，自动向服务器发送一个请求，让缓存保存激活状态。 有些模型有专门的缓存激活接口，还有一些没有。这时可以用笨办法，Agent 自动重复发送一次以前的提示词，确保缓存激活。 不过，激活请求也会产生费用。每隔30秒发送一次，如果10分钟没有输入，就会发送20个激活请求。时间一长，费用也不低。 前面说过了，现在各家模型的实际缓存期限，最短也有5分钟，因此30秒一次的激活请求，似乎频率太高了。所以，最新的建议是，可以改成每4分钟自动激活一次缓存。 1、带蓝牙识别的交通摄像头 一家美国创业公司推出一种交通摄像头，不仅能识别车牌号，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0068",
+      "gold": "尝试近半数可能的密钥",
+      "input": "changshijinbanshukenengsemiyao",
+      "context": "加密消息，再以公开密钥加密对称密钥系统所使用的密钥，以增进效率。 密码分析又称破密术。密码分析的目的是发现密码机制的弱点，从事者可能是意图颠覆系统恶意的攻击者或评估系统弱点的设计人。在现代，密码算法与协议必须被仔细检查和测试，确定其保证的安全性。 大众普遍误解认为所有加密法都可以被破解。香农在二战时的工作就已证明只要密钥是完全随机，不重复使用，对外绝对保密，与消息等长或比消息更长的一次一密是不可能破解的。除了一次一密以外的多数加密法都可以以暴力攻击法破解，但是破解所需的努力可能是密钥长度的指数成长。 密码分析的方式有很多，因此有数个分类。一个常见的分别法则是攻击者知晓多少信息。在唯密文攻击中，密码分析者只能访问密文，好的现代密码系统对这种情况通常是免疫的。在已知明文攻击中，密码分析者可以访问多个明文、密文对。在选择明文攻击中，密码分析者可以自选任意明文，并被赋予相对应的密文，例如二战时布列颠所使用的园艺法。最后，选择密文攻击中，密码分析者可以自选任意密文，并被赋予相对应的明文。 对称密钥加密的密码分析通常旨在查找比已知最佳破解法更有效率的方式。例如，以最简单的暴力法破解DES需要一个已知明文与255解密运算，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0069",
+      "gold": "也可以利用风力",
+      "input": "yekeyiliyongfengki",
+      "context": "批准、否决、语音输入等操作。上方是一排 RGB 灯，表示 AI 代理目前的状态（思考、运行、等待、完成）。 这东西售价230美元，看上去毫无新意，也未必比普通键盘方便。 著名设计师乔纳森·艾维（Jony Ive）离开苹果公司后，现在负责 OpenAI 硬件设计。大家都盼望，他能拿出让人眼前一亮的智能硬件，但最先亮相的这个小键盘真是让人失望。 天问二号探测器于2025年5月发射，经过约400天的飞行，终于到达了目标——小行星 2016HO3，并传回了照片。 这个小行星长度在20米左右，只比半个标准篮球场大一点，形状不规则，并有尖角，这表明它应该是碰撞后的碎片，而不是熔岩冷却形成的。 天问二号拍摄照片时，距离这个小行星20公里，下一步将按照计划，采集这个小行星的岩石样本，送回地球。 这件事的难点在于，天问二号翼展达到15米，只比这个小行星小一点，采样时可能会改变小行星的轨道。 一个荷兰设计师发明了家用的风力编织机，可以安装在阳台或楼顶。 风力带动叶片，在一个圆形的编织转盘上，将毛线编织成围巾。 风大的时候，编织速度非常快。它看上去是一个纯粹的机械装置，没有用到风力发电。 设计师的原意是向人们展示，在城市的楼宇里，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0070",
+      "gold": "例如副热带地区沙漠的扩张",
+      "input": "lirufuredaidiqsuhamodekuozhang",
+      "context": "亚马逊雨林和珊瑚礁等关键生态系统的不可逆转的损害，可能在几十年内发生。 AMOC的崩溃将是一场严重的气候灾难，会导致北半球冷却。 气候变化对海洋的长期气候变化对海洋的影响包括进一步的冰融化、海洋暖化、海平面上升、海洋酸化和海洋缺氧。 由于CO2在大气中的寿命很长，长期影响的时间尺度为数百年至数千年。 结果是，2000年后海平面总上升量估计为每摄氏度。 海洋吸收CO2的速度足够慢，因此海洋酸化也将持续数百至数千年。 深海（2,000米（6,600英尺）以下）也已因迄今为止发生的暖化而注定会损失超过10%的溶解氧。 此外，西南极冰盖似乎已注定会发生几乎不可逆转的融化，这将在约2000年内使海平面至少上升3.3米（10英尺10英寸）。 近期的暖化已驱使许多陆地和淡水物种向两极和更高海拔地区迁移。 例如，在过去55年中，数百种北美鸟类的活动范围以平均每年1.5公里的速度向北移动。 较高的大气CO2水平和延长的生长季节导致了全球绿化。然而，热浪和干旱在某些地区降低了生态系统的生产力。这些相反效应的未来平衡尚不清楚。 一个与气候变化相关的现象是木本植物入侵，影响全球高达5亿公顷的土地。 气候变化促使了较干燥气候区的扩张，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0071",
+      "gold": "并生活在一个健康的环境中",
+      "input": "bingshenghuozziyigejiankangdehuanjingzhong",
+      "context": "高昂的食物价格，导致无法摄入足够的食物。 在饥饿人口中，儿童的营养不良广泛存在，如果儿童在未满两岁以前营养不良，将对其智力发展、体格发展造成终身的负面影响，即便是两岁以后进行营养补充，效果也是微乎其微的。全球有1.65亿五岁以下的儿童发育迟缓，而中国就有830万这样的儿童。非洲儿童营养不良的比重最高，南亚其次，但从总量来看，南亚更多，因为人口比重大。 联合国 2011 年 7 月 20 日正式宣布，索马里南部二个产粮区已面临 20 年来最严重的饥荒状态，约 370 万人陷入粮食危机，其中 280 万人处于饥荒状态，非洲平均每天有 6 人因缺粮濒死，逾半数儿童急性营养不良，在此之际非洲东北部区域又遭逢60 年来最严重的干旱。 营养不良是一个描述健康状况的用语，是指由不平衡饮食所造成的营养素缺乏、过剩、或比例失调。世界上大部分的营养不良都是营养不足和饥饿所造成，由于贫困与相对高昂的食物价格，导致无法摄入足够的食物。除此之外缺乏母乳喂养也可能会造成婴儿营养不足，而部分感染疾病如肠胃炎、肺炎、疟疾与痳疹，会造成人体热量需求上升，也可能引起营养不足。 消除营养不良就是要确保人们能够保质保量获得食品，享受应有的医疗保健，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0072",
+      "gold": "使用该词语是表示",
+      "input": "shiyonggaicoyushibiaoshi",
+      "context": "基因的表达；阻遏蛋白通过结合沉默基因区域从而控制基因的表达。这些变化可能通过细胞分裂而得以保留，并且可能持续几代。这些变化都仅是非基因因素导致的生物体基因表现（或“自我表达”）的不同，由于目前尚不清楚组蛋白的化学修饰是否可遗传，有人对于用此术语描述组蛋白化学修饰提出了异议。 表观遗传学在真核生物中主要表现在细胞分化过程。在形态发生过程中，全能干细胞将分化成完全不同的细胞，也就是说，一个受精卵分化出各种不同类型的细胞，包括神经细胞、肌肉细胞、上皮细胞、血管内皮细胞等，并通过抑制其他细胞和激活相关基因而进行持续的细胞分裂。 2011年的相关研究已证实，mRNA甲基化对人体内能量平衡发挥着至关重要的作用，对RNA上的N6-甲基腺苷苷进行脱甲基化可控制FTO基因相关肥胖症，并因此而开创了RNA表观遗传学的相关领域。 由于表观遗传学定义有多种，导致了在表观遗传学代表什么这一问题上出现了分歧。表观遗传学由C.H.沃丁顿于1942年作为后生论和遗传学的合词而提出。 后生论是一个很古老的概念，现在更多的用于描述胚胎发育过程中的细胞分化源自干细胞的全能性。当沃丁顿提出这一词语时，人们对基因的物理性质及其在遗传中的作用还不清楚，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0073",
+      "gold": "差点使得功能上残缺不全",
+      "input": "chsdianshidegongnengshangcanquebuquan",
+      "context": "群与特殊专业用户。 优秀的操作系统必定要具备能让各种能力级别的用户满足各种需求的工具包可视化的高效简便程序环境，以程序来创建程序，就如立法的法律指导规范新的法案的创建。这其实是操作系统所隐含的一部分，决定了可以有多强的扩充能力。比如，某个操作系统有对应的开发者工具包集成环境程序并且是个可视化的，还能让能力不太高的人一看能懂的，用于修改某个声音合成器包含频谱显示，可要是操作系统本身不支持也没有提供可用的工具程序，就会变得很繁琐，很可能为了达到这个目标，开发者就要预备好各种相关的工具程序，甚至自己来编写一系列相关的工具程序创建专门的工具包，最后还要检查代码。若是有人想通过音乐来生成五线谱，要对类似标记语言的五线谱规则对应一下，对各种音色，音准采集并总结出一整套规律，通过声音识别可以识别出乐器的类别等，进而标出乐符完成从声音到乐谱的转换并生成。可是对人声却又更为复杂也不必要如此。若是需要用声音的波形图重现声音，没有相关的工具集是相当难实现，另外只有使用同一套声音的波形绘制规则的所生成的波形图用来再现的声音才是原来的声音。 在作为商品出售的操作系统软件的历史中常常因为其中包含的浏览器，媒体播放器在美国遭到反垄断起诉，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0074",
+      "gold": "然后在图像文本数据集上对复合模型进行微调",
+      "input": "ranhouzaituxiangwenbenshujujishangduihuhemoxingjinxingweitiao",
+      "context": "-2（即 15 亿个参数的模型）花费了 5 万美元，而 2022 年训练 PaLM（即 5400 亿个参数的模型）花费了 800 万美元，而 Megatron-Turing NLG 530B（2021 年）花费了约 1100 万美元。 对于基于 Transformer 的 LLM，训练成本远高于推理成本。训练一个 token 需要每个参数 6 次 FLOP，而推理一个 token 需要每个参数 1 到 2 次 FLOP。 多模态模型，意味着“具有多种模态”，而“模态”是指一种输入或输出类型，例如视频、图像、音频、文本、本体感受等。 已经有许多专门训练过的 AI 模型来摄取一种模态并输出另一种模态，例如用于图像到标签的 AlexNet、用于图像文本到文本的视觉问答、以及用于语音到文本的语音识别。 从 LLM 创建多模态模型的常用方法是“标记”经过训练的编码器的输出。具体来说，可以构建一个可以理解图像的 LLM，如下所示：采用经过训练的 LLM，并采用经过训练的图像编码器E。制作一个小的多层感知器f这样对于任何图像y，后处理向量f)具有与编码标记相同的尺寸。这是一个“图像标记”。然后，可以交错文本标记和图像标记。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0075",
+      "gold": "性价比远不及传统的机械式硬盘",
+      "input": "xingjiabiyuannujichuantongdejixieshiyingpan",
+      "context": "度远远胜出，尤其是随机读写，这也是其最主要的优点。还具有无噪音、抗震动，在一般使用情境下平均功耗、热量会比较低的特点。这些特点可以延长靠电池供电的电脑设备运转时间，并且更适合用在行动式设备。 例如三星电子于2006年3月推出的容量为32GB的固态硬盘，采用和传统微硬盘相同的1.8吋规格。其耗电量只有机械硬盘的5%，写入速度是1.5倍，读取速度是3倍，并且没有任何噪音。 在2007年台北国际电脑展览会中，闪迪公司发表64GB与32GB的固态硬盘，并有2.5吋、SATA界面与1.8吋、UATA界面两种规格。OCZ Technology现场展出的固态硬盘分为2.5吋与1.8吋两种，其中2.5吋采用SATA界面最大容量可达128GB；1.8吋机种则是采用IDE界面，最大容量可达64GB，可分别使用在笔记本电脑与更小的UMPC上，用来取代传统的硬盘。OCZ的2.5吋固态硬盘OCTANE，容量已达到1TB。 三星2015在闪存高峰会上发表容量高达16TB的2.5吋固态硬盘PM1633a，其存储容量甚至高过于传统硬盘。固态硬盘的表现与传统硬盘互有胜负，一般在容量、速度、价钱、性价比等作出比较。最初的固态硬盘容量少、价钱高，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0076",
+      "gold": "成本依序从高至低",
+      "input": "chengcenyixuconggaozhidi",
+      "context": "后再执行。这样可以避免永久性存储设备（例如传统硬盘）的启动延迟、搜索延迟...等对程序以及系统造成的影响。因为这类存储器需要持续靠电力维持其记忆，所以由此制成的固态硬盘还需要配合电池才能在断电时维持记忆。 由易失性存储器制成的固态硬盘可能可以搭配电池使用：当关机或电源意外中断时，这类固态硬盘可以靠电池驱动持续记忆数据，当电力恢复后，再将数据转移到永久性存储设备。 非易失性存储器的数据访问速度介于易失性存储器和传统硬盘之间。和易失性存储器相比，非易失性存储器一经写入数据，就不需要外界电力来维持其记忆。因此更适于作为传统硬盘的替代品。 闪存当中的NAND Flash是最常见的非易失性存储器。小容量的NAND闪存可被制作成带有USB界面的移动存储设备，亦即人们常说的“U盘”。随着生产成本的下降，将多个大容量闪存模块集成在一起，制成以闪存为存储介质的固态硬盘已经是目前的趋势。 目前用来生产固态硬盘的NAND Flash有四种，分别是单层式存储、多层式存储、三层式存储、四层式存储。有些厂商亦称TLC为3-bit MLC。SLC、MLC、TLC的读写速度依序从快至慢（约4:2:1），使用寿命依序从长至短（约6:3:2），"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0077",
+      "gold": "最后还要检查代码",
+      "input": "zuihouhaiyaojianchadaiam",
+      "context": "hrome的Linux内核。 大型主机以及嵌入式操作系统均与Unix或Windows家族关系不大，除了Android，Windows CE、Windows NT及Windows XP Embedded是Windows的血亲产品，以及数种*BSD和嵌入式Linux包为例外。 少数较旧的OS今日依然在一些需要稳定性的市场中活跃，例如IBM的OS/2、BeOS以及XTS-400。 在达康时代狂潮过后，如AmigaOS与RISC OS等少数人使用的OS依然持续建立，以满足狂热的爱好者社群与特殊专业用户。 优秀的操作系统必定要具备能让各种能力级别的用户满足各种需求的工具包可视化的高效简便程序环境，以程序来创建程序，就如立法的法律指导规范新的法案的创建。这其实是操作系统所隐含的一部分，决定了可以有多强的扩充能力。比如，某个操作系统有对应的开发者工具包集成环境程序并且是个可视化的，还能让能力不太高的人一看能懂的，用于修改某个声音合成器包含频谱显示，可要是操作系统本身不支持也没有提供可用的工具程序，就会变得很繁琐，很可能为了达到这个目标，开发者就要预备好各种相关的工具程序，甚至自己来编写一系列相关的工具程序创建专门的工具包，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0078",
+      "gold": "手杖则发出各种哔哔声",
+      "input": "shouzhangzefachugezhngbibisheng",
+      "context": "营无人驾驶出租车。 本周，特斯拉又宣布，这些出租车是对外出售的。 你购买无人驾驶出租车，不是为了自己乘坐，而是为了投资。每次载客收入，你和特斯拉对半分。 由于这些车辆24小时运营，马斯克一直说，只要购买了它们，当你睡觉的时候，它们就会为你挣钱。 问题是，你购买了这辆车，就需要承担它的折旧和贬值，还需要另外购买15000美元的自动驾驶功能包。很难想象，这种全天运营的车辆，能支撑几年。 特斯拉把车卖给你，就不再拥有车辆硬件，变成了运营你的车辆，从重资产公司变成轻资产公司。在你睡觉的时候，你的车还能帮它挣钱。 戴森公司，就是生产吸尘器和电吹风的那家公司，推出了电动牙刷。 它的特别之处在于，牙刷上有一个摄像头，还有一个照明灯。 它不仅可以让你用手机查看口腔情况，更重要的是，它会根据摄像头拍到的景象，自动判断需要向哪里喷水，加大清洁力度。 我觉得，都已经做到这个程度了，不如做一个自动刷牙器，你张开嘴，它自动就把牙刷完了。 哈佛大学工程学院的工程师，为盲人和视障人士，发明了一款 AI 手杖。 它需要跟手机配合使用。手机利用摄像头、GPS、运动和方向传感器捕捉到实时数据，再结合导航软件，自动找到下一步前进的方向，传给手杖。"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0079",
+      "gold": "并减少人类的暴露风险",
+      "input": "bingjianshaorejleidebaolufengxian",
+      "context": "不同地区和人群中分布不均，发展中国家通常能力较弱。 21世纪的前二十年，大多数中低收入国家的适应能力有所提高，基本卫生设施和电力的普及率有所改善，但进展缓慢。许多国家已经实施了适应政策。然而，必要的资金与可用资金之间存在巨大差距。 适应海平面上升的方法包括避开高风险区域、学会与日益频繁的洪水共存，以及建造防洪设施。如果这些方法失败，可能需要进行管理式撤退。 应对危险高温影响存在经济障碍。避免剧烈劳动或拥有空调并非人人都能做到。 在农业方面，适应方案包括转向更可持续的饮食、多样化种植、侵蚀控制以及为提高对气候变化的耐受性而进行的基因改良。 保险可以分担风险，但低收入人群通常难以获得。 教育、迁移和预警系统可以降低气候脆弱性。 种植红树林或鼓励其他沿海植被可以缓冲风暴的冲击。 生态系统会适应气候变化，这个过程可以得到人类的干预支持。通过增加生态系统之间的连通性，物种可以迁移到更有利的气候条件。物种也可以被辅助迁移到气候变得有利的地区。保护和恢复自然及半自然区域有助于建立韧性，使生态系统更容易适应。许多促进生态系统适应的行动，也通过基于生态系统的适应帮助人类适应。例如，恢复自然的火灾生态可以减少灾难性火灾的可能性，"
+    },
+    {
+      "suite": "robust_in.single_typo",
+      "id": "rob_t1_0080",
+      "gold": "大语言模型专为自然语言处理任务而设计",
+      "input": "dayuyanmoxingzhuanweiziranyuyanchuliirenwuersheji",
+      "context": "大型语言模型，也称大语言模型，简称大模型，是一种基于人工神经网络的语言模型。其名称中的“大型”指模型具有庞大的参数量以及巨大的训练数据规模。大语言模型通常采用自监督机器学习，能够在海量无标注的文本上训练。"
+    }
+  ]
+}

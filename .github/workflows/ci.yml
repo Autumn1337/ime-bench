@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build native C11 utilities
+        run: chmod +x build_adapters.sh && ./build_adapters.sh
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Verify suite & gauntlet SHA-256 locks
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+
+          for manifest_path, base in [
+              (Path("suites/manifest_audit.json"), Path(".")),
+              (Path("gauntlet/manifest_audit.json"), Path("gauntlet")),
+          ]:
+              audit = json.loads(manifest_path.read_text(encoding="utf-8"))
+              for rel, expected in audit["sha256"].items():
+                  p = base / rel
+                  actual = hashlib.sha256(p.read_bytes()).hexdigest()
+                  assert actual == expected, f"SHA-256 mismatch on {p}: {actual} != {expected}"
+          print("All suite and gauntlet SHA-256 locks verified.")
+          PY
+
+      - name: Smoke-test runner.py with reference adapter
+        run: |
+          python3 runner.py \
+            --name reference_smoke \
+            --adapter-cmd "python3 adapters/reference_adapter.py" \
+            --only sem_ctx,lex_open,robust_in,person_safe,ux_sys \
+            --limit 5 \
+            --workers 2 \
+            --out-json /tmp/smoke_core.json \
+            --out-md /tmp/smoke_core.md
+
+      - name: Smoke-test usability_gauntlet.py with reference adapter
+        run: |
+          python3 tools/usability_gauntlet.py \
+            --name reference_smoke \
+            --adapter-cmd "python3 adapters/reference_adapter.py" \
+            --limit 5 \
+            --workers 2 \
+            --out-json /tmp/smoke_gauntlet.json \
+            --out-md /tmp/smoke_gauntlet.md

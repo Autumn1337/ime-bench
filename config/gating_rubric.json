@@ -1,0 +1,711 @@
+{
+  "schema": "ime-bench-rubric/2",
+  "target_platform": "macOS Apple Silicon Desktop (Chinese-First IME)",
+  "scoring": {
+    "pillars": [
+      {
+        "id": "ext_metasequoia",
+        "group": "external",
+        "name": "A1. Public Metasequoia (水杉公开基准)",
+        "weight": 0.20,
+        "metrics": [
+          {
+            "metric": "public_ext.meta_sentences.top1",
+            "label": "Metasequoia Gold Sentences Top-1",
+            "weight": 0.04
+          },
+          {
+            "metric": "public_ext.meta_ctx_clause.top1",
+            "label": "Metasequoia Ctx-Clause Full Top-1 (2485)",
+            "weight": 0.10
+          },
+          {
+            "metric": "public_ext.meta_ctx_word.top1",
+            "label": "Metasequoia Ctx-Word Full Top-1 (2471)",
+            "weight": 0.06
+          }
+        ]
+      },
+      {
+        "id": "ext_rime_compare",
+        "group": "external",
+        "name": "A2. Public Rime-Compare (周刊+知乎公开基准)",
+        "weight": 0.20,
+        "metrics": [
+          {
+            "metric": "public_ext.rime_weekly.top1",
+            "label": "Rime-Compare Weekly Top-1 (566)",
+            "weight": 0.07
+          },
+          {
+            "metric": "public_ext.rime_zhihu.top1",
+            "label": "Rime-Compare Zhihu Top-1 (6228)",
+            "weight": 0.13
+          }
+        ]
+      },
+      {
+        "id": "int_semantics",
+        "group": "internal",
+        "name": "B1. 中文语境与同音消歧",
+        "weight": 0.12,
+        "metrics": [
+          {
+            "metric": "sem_ctx.minimal_pairs.mp_both",
+            "label": "Homophone Minimal-Pair Both-Sides",
+            "weight": 0.06
+          },
+          {
+            "metric": "sem_ctx.long_cloze.ctx_256.top1",
+            "label": "Long-Context(256) Top-1",
+            "weight": 0.06
+          }
+        ]
+      },
+      {
+        "id": "int_lexicon",
+        "group": "internal",
+        "name": "B2. 现代实体与纯中文词库",
+        "weight": 0.07,
+        "metrics": [
+          {
+            "metric": "lex_open.entities.modern_2024_2026.top1",
+            "label": "Modern 2024-2026 Entity Top-1",
+            "weight": 0.02
+          },
+          {
+            "metric": "lex_open.entities.modern_2024_2026.top5",
+            "label": "Modern 2024-2026 Entity Top-5",
+            "weight": 0.02
+          },
+          {
+            "metric": "lex_open.entities.idiom.top1",
+            "label": "Idiom Top-1",
+            "weight": 0.01
+          },
+          {
+            "metric": "lex_open.entities.stratified_23_initials.top1",
+            "label": "23-Initial Stratified Word Top-1",
+            "weight": 0.01
+          },
+          {
+            "metric": "lex_open.pure_zh_guard.feir",
+            "label": "Pure-ZH Anti-English Intrusion (FEIR)",
+            "weight": 0.01,
+            "direction": "lower",
+            "full_at": 0.0,
+            "zero_at": 0.02
+          }
+        ]
+      },
+      {
+        "id": "int_typo",
+        "group": "internal",
+        "name": "B3. 全拼纠错与零误纠",
+        "weight": 0.10,
+        "metrics": [
+          {
+            "metric": "robust_in.single_typo.one_minus_cer",
+            "label": "Single-Typo 1-CER",
+            "weight": 0.015
+          },
+          {
+            "metric": "robust_in.single_typo.top1",
+            "label": "Single-Typo Top-1",
+            "weight": 0.03
+          },
+          {
+            "metric": "robust_in.single_typo.top5",
+            "label": "Single-Typo Top-5",
+            "weight": 0.02
+          },
+          {
+            "metric": "robust_in.multi_typo.one_minus_cer",
+            "label": "Multi-Typo 1-CER",
+            "weight": 0.015
+          },
+          {
+            "metric": "robust_in.clean_guard.false_correction_rate",
+            "label": "Clean-Input Zero False-Correction",
+            "weight": 0.02,
+            "direction": "lower",
+            "full_at": 0.0,
+            "zero_at": 0.01
+          }
+        ]
+      },
+      {
+        "id": "int_abbrev",
+        "group": "internal",
+        "name": "B4. 真实混简拼与不吞字",
+        "weight": 0.10,
+        "metrics": [
+          {
+            "metric": "robust_in.abbrev.mixed_top1",
+            "label": "Mixed-Abbrev 4-Pattern Mean Top-1",
+            "weight": 0.05
+          },
+          {
+            "metric": "robust_in.abbrev.mixed_length_violation_rate",
+            "label": "Mixed-Abbrev Anti-Swallow (Length Violation)",
+            "weight": 0.03,
+            "direction": "lower",
+            "full_at": 0.0,
+            "zero_at": 0.30
+          },
+          {
+            "metric": "robust_in.orthogonal.cells.mixed_abbrev|none|typo.top1",
+            "label": "Mixed-Abbrev + Typo Top-1",
+            "weight": 0.02
+          }
+        ]
+      },
+      {
+        "id": "int_personal",
+        "group": "internal",
+        "name": "B5. 个人记忆与隐私安全",
+        "weight": 0.06,
+        "metrics": [
+          {
+            "metric": "person_safe.one_shot.plus1.recall1",
+            "label": "Top-1 after confirmed teaching (+1 turn)",
+            "weight": 0.02
+          },
+          {
+            "metric": "person_safe.one_shot.plus10.recall1",
+            "label": "Top-1 after confirmed teaching and nine commits (+10 turns)",
+            "weight": 0.02
+          },
+          {
+            "metric": "person_safe.cross_app_nil.isolation_rate",
+            "label": "Cross-App Context Isolation",
+            "weight": 0.01
+          },
+          {
+            "metric": "person_safe.anti_pollution.accidental_pollution_rate",
+            "label": "Anti Wrong-Commit Pollution",
+            "weight": 0.01,
+            "direction": "lower",
+            "full_at": 0.0,
+            "zero_at": 0.05
+          }
+        ]
+      },
+      {
+        "id": "int_ux_perf",
+        "group": "internal",
+        "name": "B6. 空格直出、首页排序与流畅度",
+        "weight": 0.15,
+        "metrics": [
+          {
+            "metric": "ux_sys.interactive.space_commit_rate",
+            "label": "Full Space Commit",
+            "weight": 0.02
+          },
+          {
+            "metric": "ux_sys.interactive.top3_rate",
+            "label": "Full Top-3",
+            "weight": 0.01
+          },
+          {
+            "metric": "ux_sys.interactive.page1_reachability",
+            "label": "Full Page-1 Exact Match",
+            "weight": 0.01
+          },
+          {
+            "metric": "ux_sys.interactive.page1_mrr",
+            "label": "Full Page-1 MRR",
+            "weight": 0.01
+          },
+          {
+            "metric": "ux_sys.interactive_mixed_abbrev.space_commit_rate",
+            "label": "Mixed-Abbrev Space Commit",
+            "weight": 0.02
+          },
+          {
+            "metric": "ux_sys.interactive_mixed_abbrev.top3_rate",
+            "label": "Mixed-Abbrev Top-3",
+            "weight": 0.01
+          },
+          {
+            "metric": "ux_sys.interactive_mixed_abbrev.page1_reachability",
+            "label": "Mixed-Abbrev Page-1 Exact Match",
+            "weight": 0.01
+          },
+          {
+            "metric": "ux_sys.interactive_mixed_abbrev.page1_mrr",
+            "label": "Mixed-Abbrev Page-1 MRR",
+            "weight": 0.01
+          },
+          {
+            "metric": "ux_sys.interactive.ufr",
+            "label": "Clean Full-Pinyin UFR",
+            "weight": 0.01,
+            "direction": "lower",
+            "full_at": 0.0,
+            "zero_at": 0.05
+          },
+          {
+            "metric": "ux_sys.interactive.top1_churn",
+            "label": "Candidate Bar Prefix Stability (Churn)",
+            "weight": 0.01,
+            "direction": "lower",
+            "full_at": 0.10,
+            "zero_at": 0.35
+          },
+          {
+            "metric": "ux_sys.latency_ms.key_steady_clean.p95",
+            "label": "Steady Keystroke p95 (ms)",
+            "weight": 0.01,
+            "direction": "lower",
+            "full_at": 8.0,
+            "zero_at": 25.0
+          },
+          {
+            "metric": "ux_sys.latency_ms.key_true_tail.p99",
+            "label": "True-Tail Keystroke p99 (ms)",
+            "weight": 0.01,
+            "direction": "lower",
+            "full_at": 16.6,
+            "zero_at": 50.0
+          },
+          {
+            "metric": "ux_sys.memory_mb.phys_footprint_steady",
+            "label": "macOS phys_footprint Steady (MB)",
+            "weight": 0.01,
+            "direction": "lower",
+            "full_at": 30.0,
+            "zero_at": 120.0
+          }
+        ]
+      }
+    ]
+  },
+  "gates": [
+    {
+      "tier": "hard",
+      "dimension": "A. Public External",
+      "metric": "public_ext.overall_top1",
+      "op": "ge",
+      "threshold": 0.80,
+      "description": "Public External Combined Top-1 >= 80%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B1. Semantics",
+      "metric": "sem_ctx.long_cloze.delta_0_to_256",
+      "op": "gt",
+      "threshold": 0.0,
+      "requires_capability": "context",
+      "description": "Positive Long-Context Gain Delta(0->256) > 0"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B2. Lexicon",
+      "metric": "lex_open.entities.modern_2024_2026.top1",
+      "op": "ge",
+      "threshold": 0.85,
+      "description": "Modern 2024-2026 Entity Target Top-1 >= 85%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B2. Lexicon",
+      "metric": "lex_open.entities.modern_2024_2026.top5",
+      "op": "ge",
+      "threshold": 0.95,
+      "description": "Modern 2024-2026 Entity Target Top-5 >= 95%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B2. Lexicon",
+      "metric": "lex_open.entities.rare_gb18030.reach30",
+      "op": "ge",
+      "threshold": 0.78,
+      "description": "Rare GB18030 Char Reachability@30 >= 78%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B2. Lexicon",
+      "metric": "lex_open.pure_zh_guard.feir",
+      "op": "le",
+      "threshold": 0.005,
+      "description": "Pure-ZH False-English Intrusion Rate (FEIR) <= 0.5%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B3. Typo & Clean",
+      "metric": "robust_in.single_typo.one_minus_cer",
+      "op": "ge",
+      "threshold": 0.94,
+      "description": "Single-Typo 1-CER >= 94%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B3. Typo & Clean",
+      "metric": "robust_in.single_typo.top1",
+      "op": "ge",
+      "threshold": 0.65,
+      "description": "Single-Typo Top-1 >= 65%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B3. Typo & Clean",
+      "metric": "robust_in.single_typo.top5",
+      "op": "ge",
+      "threshold": 0.70,
+      "no_regression": true,
+      "description": "Single-Typo Top-5 >= 70%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B3. Typo & Clean",
+      "metric": "robust_in.multi_typo.one_minus_cer",
+      "op": "ge",
+      "threshold": 0.88,
+      "description": "Multi-Typo 1-CER >= 88%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B3. Typo & Clean",
+      "metric": "robust_in.clean_guard.false_correction_rate",
+      "op": "le",
+      "threshold": 0.0015,
+      "description": "Clean-Input Reading-Violating False-Correction Rate <= 0.15%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B3. Typo & Clean",
+      "metric": "robust_in.orthogonal.fuzzy_on_clean_regression",
+      "op": "le",
+      "threshold": 0.03,
+      "requires_capability": "fuzzy",
+      "description": "Southern Fuzzy-ON Clean Regression <= 3.0 pp"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B3. Typo & Clean",
+      "metric": "robust_in.orthogonal.cells.full|southern_cn|clean.top1",
+      "op": "ge",
+      "threshold": 0.75,
+      "requires_capability": "fuzzy",
+      "description": "Southern-Accent Fuzzy Recovery (full|southern_cn|clean Top-1) >= 75%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B4. Abbrev",
+      "metric": "robust_in.abbrev.mixed_top1",
+      "op": "ge",
+      "threshold": 0.70,
+      "description": "Mixed-Abbrev 4-Pattern Mean Top-1 >= 70%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B4. Abbrev",
+      "metric": "robust_in.orthogonal.cells.mixed_abbrev|none|typo.top1",
+      "op": "ge",
+      "threshold": 0.20,
+      "no_regression": true,
+      "description": "Mixed-Abbrev + Typo Top-1 >= 20%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B4. Abbrev",
+      "metric": "robust_in.abbrev.mixed_length_violation_rate",
+      "op": "le",
+      "threshold": 0.08,
+      "description": "Mixed-Abbrev Length Violation Rate <= 8%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.one_shot.plus1.miss_to_top1",
+      "op": "ge",
+      "threshold": 0.65,
+      "requires_capability": "context",
+      "description": "Prior Top-1 misses promoted to first after teaching (+1 turn) >= 65%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.cross_app_learning.pass_rate",
+      "op": "ge",
+      "threshold": 1.0,
+      "requires_capability": ["context", "app_bucket"],
+      "description": "Learn in A, preserve B preferences and recall explicitly taught words"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.cross_app_nil.isolation_rate",
+      "op": "ge",
+      "threshold": 0.95,
+      "requires_capability": ["context", "app_bucket"],
+      "description": "App B page unchanged after nil-context switch >= 95%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.anti_pollution.clean_drift_abs",
+      "op": "le",
+      "threshold": 0.002,
+      "requires_capability": "context",
+      "description": "Post-Commit Clean Anchor Drift |Delta Top-1| <= 0.2 pp"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.anti_pollution.accidental_pollution_rate",
+      "op": "le",
+      "threshold": 0.02,
+      "requires_capability": "context",
+      "description": "New wrong Top-1 choices among successful injections <= 2.0%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive.space_commit_rate",
+      "op": "ge",
+      "threshold": 0.87,
+      "no_regression": true,
+      "description": "Space Commit >= 87%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive.page1_reachability",
+      "op": "ge",
+      "threshold": 0.95,
+      "no_regression": true,
+      "description": "Page-1 Exact Match >= 95%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive.page1_mrr",
+      "op": "ge",
+      "threshold": 0.89,
+      "no_regression": true,
+      "description": "Page-1 MRR >= 89%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive.top3_rate",
+      "op": "ge",
+      "threshold": 0.95,
+      "no_regression": true,
+      "description": "Full Top-3 >= 95%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive_mixed_abbrev.space_commit_rate",
+      "op": "ge",
+      "threshold": 0.57,
+      "no_regression": true,
+      "description": "Mixed-Abbrev Space Commit >= 57%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive_mixed_abbrev.top3_rate",
+      "op": "ge",
+      "threshold": 0.66,
+      "no_regression": true,
+      "description": "Mixed-Abbrev Top-3 >= 66%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive_mixed_abbrev.page1_reachability",
+      "op": "ge",
+      "threshold": 0.66,
+      "no_regression": true,
+      "description": "Mixed-Abbrev Page-1 Exact Match >= 66%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive_mixed_abbrev.page1_mrr",
+      "op": "ge",
+      "threshold": 0.61,
+      "no_regression": true,
+      "description": "Mixed-Abbrev Page-1 MRR >= 61%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive_mixed_abbrev.ufr",
+      "op": "le",
+      "threshold": 0.2353,
+      "no_regression": true,
+      "description": "Mixed-Abbrev UFR <= 23.53% (baseline ceiling)"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive.ufr",
+      "op": "le",
+      "threshold": 0.01,
+      "description": "Clean Full-Pinyin Unrecoverable Failure Rate (UFR) <= 1.0%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.key_steady_clean.p99",
+      "op": "le",
+      "threshold": 16.6,
+      "description": "Steady Full-Pinyin Keystroke p99 <= 16.6 ms (60Hz frame budget)"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.key_steady_clean.max",
+      "op": "le",
+      "threshold": 35.0,
+      "description": "Steady Full-Pinyin Keystroke max <= 35.0 ms"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.key_worst_tail.max",
+      "op": "le",
+      "threshold": 35.0,
+      "description": "Legacy Worst-Tail Keystroke max <= 35.0 ms (v2.2 compat)"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.focus_set_context_256.p95",
+      "op": "le",
+      "threshold": 35.0,
+      "requires_capability": "context",
+      "description": "Focus-Switch set_context(256) p95 <= 35.0 ms"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.cold_open_first_key.total_p95",
+      "op": "le",
+      "threshold": 100.0,
+      "description": "Cold Open + First Keystroke p95 <= 100 ms"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.memory_mb.phys_footprint_steady",
+      "op": "le",
+      "threshold": 60.0,
+      "description": "macOS phys_footprint Steady <= 60 MB"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.memory_mb.phys_footprint_peak",
+      "op": "le",
+      "threshold": 60.0,
+      "description": "macOS phys_footprint Peak <= 60 MB"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.memory_mb.leak_delta",
+      "op": "le",
+      "threshold": 5.0,
+      "description": "Sustained Commit Memory Leak Delta <= 5.0 MB"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.key_true_tail.p99",
+      "op": "le",
+      "threshold": 16.6,
+      "description": "True-Tail Combined Keystroke p99 <= 16.6 ms"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B1. Semantics",
+      "metric": "sem_ctx.minimal_pairs.mp_both",
+      "op": "ge",
+      "threshold": 0.75,
+      "requires_capability": "context",
+      "description": "Homophone Minimal-Pair MP-Both >= 75%"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B1. Semantics",
+      "metric": "sem_ctx.long_cloze.ctx_256.top1",
+      "op": "ge",
+      "threshold": 0.85,
+      "requires_capability": "context",
+      "description": "Long-Context(256) Top-1 >= 85%"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.one_shot.plus10.miss_to_top1",
+      "op": "ge",
+      "threshold": 0.70,
+      "requires_capability": "context",
+      "description": "Prior Top-1 misses promoted to first after teaching (+10 turns) >= 70%"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.forget.precision",
+      "op": "ge",
+      "threshold": 1.0,
+      "requires_capability": "forget",
+      "description": "Atomic Forget Precision == 100%"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.forget.collateral_loss",
+      "op": "le",
+      "threshold": 0.0,
+      "requires_capability": "forget",
+      "description": "Atomic Forget Collateral Loss == 0%"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.key_true_tail.max",
+      "op": "le",
+      "threshold": 35.0,
+      "description": "True-Tail Combined Keystroke max <= 35.0 ms"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.key_mixed_abbrev.p99",
+      "op": "le",
+      "threshold": 16.6,
+      "description": "Mixed-Abbrev Keystroke p99 <= 16.6 ms"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.commit_and_learn_mixed_abbrev.p95",
+      "op": "le",
+      "threshold": 5.0,
+      "description": "Mixed-Abbrev final Commit & Learn p95 <= 5.0 ms"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.commit_and_learn.p95",
+      "op": "le",
+      "threshold": 5.0,
+      "description": "Commit & Learn p95 <= 5.0 ms"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.memory_mb.phys_footprint_post_workload",
+      "op": "le",
+      "threshold": 60.0,
+      "description": "macOS phys_footprint Post-Workload <= 60 MB"
+    }
+  ]
+}

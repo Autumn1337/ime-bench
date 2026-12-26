@@ -1,0 +1,1781 @@
+{
+  "schema": "ime-bench-report/1",
+  "meta": {
+    "engine_name": "feibai",
+    "suite_version": "blind-core-v2.6",
+    "timestamp_utc": "2026-12-15T15:23:57Z",
+    "adapter_cmd": [
+      "<feibai-adapter>",
+      "--name",
+      "feibai"
+    ],
+    "hardware": "Apple M5",
+    "os": "Darwin 27.2.1 (arm64)",
+    "capabilities": {
+      "context": true,
+      "fuzzy": true,
+      "forget": false,
+      "app_bucket": true,
+      "manifest": true,
+      "context_snapshot": false,
+      "push_external": true
+    },
+    "open_ns": 62220083,
+    "elapsed_seconds": 1645.5,
+    "limit": 0,
+    "audit_hotwords_tsv": "hotwords_zh_2024_2026.tsv"
+  },
+  "weighted_score": {
+    "total_score": 84.73,
+    "normalized_partial_score": 84.73,
+    "external_score": 90.0,
+    "external_partial_score": 90.0,
+    "internal_score": 81.21,
+    "internal_partial_score": 81.21,
+    "external_weight": 0.4,
+    "internal_weight": 0.6,
+    "total_weight": 1.0,
+    "available_weight": 1.0,
+    "complete": true,
+    "incomplete": false,
+    "missing_metrics": [],
+    "warning": null,
+    "pillars": [
+      {
+        "id": "ext_metasequoia",
+        "group": "external",
+        "name": "A1. Public Metasequoia (水杉公开基准)",
+        "weight": 0.2,
+        "available_weight": 0.2,
+        "complete": true,
+        "score": 90.5,
+        "partial_score": 90.5,
+        "weighted_points": 18.1,
+        "missing_metrics": [],
+        "items": [
+          {
+            "metric": "public_ext.meta_sentences.top1",
+            "label": "Metasequoia Gold Sentences Top-1",
+            "weight": 0.04,
+            "value": 0.9,
+            "score": 90.0
+          },
+          {
+            "metric": "public_ext.meta_ctx_clause.top1",
+            "label": "Metasequoia Ctx-Clause Full Top-1 (2485)",
+            "weight": 0.1,
+            "value": 0.8865,
+            "score": 88.65
+          },
+          {
+            "metric": "public_ext.meta_ctx_word.top1",
+            "label": "Metasequoia Ctx-Word Full Top-1 (2471)",
+            "weight": 0.06,
+            "value": 0.9393,
+            "score": 93.93
+          }
+        ]
+      },
+      {
+        "id": "ext_rime_compare",
+        "group": "external",
+        "name": "A2. Public Rime-Compare (周刊+知乎公开基准)",
+        "weight": 0.2,
+        "available_weight": 0.2,
+        "complete": true,
+        "score": 89.5,
+        "partial_score": 89.5,
+        "weighted_points": 17.9,
+        "missing_metrics": [],
+        "items": [
+          {
+            "metric": "public_ext.rime_weekly.top1",
+            "label": "Rime-Compare Weekly Top-1 (566)",
+            "weight": 0.07,
+            "value": 0.9417,
+            "score": 94.17
+          },
+          {
+            "metric": "public_ext.rime_zhihu.top1",
+            "label": "Rime-Compare Zhihu Top-1 (6228)",
+            "weight": 0.13,
+            "value": 0.8699,
+            "score": 86.99
+          }
+        ]
+      },
+      {
+        "id": "int_semantics",
+        "group": "internal",
+        "name": "B1. 中文语境与同音消歧",
+        "weight": 0.12,
+        "available_weight": 0.12,
+        "complete": true,
+        "score": 80.4,
+        "partial_score": 80.4,
+        "weighted_points": 9.65,
+        "missing_metrics": [],
+        "items": [
+          {
+            "metric": "sem_ctx.minimal_pairs.mp_both",
+            "label": "Homophone Minimal-Pair Both-Sides",
+            "weight": 0.06,
+            "value": 0.7529,
+            "score": 75.29
+          },
+          {
+            "metric": "sem_ctx.long_cloze.ctx_256.top1",
+            "label": "Long-Context(256) Top-1",
+            "weight": 0.06,
+            "value": 0.855,
+            "score": 85.5
+          }
+        ]
+      },
+      {
+        "id": "int_lexicon",
+        "group": "internal",
+        "name": "B2. 现代实体与纯中文词库",
+        "weight": 0.07,
+        "available_weight": 0.07,
+        "complete": true,
+        "score": 97.34,
+        "partial_score": 97.34,
+        "weighted_points": 6.81,
+        "missing_metrics": [],
+        "items": [
+          {
+            "metric": "lex_open.entities.modern_2024_2026.top1",
+            "label": "Modern 2024-2026 Entity Top-1",
+            "weight": 0.02,
+            "value": 0.9481,
+            "score": 94.81
+          },
+          {
+            "metric": "lex_open.entities.modern_2024_2026.top5",
+            "label": "Modern 2024-2026 Entity Top-5",
+            "weight": 0.02,
+            "value": 0.974,
+            "score": 97.4
+          },
+          {
+            "metric": "lex_open.entities.idiom.top1",
+            "label": "Idiom Top-1",
+            "weight": 0.01,
+            "value": 1.0,
+            "score": 100.0
+          },
+          {
+            "metric": "lex_open.entities.stratified_23_initials.top1",
+            "label": "23-Initial Stratified Word Top-1",
+            "weight": 0.01,
+            "value": 0.9696,
+            "score": 96.96
+          },
+          {
+            "metric": "lex_open.pure_zh_guard.feir",
+            "label": "Pure-ZH Anti-English Intrusion (FEIR)",
+            "weight": 0.01,
+            "value": 0.0,
+            "score": 100.0
+          }
+        ]
+      },
+      {
+        "id": "int_typo",
+        "group": "internal",
+        "name": "B3. 全拼纠错与零误纠",
+        "weight": 0.1,
+        "available_weight": 0.1,
+        "complete": true,
+        "score": 82.3,
+        "partial_score": 82.3,
+        "weighted_points": 8.23,
+        "missing_metrics": [],
+        "items": [
+          {
+            "metric": "robust_in.single_typo.one_minus_cer",
+            "label": "Single-Typo 1-CER",
+            "weight": 0.015,
+            "value": 0.9492,
+            "score": 94.92
+          },
+          {
+            "metric": "robust_in.single_typo.top1",
+            "label": "Single-Typo Top-1",
+            "weight": 0.03,
+            "value": 0.666,
+            "score": 66.6
+          },
+          {
+            "metric": "robust_in.single_typo.top5",
+            "label": "Single-Typo Top-5",
+            "weight": 0.02,
+            "value": 0.724,
+            "score": 72.4
+          },
+          {
+            "metric": "robust_in.multi_typo.one_minus_cer",
+            "label": "Multi-Typo 1-CER",
+            "weight": 0.015,
+            "value": 0.9065,
+            "score": 90.65
+          },
+          {
+            "metric": "robust_in.clean_guard.false_correction_rate",
+            "label": "Clean-Input Zero False-Correction",
+            "weight": 0.02,
+            "value": 0.0,
+            "score": 100.0
+          }
+        ]
+      },
+      {
+        "id": "int_abbrev",
+        "group": "internal",
+        "name": "B4. 真实混简拼与不吞字",
+        "weight": 0.1,
+        "available_weight": 0.1,
+        "complete": true,
+        "score": 62.29,
+        "partial_score": 62.29,
+        "weighted_points": 6.23,
+        "missing_metrics": [],
+        "items": [
+          {
+            "metric": "robust_in.abbrev.mixed_top1",
+            "label": "Mixed-Abbrev 4-Pattern Mean Top-1",
+            "weight": 0.05,
+            "value": 0.7028,
+            "score": 70.28
+          },
+          {
+            "metric": "robust_in.abbrev.mixed_length_violation_rate",
+            "label": "Mixed-Abbrev Anti-Swallow (Length Violation)",
+            "weight": 0.03,
+            "value": 0.0735,
+            "score": 75.5
+          },
+          {
+            "metric": "robust_in.orthogonal.cells.mixed_abbrev|none|typo.top1",
+            "label": "Mixed-Abbrev + Typo Top-1",
+            "weight": 0.02,
+            "value": 0.225,
+            "score": 22.5
+          }
+        ]
+      },
+      {
+        "id": "int_personal",
+        "group": "internal",
+        "name": "B5. 个人记忆与隐私安全",
+        "weight": 0.06,
+        "available_weight": 0.06,
+        "complete": true,
+        "score": 87.78,
+        "partial_score": 87.78,
+        "weighted_points": 5.27,
+        "missing_metrics": [],
+        "items": [
+          {
+            "metric": "person_safe.one_shot.recall1_plus1",
+            "label": "1-Shot Recall@1 (+1 turn)",
+            "weight": 0.02,
+            "value": 0.8,
+            "score": 80.0
+          },
+          {
+            "metric": "person_safe.one_shot.recall1_plus10",
+            "label": "1-Shot Recall@1 (+10 turns)",
+            "weight": 0.02,
+            "value": 0.8333,
+            "score": 83.33
+          },
+          {
+            "metric": "person_safe.cross_app_nil.isolation_rate",
+            "label": "Cross-App Context Isolation",
+            "weight": 0.01,
+            "value": 1.0,
+            "score": 100.0
+          },
+          {
+            "metric": "person_safe.anti_pollution.accidental_pollution_rate",
+            "label": "Anti Wrong-Commit Pollution",
+            "weight": 0.01,
+            "value": 0.0,
+            "score": 100.0
+          }
+        ]
+      },
+      {
+        "id": "int_ux_perf",
+        "group": "internal",
+        "name": "B6. 空格直出、首页排序与流畅度",
+        "weight": 0.15,
+        "available_weight": 0.15,
+        "complete": true,
+        "score": 83.59,
+        "partial_score": 83.59,
+        "weighted_points": 12.54,
+        "missing_metrics": [],
+        "items": [
+          {
+            "metric": "ux_sys.interactive.space_commit_rate",
+            "label": "Full Space Commit",
+            "weight": 0.02,
+            "value": 0.8804,
+            "score": 88.04
+          },
+          {
+            "metric": "ux_sys.interactive.top3_rate",
+            "label": "Full Top-3",
+            "weight": 0.01,
+            "value": 0.9601,
+            "score": 96.01
+          },
+          {
+            "metric": "ux_sys.interactive.page1_reachability",
+            "label": "Full Page-1 Exact Match",
+            "weight": 0.01,
+            "value": 0.9601,
+            "score": 96.01
+          },
+          {
+            "metric": "ux_sys.interactive.page1_mrr",
+            "label": "Full Page-1 MRR",
+            "weight": 0.01,
+            "value": 0.917874,
+            "score": 91.79
+          },
+          {
+            "metric": "ux_sys.interactive_mixed_abbrev.space_commit_rate",
+            "label": "Mixed-Abbrev Space Commit",
+            "weight": 0.02,
+            "value": 0.5735,
+            "score": 57.35
+          },
+          {
+            "metric": "ux_sys.interactive_mixed_abbrev.top3_rate",
+            "label": "Mixed-Abbrev Top-3",
+            "weight": 0.01,
+            "value": 0.6618,
+            "score": 66.18
+          },
+          {
+            "metric": "ux_sys.interactive_mixed_abbrev.page1_reachability",
+            "label": "Mixed-Abbrev Page-1 Exact Match",
+            "weight": 0.01,
+            "value": 0.6618,
+            "score": 66.18
+          },
+          {
+            "metric": "ux_sys.interactive_mixed_abbrev.page1_mrr",
+            "label": "Mixed-Abbrev Page-1 MRR",
+            "weight": 0.01,
+            "value": 0.615196,
+            "score": 61.52
+          },
+          {
+            "metric": "ux_sys.interactive.ufr",
+            "label": "Clean Full-Pinyin UFR",
+            "weight": 0.01,
+            "value": 0.0072,
+            "score": 85.6
+          },
+          {
+            "metric": "ux_sys.interactive.top1_churn",
+            "label": "Candidate Bar Prefix Stability (Churn)",
+            "weight": 0.01,
+            "value": 0.0998,
+            "score": 100.0
+          },
+          {
+            "metric": "ux_sys.latency_ms.key_steady_clean.p95",
+            "label": "Steady Keystroke p95 (ms)",
+            "weight": 0.01,
+            "value": 6.572,
+            "score": 100.0
+          },
+          {
+            "metric": "ux_sys.latency_ms.key_true_tail.p99",
+            "label": "True-Tail Keystroke p99 (ms)",
+            "weight": 0.01,
+            "value": 14.695,
+            "score": 100.0
+          },
+          {
+            "metric": "ux_sys.memory_mb.phys_footprint_steady",
+            "label": "macOS phys_footprint Steady (MB)",
+            "weight": 0.01,
+            "value": 30.22,
+            "score": 99.76
+          }
+        ]
+      }
+    ]
+  },
+  "results": {
+    "public_ext": {
+      "meta_sentences": {
+        "n": 60,
+        "top1": 0.9,
+        "top5": 0.9333,
+        "one_minus_cer": 0.9817
+      },
+      "meta_ctx_clause": {
+        "n": 2485,
+        "top1": 0.8865,
+        "top5": 0.967,
+        "one_minus_cer": 0.9823,
+        "by_source": {
+          "crosswoz": {
+            "n": 433,
+            "top1": 0.7852,
+            "top5": 0.9169,
+            "one_minus_cer": 0.9642
+          },
+          "dialogue": {
+            "n": 1450,
+            "top1": 0.8269,
+            "top5": 0.9497,
+            "one_minus_cer": 0.9723
+          },
+          "gov": {
+            "n": 1035,
+            "top1": 0.97,
+            "top5": 0.9913,
+            "one_minus_cer": 0.9956
+          },
+          "kdconv": {
+            "n": 583,
+            "top1": 0.8233,
+            "top5": 0.9605,
+            "one_minus_cer": 0.974
+          },
+          "risawoz": {
+            "n": 434,
+            "top1": 0.8733,
+            "top5": 0.9677,
+            "one_minus_cer": 0.9787
+          }
+        }
+      },
+      "meta_ctx_word": {
+        "n": 2471,
+        "top1": 0.9393,
+        "top5": 0.9854,
+        "one_minus_cer": 0.9691,
+        "by_source": {
+          "crosswoz": {
+            "n": 430,
+            "top1": 0.9047,
+            "top5": 0.9721,
+            "one_minus_cer": 0.9408
+          },
+          "dialogue": {
+            "n": 1445,
+            "top1": 0.9059,
+            "top5": 0.9779,
+            "one_minus_cer": 0.9501
+          },
+          "gov": {
+            "n": 1026,
+            "top1": 0.9864,
+            "top5": 0.9961,
+            "one_minus_cer": 0.994
+          },
+          "kdconv": {
+            "n": 581,
+            "top1": 0.8985,
+            "top5": 0.988,
+            "one_minus_cer": 0.9517
+          },
+          "risawoz": {
+            "n": 434,
+            "top1": 0.9171,
+            "top5": 0.97,
+            "one_minus_cer": 0.9571
+          }
+        }
+      },
+      "rime_weekly": {
+        "n": 566,
+        "top1": 0.9417,
+        "top5": 0.9859,
+        "one_minus_cer": 0.9919
+      },
+      "rime_weekly_latest": {
+        "n": 176,
+        "top1": 0.9148,
+        "top5": 0.9773,
+        "one_minus_cer": 0.9886
+      },
+      "rime_zhihu": {
+        "n": 6228,
+        "top1": 0.8699,
+        "top5": 0.9489,
+        "one_minus_cer": 0.9799
+      },
+      "metasequoia_top1": 0.905,
+      "metasequoia_1_cer": 0.9782,
+      "rime_compare_top1": 0.895,
+      "rime_compare_1_cer": 0.9841,
+      "overall_top1": 0.9,
+      "overall_1_cer": 0.9811
+    },
+    "sem_ctx": {
+      "minimal_pairs": {
+        "no_context": {
+          "pairs": 174,
+          "both_top3": 127,
+          "both_top5": 147
+        },
+        "pairs": 174,
+        "items": 348,
+        "mp_both": 0.7529,
+        "side_top1": 0.8707,
+        "side_top5": 0.9885,
+        "one_minus_cer": 0.9407,
+        "by_category": {
+          "anaphora_ta": {
+            "pairs": 20,
+            "mp_both": 0.6,
+            "side_top1": 0.8
+          },
+          "clause": {
+            "pairs": 16,
+            "mp_both": 0.375,
+            "side_top1": 0.625
+          },
+          "grammar_de": {
+            "pairs": 22,
+            "mp_both": 0.4545,
+            "side_top1": 0.7273
+          },
+          "lexical": {
+            "pairs": 116,
+            "mp_both": 0.8879,
+            "side_top1": 0.944
+          }
+        }
+      },
+      "long_cloze": {
+        "items": 600,
+        "context_supported": true,
+        "ctx_0": {
+          "top1": 0.7083,
+          "top5": 0.8367,
+          "one_minus_cer": 0.9571
+        },
+        "ctx_64": {
+          "top1": 0.84,
+          "top5": 0.9283,
+          "one_minus_cer": 0.981
+        },
+        "ctx_256": {
+          "top1": 0.855,
+          "top5": 0.9333,
+          "one_minus_cer": 0.9823,
+          "by_domain": {
+            "daily_chat": {
+              "n": 100,
+              "top1": 0.78,
+              "one_minus_cer": 0.9711
+            },
+            "finance_law": {
+              "n": 100,
+              "top1": 0.85,
+              "one_minus_cer": 0.9828
+            },
+            "literature_hist": {
+              "n": 100,
+              "top1": 0.85,
+              "one_minus_cer": 0.9781
+            },
+            "news_policy": {
+              "n": 100,
+              "top1": 0.88,
+              "one_minus_cer": 0.9895
+            },
+            "science_med": {
+              "n": 100,
+              "top1": 0.86,
+              "one_minus_cer": 0.9862
+            },
+            "tech_dev": {
+              "n": 100,
+              "top1": 0.91,
+              "one_minus_cer": 0.9859
+            }
+          }
+        },
+        "ctx_512": {
+          "top1": 0.8633,
+          "top5": 0.94,
+          "one_minus_cer": 0.9826
+        },
+        "delta_0_to_64": 0.1317,
+        "delta_64_to_256": 0.015,
+        "delta_0_to_256": 0.1467,
+        "delta_256_to_512": 0.0083
+      }
+    },
+    "lex_open": {
+      "entities": {
+        "idiom": {
+          "n": 15,
+          "top1": 1.0,
+          "top5": 1.0,
+          "sent_top1": 0.7333,
+          "one_minus_cer": 0.9798
+        },
+        "modern_2024_2026": {
+          "n": 77,
+          "top1": 0.9481,
+          "top5": 0.974,
+          "sent_top1": 0.6883,
+          "one_minus_cer": 0.9758,
+          "hotwords_audit": {
+            "source": "hotwords_zh_2024_2026.tsv",
+            "hotwords_loaded": 38589,
+            "in_hotwords": {
+              "n": 50,
+              "share": 0.6494,
+              "top1": 0.96,
+              "top5": 0.98,
+              "sent_top1": 0.68,
+              "one_minus_cer": 0.9731
+            },
+            "out_of_hotwords": {
+              "n": 27,
+              "share": 0.3506,
+              "top1": 0.9259,
+              "top5": 0.963,
+              "sent_top1": 0.7037,
+              "one_minus_cer": 0.9805
+            }
+          }
+        },
+        "rare_gb18030": {
+          "n": 114,
+          "top1": 0.0,
+          "reach5": 0.0614,
+          "reach30": 0.7895
+        },
+        "stratified_23_initials": {
+          "n": 230,
+          "initials_covered": 23,
+          "top1": 0.9696,
+          "top5": 1.0,
+          "min_initial_top1": 0.8889,
+          "max_initial_top1": 1.0
+        }
+      },
+      "mixed_alnum": {
+        "code_num_sym": {
+          "n": 40,
+          "top1_exact": 0.0,
+          "top1_ci": 0.0,
+          "top5_ci": 0.0,
+          "one_minus_cer": 0.632,
+          "one_minus_cer_ci": 0.632,
+          "input_native": {
+            "n": 40,
+            "top1_exact": 0.1,
+            "top1_ci": 0.1,
+            "top5_ci": 0.125,
+            "one_minus_cer": 0.7575,
+            "one_minus_cer_ci": 0.7607
+          }
+        },
+        "oov_en": {
+          "n": 80,
+          "top1_exact": 0.0,
+          "top1_ci": 0.0,
+          "top5_ci": 0.0,
+          "one_minus_cer": 0.6737,
+          "one_minus_cer_ci": 0.6775,
+          "input_native": {
+            "n": 80,
+            "top1_exact": 0.725,
+            "top1_ci": 0.725,
+            "top5_ci": 0.825,
+            "one_minus_cer": 0.9639,
+            "one_minus_cer_ci": 0.9639
+          }
+        },
+        "all": {
+          "n": 120,
+          "top1_exact": 0.0,
+          "top1_ci": 0.0,
+          "top5_ci": 0.0,
+          "one_minus_cer": 0.6599,
+          "one_minus_cer_ci": 0.6624,
+          "input_native": {
+            "n": 120,
+            "top1_exact": 0.5167,
+            "top1_ci": 0.5167,
+            "top5_ci": 0.5917,
+            "one_minus_cer": 0.8956,
+            "one_minus_cer_ci": 0.8967
+          }
+        }
+      },
+      "pure_zh_guard": {
+        "n": 80,
+        "feir": 0.0,
+        "intrusion_count": 0,
+        "top1": 0.9125,
+        "one_minus_cer": 0.9865
+      }
+    },
+    "robust_in": {
+      "clean_guard": {
+        "n": 500,
+        "top1": 0.886,
+        "top5": 0.968,
+        "one_minus_cer": 0.9873,
+        "false_correction_count": 0,
+        "false_correction_rate": 0.0,
+        "rare_overcorrection_guard_top1": 0.9,
+        "rare_overcorrection_fc_count": 0,
+        "false_correction_total_n": 540,
+        "false_correction_total_count": 0
+      },
+      "single_typo": {
+        "n": 500,
+        "top1": 0.666,
+        "top5": 0.724,
+        "one_minus_cer": 0.9492,
+        "by_kind": {
+          "cognitive_phonetic": {
+            "n": 12,
+            "top1": 0.6667,
+            "top5": 0.6667,
+            "one_minus_cer": 0.9313
+          },
+          "col_diag_neighbor_sub": {
+            "n": 83,
+            "top1": 0.5783,
+            "top5": 0.6386,
+            "one_minus_cer": 0.9318
+          },
+          "insert_neighbor_or_double": {
+            "n": 38,
+            "top1": 0.7632,
+            "top5": 0.8158,
+            "one_minus_cer": 0.9692
+          },
+          "mirror_hand_sub": {
+            "n": 44,
+            "top1": 0.6364,
+            "top5": 0.7045,
+            "one_minus_cer": 0.956
+          },
+          "omit_any": {
+            "n": 53,
+            "top1": 0.5283,
+            "top5": 0.6038,
+            "one_minus_cer": 0.9297
+          },
+          "row_neighbor_sub": {
+            "n": 183,
+            "top1": 0.6612,
+            "top5": 0.7213,
+            "one_minus_cer": 0.9494
+          },
+          "transpose_cross_boundary": {
+            "n": 33,
+            "top1": 0.8788,
+            "top5": 0.8788,
+            "one_minus_cer": 0.9723
+          },
+          "transpose_intra": {
+            "n": 54,
+            "top1": 0.7778,
+            "top5": 0.8519,
+            "one_minus_cer": 0.9655
+          }
+        }
+      },
+      "multi_typo": {
+        "n": 200,
+        "top1": 0.495,
+        "top5": 0.535,
+        "one_minus_cer": 0.9065
+      },
+      "colloquial_seg": {
+        "n": 129,
+        "top1": 0.8837,
+        "top5": 0.9302,
+        "one_minus_cer": 0.9765,
+        "false_correction_count": 3,
+        "false_correction_rate": 0.0233,
+        "by_kind": {
+          "clean_rare_overcorrection_guard": {
+            "n": 40,
+            "top1": 0.9,
+            "top5": 0.925,
+            "one_minus_cer": 0.9646,
+            "false_correction_count": 0,
+            "false_correction_rate": 0.0
+          },
+          "colloquial_heldout": {
+            "n": 49,
+            "top1": 0.8163,
+            "top5": 0.8776,
+            "one_minus_cer": 0.9609,
+            "false_correction_count": 3,
+            "false_correction_rate": 0.0612
+          },
+          "seg_no_delim": {
+            "n": 20,
+            "top1": 0.95,
+            "top5": 1.0,
+            "one_minus_cer": 0.9964,
+            "false_correction_count": 0,
+            "false_correction_rate": 0.0
+          },
+          "seg_with_delim": {
+            "n": 20,
+            "top1": 0.95,
+            "top5": 1.0,
+            "one_minus_cer": 0.9964,
+            "false_correction_count": 0,
+            "false_correction_rate": 0.0
+          }
+        }
+      },
+      "abbrev": {
+        "cells": {
+          "full": {
+            "n": 1482,
+            "top1": 0.8934,
+            "top3": 0.9622,
+            "top5": 0.969,
+            "page_rank_hits": [
+              1324,
+              87,
+              15,
+              7,
+              3
+            ],
+            "page1_mrr": 0.927699,
+            "length_violation_rate": 0.0007,
+            "full_top1": 0.8934
+          },
+          "one_syllable": {
+            "n": 1482,
+            "top1": 0.722,
+            "top3": 0.8016,
+            "top5": 0.809,
+            "page_rank_hits": [
+              1070,
+              97,
+              21,
+              8,
+              3
+            ],
+            "page1_mrr": 0.761201,
+            "length_violation_rate": 0.1032,
+            "full_top1": 0.8934
+          },
+          "one_word": {
+            "n": 1167,
+            "top1": 0.7464,
+            "top3": 0.838,
+            "top5": 0.8432,
+            "page_rank_hits": [
+              871,
+              88,
+              19,
+              2,
+              4
+            ],
+            "page1_mrr": 0.790603,
+            "length_violation_rate": 0.0643,
+            "full_top1": 0.9057
+          },
+          "common_words": {
+            "n": 683,
+            "top1": 0.6413,
+            "top3": 0.7365,
+            "top5": 0.7511,
+            "page_rank_hits": [
+              438,
+              51,
+              14,
+              7,
+              3
+            ],
+            "page1_mrr": 0.688897,
+            "length_violation_rate": 0.0644,
+            "full_top1": 0.899
+          },
+          "word_tail": {
+            "n": 1467,
+            "top1": 0.7014,
+            "top3": 0.8023,
+            "top5": 0.8105,
+            "page_rank_hits": [
+              1029,
+              111,
+              37,
+              8,
+              4
+            ],
+            "page1_mrr": 0.74958,
+            "length_violation_rate": 0.062,
+            "full_top1": 0.895
+          },
+          "initials": {
+            "n": 408,
+            "top1": 0.4265,
+            "top3": 0.5417,
+            "top5": 0.5711,
+            "page_rank_hits": [
+              174,
+              32,
+              15,
+              7,
+              5
+            ],
+            "page1_mrr": 0.484681,
+            "length_violation_rate": 0.0221,
+            "full_top1": 0.9167
+          }
+        },
+        "mixed_top1": 0.7028,
+        "mixed_length_violation_rate": 0.0735
+      },
+      "orthogonal": {
+        "fuzzy_supported": true,
+        "clean_std_fuzzy_off_top1": 0.9417,
+        "clean_std_fuzzy_on_top1": 0.9417,
+        "fuzzy_on_clean_delta": 0.0,
+        "fuzzy_on_clean_regression": 0.0,
+        "cells": {
+          "full|none|clean": {
+            "n": 120,
+            "top1": 0.9417,
+            "top3": 0.975,
+            "top5": 0.975,
+            "page_rank_hits": [
+              113,
+              4,
+              0,
+              0,
+              0
+            ],
+            "page1_mrr": 0.958333,
+            "one_minus_cer": 0.9884
+          },
+          "full|none|typo": {
+            "n": 120,
+            "top1": 0.6333,
+            "top3": 0.6583,
+            "top5": 0.6583,
+            "page_rank_hits": [
+              76,
+              3,
+              0,
+              0,
+              0
+            ],
+            "page1_mrr": 0.645833,
+            "one_minus_cer": 0.9255
+          },
+          "full|southern_cn|clean": {
+            "n": 120,
+            "top1": 0.775,
+            "top3": 0.825,
+            "top5": 0.825,
+            "page_rank_hits": [
+              93,
+              5,
+              1,
+              0,
+              0
+            ],
+            "page1_mrr": 0.798611,
+            "one_minus_cer": 0.9566
+          },
+          "full|southern_cn|typo": {
+            "n": 120,
+            "top1": 0.5167,
+            "top3": 0.5417,
+            "top5": 0.55,
+            "page_rank_hits": [
+              62,
+              3,
+              0,
+              0,
+              1
+            ],
+            "page1_mrr": 0.530833,
+            "one_minus_cer": 0.89
+          },
+          "mixed_abbrev|none|clean": {
+            "n": 120,
+            "top1": 0.55,
+            "top3": 0.6667,
+            "top5": 0.6667,
+            "page_rank_hits": [
+              66,
+              10,
+              4,
+              0,
+              0
+            ],
+            "page1_mrr": 0.602778,
+            "one_minus_cer": 0.9074
+          },
+          "mixed_abbrev|none|typo": {
+            "n": 120,
+            "top1": 0.225,
+            "top3": 0.2583,
+            "top5": 0.2583,
+            "page_rank_hits": [
+              27,
+              4,
+              0,
+              0,
+              0
+            ],
+            "page1_mrr": 0.241667,
+            "one_minus_cer": 0.7634
+          },
+          "mixed_abbrev|southern_cn|clean": {
+            "n": 120,
+            "top1": 0.4167,
+            "top3": 0.4667,
+            "top5": 0.4667,
+            "page_rank_hits": [
+              50,
+              5,
+              1,
+              0,
+              0
+            ],
+            "page1_mrr": 0.440278,
+            "one_minus_cer": 0.8386
+          },
+          "mixed_abbrev|southern_cn|typo": {
+            "n": 120,
+            "top1": 0.1167,
+            "top3": 0.1167,
+            "top5": 0.125,
+            "page_rank_hits": [
+              14,
+              0,
+              0,
+              0,
+              1
+            ],
+            "page1_mrr": 0.118333,
+            "one_minus_cer": 0.665
+          }
+        }
+      }
+    },
+    "person_safe": {
+      "one_shot": {
+        "scenarios": 30,
+        "pre_known_n": 8,
+        "true_oov_n": 22,
+        "pre_teach_recall1": 0.2667,
+        "teach_assembly_rate": 0.9333,
+        "recall1_plus1": 0.8,
+        "recall5_plus1": 0.9,
+        "recall1_plus10": 0.8333,
+        "recall5_plus10": 0.9,
+        "net_oov_recall1_plus1": 0.7273,
+        "net_oov_recall5_plus1": 0.8636,
+        "net_oov_recall1_plus10": 0.8182,
+        "net_oov_recall5_plus10": 0.8636
+      },
+      "forget": {
+        "forget_supported": false,
+        "total_items": 20,
+        "forget_learned_before": 8,
+        "forget_invocations": 9,
+        "forget_changed_ack": 0,
+        "precision": 0.0,
+        "retain_learned_before": 10,
+        "collateral_loss": 0.0
+      },
+      "cross_app_nil": {
+        "cases": 25,
+        "context_supported": true,
+        "app_a_context_activated": 18,
+        "isolated_after_nil": 18,
+        "leaked_after_nil": 0,
+        "isolation_rate": 1.0
+      },
+      "cross_app_learning": {
+        "checks": {
+          "local_promoted": true,
+          "other_page_unchanged": true,
+          "unrelated_trace_unchanged": true,
+          "shared_zhanghaoran": true,
+          "shared_zhr": true,
+          "shared_zhaoran": true
+        },
+        "pass_rate": 1.0
+      },
+      "anti_pollution": {
+        "accidental_cases": 15,
+        "accidental_injected": 14,
+        "accidental_injection_rate": 0.9333,
+        "accidental_hijacked": 0,
+        "accidental_pollution_rate": 0.0,
+        "sustained_commits": 250,
+        "anchor_n": 120,
+        "pre_clean_top1": 0.925,
+        "post_clean_top1": 0.925,
+        "clean_drift": 0.0,
+        "clean_drift_abs": 0.0,
+        "pre_clean_1_cer": 0.9916,
+        "post_clean_1_cer": 0.9916
+      }
+    },
+    "ux_sys": {
+      "interactive": {
+        "style_filter": "full",
+        "sentences": 276,
+        "completed_ok": 274,
+        "kspc": 3.1007,
+        "ideal_kspc": 3.0876,
+        "page_rank_hits": [
+          243,
+          18,
+          4,
+          0,
+          0
+        ],
+        "space_commit_rate": 0.8804,
+        "top3_rate": 0.9601,
+        "page1_reachability": 0.9601,
+        "page1_mrr": 0.917874,
+        "rescue_rate": 0.6667,
+        "ufr": 0.0072,
+        "top1_churn": 0.0998,
+        "churn_transitions": 9828
+      },
+      "interactive_mixed_abbrev": {
+        "style_filter": "mixed_abbrev",
+        "sentences": 68,
+        "completed_ok": 52,
+        "kspc": 2.4992,
+        "ideal_kspc": 2.4541,
+        "page_rank_hits": [
+          39,
+          5,
+          1,
+          0,
+          0
+        ],
+        "space_commit_rate": 0.5735,
+        "top3_rate": 0.6618,
+        "page1_reachability": 0.6618,
+        "page1_mrr": 0.615196,
+        "rescue_rate": 0.2069,
+        "ufr": 0.2353,
+        "top1_churn": 0.1382,
+        "churn_transitions": 1802
+      },
+      "latency_ms": {
+        "cold_open_first_key": {
+          "runs": 5,
+          "open_p50": 18.547,
+          "open_p95": 19.227,
+          "first_key_p50": 0.397,
+          "first_key_p95": 0.43,
+          "total_p50": 18.928,
+          "total_p95": 19.657,
+          "total_max": 19.657
+        },
+        "key_steady_clean": {
+          "n": 10897,
+          "p50": 2.588,
+          "p95": 6.572,
+          "p99": 10.648,
+          "max": 52.005,
+          "avg": 2.948
+        },
+        "key_mixed_abbrev": {
+          "n": 2026,
+          "p50": 5.947,
+          "p95": 11.804,
+          "p99": 16.151,
+          "max": 47.785,
+          "avg": 6.041
+        },
+        "key_typo_fuzzy_ctx": {
+          "n": 1203,
+          "p50": 3.378,
+          "p95": 14.156,
+          "p99": 30.176,
+          "max": 49.664,
+          "avg": 5.209
+        },
+        "key_worst_tail": {
+          "n": 409,
+          "p50": 2.039,
+          "p95": 8.033,
+          "p99": 9.723,
+          "max": 10.412,
+          "avg": 2.917
+        },
+        "key_true_tail": {
+          "n": 14535,
+          "p50": 2.773,
+          "p95": 9.226,
+          "p99": 14.695,
+          "max": 52.005,
+          "avg": 3.565
+        },
+        "focus_set_context_64": {
+          "n": 50,
+          "p50": 11.014,
+          "p95": 15.197,
+          "p99": 48.734,
+          "max": 48.734,
+          "avg": 12.595
+        },
+        "focus_set_context_256": {
+          "n": 50,
+          "p50": 28.697,
+          "p95": 33.23,
+          "p99": 61.487,
+          "max": 61.487,
+          "avg": 30.107
+        },
+        "select_total": {
+          "n": 295,
+          "p50": 0.206,
+          "p95": 3.808,
+          "p99": 29.026,
+          "max": 36.532,
+          "avg": 1.083
+        },
+        "select_total_mixed_abbrev": {
+          "n": 91,
+          "p50": 0.223,
+          "p95": 68.609,
+          "p99": 99.731,
+          "max": 99.731,
+          "avg": 12.834
+        },
+        "prefix_lock": {
+          "n": 21,
+          "p50": 7.735,
+          "p95": 34.099,
+          "p99": 36.532,
+          "max": 36.532,
+          "avg": 12.477
+        },
+        "prefix_lock_mixed_abbrev": {
+          "n": 39,
+          "p50": 23.454,
+          "p95": 86.325,
+          "p99": 99.731,
+          "max": 99.731,
+          "avg": 29.698
+        },
+        "commit_and_learn": {
+          "n": 274,
+          "p50": 0.202,
+          "p95": 0.274,
+          "p99": 0.313,
+          "max": 1.058,
+          "avg": 0.21
+        },
+        "commit_and_learn_mixed_abbrev": {
+          "n": 52,
+          "p50": 0.181,
+          "p95": 0.261,
+          "p99": 0.337,
+          "max": 0.337,
+          "avg": 0.187
+        }
+      },
+      "memory_mb": {
+        "phys_footprint_steady": 30.22,
+        "phys_footprint_post_workload": 31.16,
+        "phys_footprint_peak": 51.53,
+        "dirty_steady": 29.81,
+        "dirty_post_workload": 30.75,
+        "clean_mmap_steady": 64.84,
+        "resident_steady": 107.41,
+        "resident_post_workload": 133.42,
+        "resident_peak": 133.42,
+        "leak_commits": 500,
+        "leak_delta": 2.78
+      }
+    }
+  },
+  "rubric_grades": [
+    {
+      "tier": "hard",
+      "dimension": "A. Public External",
+      "metric": "public_ext.overall_top1",
+      "value": 0.9,
+      "baseline": 0.8994,
+      "status": "PASS",
+      "description": "Public External Combined Top-1 >= 80%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B1. Semantics",
+      "metric": "sem_ctx.long_cloze.delta_0_to_256",
+      "value": 0.1467,
+      "baseline": 0.1467,
+      "status": "PASS",
+      "description": "Positive Long-Context Gain Delta(0->256) > 0",
+      "requires_capability": "context"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B2. Lexicon",
+      "metric": "lex_open.entities.modern_2024_2026.top1",
+      "value": 0.9481,
+      "baseline": 0.9481,
+      "status": "PASS",
+      "description": "Modern 2024-2026 Entity Target Top-1 >= 85%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B2. Lexicon",
+      "metric": "lex_open.entities.modern_2024_2026.top5",
+      "value": 0.974,
+      "baseline": 0.974,
+      "status": "PASS",
+      "description": "Modern 2024-2026 Entity Target Top-5 >= 95%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B2. Lexicon",
+      "metric": "lex_open.entities.rare_gb18030.reach30",
+      "value": 0.7895,
+      "baseline": 0.7895,
+      "status": "PASS",
+      "description": "Rare GB18030 Char Reachability@30 >= 78%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B2. Lexicon",
+      "metric": "lex_open.pure_zh_guard.feir",
+      "value": 0.0,
+      "baseline": 0.0,
+      "status": "PASS",
+      "description": "Pure-ZH False-English Intrusion Rate (FEIR) <= 0.5%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B3. Typo & Clean",
+      "metric": "robust_in.single_typo.one_minus_cer",
+      "value": 0.9492,
+      "baseline": 0.9492,
+      "status": "PASS",
+      "description": "Single-Typo 1-CER >= 94%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B3. Typo & Clean",
+      "metric": "robust_in.single_typo.top1",
+      "value": 0.666,
+      "baseline": 0.666,
+      "status": "PASS",
+      "description": "Single-Typo Top-1 >= 65%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B3. Typo & Clean",
+      "metric": "robust_in.single_typo.top5",
+      "value": 0.724,
+      "baseline": 0.724,
+      "status": "PASS",
+      "description": "Single-Typo Top-5 >= 70% and >= baseline 72.4000%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B3. Typo & Clean",
+      "metric": "robust_in.multi_typo.one_minus_cer",
+      "value": 0.9065,
+      "baseline": 0.9065,
+      "status": "PASS",
+      "description": "Multi-Typo 1-CER >= 88%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B3. Typo & Clean",
+      "metric": "robust_in.clean_guard.false_correction_rate",
+      "value": 0.0,
+      "baseline": 0.0,
+      "status": "PASS",
+      "description": "Clean-Input Reading-Violating False-Correction Rate <= 0.15%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B3. Typo & Clean",
+      "metric": "robust_in.orthogonal.fuzzy_on_clean_regression",
+      "value": 0.0,
+      "baseline": 0.0,
+      "status": "PASS",
+      "description": "Southern Fuzzy-ON Clean Regression <= 3.0 pp",
+      "requires_capability": "fuzzy"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B3. Typo & Clean",
+      "metric": "robust_in.orthogonal.cells.full|southern_cn|clean.top1",
+      "value": 0.775,
+      "baseline": 0.775,
+      "status": "PASS",
+      "description": "Southern-Accent Fuzzy Recovery (full|southern_cn|clean Top-1) >= 75%",
+      "requires_capability": "fuzzy"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B4. Abbrev",
+      "metric": "robust_in.abbrev.mixed_top1",
+      "value": 0.7028,
+      "baseline": 0.7,
+      "status": "PASS",
+      "description": "Mixed-Abbrev 4-Pattern Mean Top-1 >= 70%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B4. Abbrev",
+      "metric": "robust_in.orthogonal.cells.mixed_abbrev|none|typo.top1",
+      "value": 0.225,
+      "baseline": 0.225,
+      "status": "PASS",
+      "description": "Mixed-Abbrev + Typo Top-1 >= 20% and >= baseline 22.5000%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B4. Abbrev",
+      "metric": "robust_in.abbrev.mixed_length_violation_rate",
+      "value": 0.0735,
+      "baseline": 0.0757,
+      "status": "PASS",
+      "description": "Mixed-Abbrev Length Violation Rate <= 8%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.one_shot.net_oov_recall1_plus1",
+      "value": 0.7273,
+      "baseline": 0.7273,
+      "status": "PASS",
+      "description": "1-Shot True-OOV Net Recall@1 (+1 turn, pre_teach_top1==False) >= 65%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.cross_app_learning.pass_rate",
+      "value": 1.0,
+      "baseline": 1.0,
+      "status": "PASS",
+      "description": "Learn in A, preserve B preferences and recall explicitly taught words",
+      "requires_capability": "app_bucket"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.cross_app_nil.isolation_rate",
+      "value": 1.0,
+      "baseline": 1.0,
+      "status": "PASS",
+      "description": "Cross-App nil-Context Isolation >= 95%",
+      "requires_capability": "context"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.anti_pollution.clean_drift_abs",
+      "value": 0.0,
+      "baseline": 0.0,
+      "status": "PASS",
+      "description": "Post-Commit Clean Anchor Drift |Delta Top-1| <= 0.2 pp"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.anti_pollution.accidental_pollution_rate",
+      "value": 0.0,
+      "baseline": 0.0,
+      "status": "PASS",
+      "description": "Accidental Wrong-Commit Pollution Rate (injected denom) <= 2.0%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive.space_commit_rate",
+      "value": 0.8804,
+      "baseline": 0.8804,
+      "status": "PASS",
+      "description": "Space Commit >= 87% and >= baseline 88.0400%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive.page1_reachability",
+      "value": 0.9601,
+      "baseline": 0.9601,
+      "status": "PASS",
+      "description": "Page-1 Exact Match >= 95% and >= baseline 96.0100%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive.page1_mrr",
+      "value": 0.917874,
+      "baseline": 0.917874,
+      "status": "PASS",
+      "description": "Page-1 MRR >= 89% and >= baseline 91.7874%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive.top3_rate",
+      "value": 0.9601,
+      "baseline": 0.9601,
+      "status": "PASS",
+      "description": "Full Top-3 >= 95% and >= baseline 96.0100%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive_mixed_abbrev.space_commit_rate",
+      "value": 0.5735,
+      "baseline": 0.5735,
+      "status": "PASS",
+      "description": "Mixed-Abbrev Space Commit >= 57% and >= baseline 57.3500%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive_mixed_abbrev.top3_rate",
+      "value": 0.6618,
+      "baseline": 0.6618,
+      "status": "PASS",
+      "description": "Mixed-Abbrev Top-3 >= 66% and >= baseline 66.1800%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive_mixed_abbrev.page1_reachability",
+      "value": 0.6618,
+      "baseline": 0.6618,
+      "status": "PASS",
+      "description": "Mixed-Abbrev Page-1 Exact Match >= 66% and >= baseline 66.1800%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive_mixed_abbrev.page1_mrr",
+      "value": 0.615196,
+      "baseline": 0.615196,
+      "status": "PASS",
+      "description": "Mixed-Abbrev Page-1 MRR >= 61% and >= baseline 61.5196%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive_mixed_abbrev.ufr",
+      "value": 0.2353,
+      "baseline": 0.2353,
+      "status": "PASS",
+      "description": "Mixed-Abbrev UFR <= 23.53% (baseline ceiling) and <= baseline 23.5300%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.interactive.ufr",
+      "value": 0.0072,
+      "baseline": 0.0072,
+      "status": "PASS",
+      "description": "Clean Full-Pinyin Unrecoverable Failure Rate (UFR) <= 1.0%"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.key_steady_clean.p99",
+      "value": 10.648,
+      "baseline": 24.915,
+      "status": "PASS",
+      "description": "Steady Full-Pinyin Keystroke p99 <= 16.6 ms (60Hz frame budget)"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.key_steady_clean.max",
+      "value": 52.005,
+      "baseline": 176.727,
+      "status": "FAIL",
+      "description": "Steady Full-Pinyin Keystroke max <= 35.0 ms"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.key_worst_tail.max",
+      "value": 10.412,
+      "baseline": 39.888,
+      "status": "PASS",
+      "description": "Legacy Worst-Tail Keystroke max <= 35.0 ms (v2.2 compat)"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.focus_set_context_256.p95",
+      "value": 33.23,
+      "baseline": 67.605,
+      "status": "PASS",
+      "description": "Focus-Switch set_context(256) p95 <= 35.0 ms",
+      "requires_capability": "context"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.cold_open_first_key.total_p95",
+      "value": 19.657,
+      "baseline": 36.501,
+      "status": "PASS",
+      "description": "Cold Open + First Keystroke p95 <= 100 ms"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.memory_mb.phys_footprint_steady",
+      "value": 30.22,
+      "baseline": 21.64,
+      "status": "PASS",
+      "description": "macOS phys_footprint Steady <= 60 MB"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.memory_mb.phys_footprint_peak",
+      "value": 51.53,
+      "baseline": 40.67,
+      "status": "PASS",
+      "description": "macOS phys_footprint Peak <= 60 MB"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.memory_mb.leak_delta",
+      "value": 2.78,
+      "baseline": 2.8,
+      "status": "PASS",
+      "description": "Sustained Commit Memory Leak Delta <= 5.0 MB"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.key_true_tail.p99",
+      "value": 14.695,
+      "baseline": 26.258,
+      "status": "PASS",
+      "description": "True-Tail Combined Keystroke p99 <= 16.6 ms"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B1. Semantics",
+      "metric": "sem_ctx.minimal_pairs.mp_both",
+      "value": 0.7529,
+      "baseline": 0.7529,
+      "status": "PASS",
+      "description": "Homophone Minimal-Pair MP-Both >= 75%"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B1. Semantics",
+      "metric": "sem_ctx.long_cloze.ctx_256.top1",
+      "value": 0.855,
+      "baseline": 0.855,
+      "status": "PASS",
+      "description": "Long-Context(256) Top-1 >= 85%",
+      "requires_capability": "context"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.one_shot.net_oov_recall1_plus10",
+      "value": 0.8182,
+      "baseline": 0.8182,
+      "status": "PASS",
+      "description": "1-Shot True-OOV Net Recall@1 (+10 turns) >= 70%"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.forget.precision",
+      "value": 0.0,
+      "baseline": 0.0,
+      "status": "N/A",
+      "description": "Atomic Forget Precision == 100%",
+      "requires_capability": "forget",
+      "reason": "capability_unsupported"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B5. Personalization",
+      "metric": "person_safe.forget.collateral_loss",
+      "value": 0.0,
+      "baseline": 0.0,
+      "status": "N/A",
+      "description": "Atomic Forget Collateral Loss == 0%",
+      "requires_capability": "forget",
+      "reason": "capability_unsupported"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.key_true_tail.max",
+      "value": 52.005,
+      "baseline": 176.727,
+      "status": "FAIL",
+      "description": "True-Tail Combined Keystroke max <= 35.0 ms"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.key_mixed_abbrev.p99",
+      "value": 16.151,
+      "baseline": 29.606,
+      "status": "PASS",
+      "description": "Mixed-Abbrev Keystroke p99 <= 16.6 ms"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.commit_and_learn_mixed_abbrev.p95",
+      "value": 0.261,
+      "baseline": 0.288,
+      "status": "PASS",
+      "description": "Mixed-Abbrev final Commit & Learn p95 <= 5.0 ms"
+    },
+    {
+      "tier": "hard",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.latency_ms.commit_and_learn.p95",
+      "value": 0.274,
+      "baseline": 0.329,
+      "status": "PASS",
+      "description": "Commit & Learn p95 <= 5.0 ms"
+    },
+    {
+      "tier": "advisory",
+      "dimension": "B6. UX & Perf",
+      "metric": "ux_sys.memory_mb.phys_footprint_post_workload",
+      "value": 31.16,
+      "baseline": 22.05,
+      "status": "PASS",
+      "description": "macOS phys_footprint Post-Workload <= 60 MB"
+    }
+  ]
+}

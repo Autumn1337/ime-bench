@@ -1,0 +1,129 @@
+{"id": "rob_col_001", "subcat": "colloquial_heldout", "gold": "请在官网下载最新安装包", "input": "qingzaiguanwangxiazaizuixinanzhuangbao", "context": "", "note": "下载(zai)"}
+{"id": "rob_col_002", "subcat": "colloquial_heldout", "gold": "这个问题必须尽快处理", "input": "zhegewentibixujinkuaichuli", "context": "", "note": "处理(chu)"}
+{"id": "rob_col_003", "subcat": "colloquial_heldout", "gold": "整个团队的工作氛围很好", "input": "zhenggetuanduidegongzuofenweihenhao", "context": "", "note": "氛围(fen)"}
+{"id": "rob_col_004", "subcat": "colloquial_heldout", "gold": "家庭环境对孩子潜移默化", "input": "jiatinghuanjingduihaiziqianyimohua", "context": "", "note": "潜移默化(qian)"}
+{"id": "rob_col_005", "subcat": "colloquial_heldout", "gold": "这家餐厅的菜品很有档次", "input": "zhejiacantingdecaipinhenyoudaanngci", "context": "", "note": "档次(dang)"}
+{"id": "rob_col_006", "subcat": "colloquial_heldout", "gold": "我们需要搭一个清晰框架", "input": "womenxuyaodayigeqingxikuangjia", "context": "", "note": "框架(kuang)"}
+{"id": "rob_col_007", "subcat": "colloquial_heldout", "gold": "端侧延迟表现足以媲美原生", "input": "duanceyanchibiaoxianzuyibimeiyuansheng", "context": "", "note": "媲美(bi colloquial for pi)"}
+{"id": "rob_col_008", "subcat": "colloquial_heldout", "gold": "面团放在温暖处慢慢发酵", "input": "miantuanfangzaiwennuanchumanmanfaxiao", "context": "", "note": "发酵(xiao colloquial for jiao)"}
+{"id": "rob_col_009", "subcat": "colloquial_heldout", "gold": "这条林荫小道夏天很凉快", "input": "zhetiaolinyinxiaodaoxiatianhenliangkuai", "context": "", "note": "林荫(yin)"}
+{"id": "rob_col_010", "subcat": "colloquial_heldout", "gold": "他的演讲风格一点不呆板", "input": "tadeyanjiangfenggeyidianbudaiban", "context": "", "note": "呆板(dai)"}
+{"id": "rob_col_011", "subcat": "colloquial_heldout", "gold": "违规操作会受到严厉惩罚", "input": "weiguicaozuohuishoudaoyanlichengfa", "context": "", "note": "惩罚(cheng)"}
+{"id": "rob_col_012", "subcat": "colloquial_heldout", "gold": "这个结果完全符合预期", "input": "zhegejieguowanquanfuheyuqi", "context": "", "note": "符合(fu)"}
+{"id": "rob_col_013", "subcat": "colloquial_heldout", "gold": "护士小心地帮他包扎伤口", "input": "hushixiaoxindebangtabaozashangkou", "context": "", "note": "包扎(za)"}
+{"id": "rob_col_014", "subcat": "colloquial_heldout", "gold": "长期低头看手机伤颈椎", "input": "changqiditoukanshoujishangjingzhui", "context": "", "note": "颈椎(jing)"}
+{"id": "rob_col_015", "subcat": "colloquial_heldout", "gold": "大家一起挺起民族的脊梁", "input": "dajiayiqitingqiminzudejiliang", "context": "", "note": "脊梁(ji)"}
+{"id": "rob_col_016", "subcat": "colloquial_heldout", "gold": "秋风起时穿一件薄夹克", "input": "qiufengqishichuanyijianbaojiake", "context": "", "note": "夹克(jia)"}
+{"id": "rob_col_017", "subcat": "colloquial_heldout", "gold": "我们不会强迫任何人参与", "input": "womenbuhuiqiangporenherencanyu", "context": "", "note": "强迫(qiang)"}
+{"id": "rob_col_018", "subcat": "colloquial_heldout", "gold": "客厅被小猫弄得一塌糊涂", "input": "ketingbeixiaomaonongdeyitahutu", "context": "", "note": "一塌糊涂(tu)"}
+{"id": "rob_col_019", "subcat": "colloquial_heldout", "gold": "过敏季节容易起荨麻疹", "input": "guominjijierongyiqixunmazhen", "context": "", "note": "荨麻疹(xun colloquial)"}
+{"id": "rob_col_020", "subcat": "colloquial_heldout", "gold": "干旱导致稻田泥土龟裂", "input": "ganhandaozhidaotiannituguilie", "context": "", "note": "龟裂(gui colloquial for jun)"}
+{"id": "rob_col_021", "subcat": "colloquial_heldout", "gold": "老北京特产少不了蜜饯果脯", "input": "laobeijingtechanshaobuliaomijianguofu", "context": "", "note": "果脯(fu colloquial for pu)"}
+{"id": "rob_col_022", "subcat": "colloquial_heldout", "gold": "东北黑土产的粳米很香", "input": "dongbeiheituchandegengmihenxiang", "context": "", "note": "粳米(geng colloquial for jing)"}
+{"id": "rob_col_023", "subcat": "colloquial_heldout", "gold": "这件事接下来到底咋整", "input": "zhejianshijiexialaidaodizazheng", "context": "", "note": "咋整(za)"}
+{"id": "rob_col_024", "subcat": "colloquial_heldout", "gold": "你刚才发的那句话啥意思", "input": "nigangcaifadenajuhuashayisi", "context": "", "note": "啥意思(sha)"}
+{"id": "rob_col_025", "subcat": "colloquial_heldout", "gold": "外面刮风下雨甭管它", "input": "waimianguafengxiayubengguanta", "context": "", "note": "甭管(beng)"}
+{"id": "rob_col_026", "subcat": "colloquial_heldout", "gold": "周末咱俩一起去爬山吧", "input": "zhoumozanliayiqiqupashanba", "context": "", "note": "咱俩(zan)"}
+{"id": "rob_col_027", "subcat": "colloquial_heldout", "gold": "钥匙我就搁这儿桌子上了", "input": "yaoshiwojiugezherzhuozishangle", "context": "", "note": "搁这儿(ge)"}
+{"id": "rob_col_028", "subcat": "colloquial_heldout", "gold": "把这盒药膏抹在红肿处", "input": "bazheheyaogaomozaihongzhongchu", "context": "", "note": "抹(mo)"}
+{"id": "rob_col_029", "subcat": "colloquial_heldout", "gold": "今天出门差点把脚崴了", "input": "jintianchumenchadianbajiaowaile", "context": "", "note": "崴(wai)"}
+{"id": "rob_col_030", "subcat": "colloquial_heldout", "gold": "老屋屋檐下结了一排冰凌", "input": "laowuwuyanxiajieleyipaibingling", "context": "", "note": "冰凌(ling)"}
+{"id": "rob_col_031", "subcat": "colloquial_heldout", "gold": "这个方案看着确实靠谱", "input": "zhegefangankanzhequeshikaopu", "context": "", "note": "靠谱(kaopu)"}
+{"id": "rob_col_032", "subcat": "colloquial_heldout", "gold": "他干活手脚特别麻利", "input": "taganhuoshoujiaotebiemali", "context": "", "note": "麻利(mali)"}
+{"id": "rob_col_033", "subcat": "colloquial_heldout", "gold": "小孩冻得小脸红扑扑的", "input": "xiaohaidongdexiaolianhongpupude", "context": "", "note": "红扑扑(pu)"}
+{"id": "rob_col_034", "subcat": "colloquial_heldout", "gold": "这碗面条吃着真筋道", "input": "zhewanmiantiaochizhezhenjindao", "context": "", "note": "筋道(jindao)"}
+{"id": "rob_col_035", "subcat": "colloquial_heldout", "gold": "天色擦黑我们得赶紧回", "input": "tiansecaheiwomendeiganjinhui", "context": "", "note": "擦黑(cahei)"}
+{"id": "rob_col_036", "subcat": "colloquial_heldout", "gold": "屋子里收拾得特别利索", "input": "wuzilishoushidetebielisuo", "context": "", "note": "利索(lisuo)"}
+{"id": "rob_col_037", "subcat": "colloquial_heldout", "gold": "这件事办得敞亮又体面", "input": "zhejianshibandechangliangyoutimian", "context": "", "note": "敞亮(changliang)"}
+{"id": "rob_col_038", "subcat": "colloquial_heldout", "gold": "老张平时为人特别实在", "input": "laozhangpingshiweirentebieshizai", "context": "", "note": "实在(shizai)"}
+{"id": "rob_col_039", "subcat": "colloquial_heldout", "gold": "这个小伙子说话真地道", "input": "zhegexiaohuozishuohuazhendidao", "context": "", "note": "地道(didao)"}
+{"id": "rob_col_040", "subcat": "colloquial_heldout", "gold": "把多余的枝杈修剪干净", "input": "baduoyudezhichaxiujianganjing", "context": "", "note": "枝杈(cha)"}
+{"id": "rob_col_041", "subcat": "colloquial_heldout", "gold": "这件毛衣穿久了容易起球", "input": "zhejianmaoyichuanjiulerongyiqiqiu", "context": "", "note": "起球(qiqiu)"}
+{"id": "rob_col_042", "subcat": "colloquial_heldout", "gold": "刚出锅的油条外酥里嫩", "input": "gangchuguodeyoutiaowaisulinen", "context": "", "note": "外酥里嫩"}
+{"id": "rob_col_043", "subcat": "colloquial_heldout", "gold": "别把好好的衣服揉皱巴了", "input": "biebahaohaodeyifurouzhoubale", "context": "", "note": "皱巴(zhouba)"}
+{"id": "rob_col_044", "subcat": "colloquial_heldout", "gold": "老街巷子里的豆汁儿很正宗", "input": "laojiexiangzilidedouzhirhenzhengzong", "context": "", "note": "豆汁儿(erhua)"}
+{"id": "rob_col_045", "subcat": "colloquial_heldout", "gold": "门锁生锈了有点卡顿", "input": "mensuoshengxiuleyoudiankadun", "context": "", "note": "卡顿(ka)"}
+{"id": "rob_col_046", "subcat": "colloquial_heldout", "gold": "这台机器运转时噪音很低", "input": "zhetaijiqiyunzhuanshizaoyinhendi", "context": "", "note": "噪音(zao)"}
+{"id": "rob_col_047", "subcat": "colloquial_heldout", "gold": "别把文件随手拽进回收站", "input": "biebawenjiansuishouzhuaijinhuishouzhan", "context": "", "note": "拽(zhuai)"}
+{"id": "rob_col_048", "subcat": "colloquial_heldout", "gold": "这道题目看着真绕口", "input": "zhedaotimukanzhezhenraokou", "context": "", "note": "绕口(rao)"}
+{"id": "rob_col_049", "subcat": "colloquial_heldout", "gold": "咱们把行李先搁在客厅", "input": "zanmenbaxinglixiangezaiketing", "context": "", "note": "搁在(ge)"}
+{"id": "rob_seg0_050", "subcat": "seg_no_delim", "gold": "这次新方案获得了高票赞成", "input": "zhecixinfanganhuodelegaopiaozancheng", "context": ""}
+{"id": "rob_seg1_051", "subcat": "seg_with_delim", "gold": "这次新方案获得了高票赞成", "input": "zhecixinfang'anhuodelegaopiaozancheng", "context": ""}
+{"id": "rob_seg0_052", "subcat": "seg_no_delim", "gold": "我们对这种拖延行为十分反感", "input": "womenduizhezhongtuoyanxingweishifenfangan", "context": ""}
+{"id": "rob_seg1_053", "subcat": "seg_with_delim", "gold": "我们对这种拖延行为十分反感", "input": "womenduizhezhongtuoyanxingweishifenfan'gan", "context": ""}
+{"id": "rob_seg0_054", "subcat": "seg_no_delim", "gold": "下个月团队计划去西安出差", "input": "xiageyuetuanduijihuaquxianchuchai", "context": ""}
+{"id": "rob_seg1_055", "subcat": "seg_with_delim", "gold": "下个月团队计划去西安出差", "input": "xiageyuetuanduijihuaquxi'anchuchai", "context": ""}
+{"id": "rob_seg0_056", "subcat": "seg_no_delim", "gold": "请你先把这份重要提案审阅一下", "input": "qingnixianbazhefenzhongyaotianshenyueyixia", "context": ""}
+{"id": "rob_seg1_057", "subcat": "seg_with_delim", "gold": "请你先把这份重要提案审阅一下", "input": "qingnixianbazhefenzhongyaoti'anshenyueyixia", "context": ""}
+{"id": "rob_seg0_058", "subcat": "seg_no_delim", "gold": "档案馆里珍藏着大量历史档案", "input": "danganguanlizhencangzhedalianglishidangan", "context": ""}
+{"id": "rob_seg1_059", "subcat": "seg_with_delim", "gold": "档案馆里珍藏着大量历史档案", "input": "dang'anguanlizhencangzhedalianglishidang'an", "context": ""}
+{"id": "rob_seg0_060", "subcat": "seg_no_delim", "gold": "这道开放题没有唯一标准答案", "input": "zhedaokaifangtimeiyouweiyibiaozhundaan", "context": ""}
+{"id": "rob_seg1_061", "subcat": "seg_with_delim", "gold": "这道开放题没有唯一标准答案", "input": "zhedaokaifangtimeiyouweiyibiaozhunda'an", "context": ""}
+{"id": "rob_seg0_062", "subcat": "seg_no_delim", "gold": "北方寒冬穿一件厚皮袄很抗冻", "input": "beifanghandongchuanyijianhoupiaohenkangdong", "context": ""}
+{"id": "rob_seg1_063", "subcat": "seg_with_delim", "gold": "北方寒冬穿一件厚皮袄很抗冻", "input": "beifanghandongchuanyijianhoupi'aohenkangdong", "context": ""}
+{"id": "rob_seg0_064", "subcat": "seg_no_delim", "gold": "他从小就酷爱古典乐和登山", "input": "tacongxiaojiukuaigudianyuehedengshan", "context": ""}
+{"id": "rob_seg1_065", "subcat": "seg_with_delim", "gold": "他从小就酷爱古典乐和登山", "input": "tacongxiaojiuku'aigudianyuehedengshan", "context": ""}
+{"id": "rob_seg0_066", "subcat": "seg_no_delim", "gold": "傍晚码头上空盘旋着成群海鸥", "input": "bangwanmatoushangkongpanxuanzhechengqunhaiou", "context": ""}
+{"id": "rob_seg1_067", "subcat": "seg_with_delim", "gold": "傍晚码头上空盘旋着成群海鸥", "input": "bangwanmatoushangkongpanxuanzhechengqunhai'ou", "context": ""}
+{"id": "rob_seg0_068", "subcat": "seg_no_delim", "gold": "徒步十公里后大家都感到极度饥饿", "input": "tubushigonglihoudajiadougandaojidujie", "context": ""}
+{"id": "rob_seg1_069", "subcat": "seg_with_delim", "gold": "徒步十公里后大家都感到极度饥饿", "input": "tubushigonglihoudajiadougandaojiduji'e", "context": ""}
+{"id": "rob_seg0_070", "subcat": "seg_no_delim", "gold": "今年研发团队超额达成了性能目标", "input": "jinnianyanfatuanduichaoedachenglexingnengmubiao", "context": ""}
+{"id": "rob_seg1_071", "subcat": "seg_with_delim", "gold": "今年研发团队超额达成了性能目标", "input": "jinnianyanfatuanduichao'edachenglexingnengmubiao", "context": ""}
+{"id": "rob_seg0_072", "subcat": "seg_no_delim", "gold": "这次线下闭门沙龙的名额非常抢手", "input": "zhecixianxiabimenshalongdemingefeichangqiangshou", "context": ""}
+{"id": "rob_seg1_073", "subcat": "seg_with_delim", "gold": "这次线下闭门沙龙的名额非常抢手", "input": "zhecixianxiabimenshalongdeming'efeichangqiangshou", "context": ""}
+{"id": "rob_seg0_074", "subcat": "seg_no_delim", "gold": "老两口携手走过五十年依然恩爱", "input": "laoliangkouxieshouzouguowushinianyiranenai", "context": ""}
+{"id": "rob_seg1_075", "subcat": "seg_with_delim", "gold": "老两口携手走过五十年依然恩爱", "input": "laoliangkouxieshouzouguowushinianyiranen'ai", "context": ""}
+{"id": "rob_seg0_076", "subcat": "seg_no_delim", "gold": "小区夜间巡逻显著改善了周边治安", "input": "xiaoquyejianxunluoxianzhugaishanlezhoubianzhian", "context": ""}
+{"id": "rob_seg1_077", "subcat": "seg_with_delim", "gold": "小区夜间巡逻显著改善了周边治安", "input": "xiaoquyejianxunluoxianzhugaishanlezhoubianzhi'an", "context": ""}
+{"id": "rob_seg0_078", "subcat": "seg_no_delim", "gold": "清晨的保安亭外已经排起了长队", "input": "qingchendebaoantingwaiyijingpaiqilechangdui", "context": ""}
+{"id": "rob_seg1_079", "subcat": "seg_with_delim", "gold": "清晨的保安亭外已经排起了长队", "input": "qingchendebao'antingwaiyijingpaiqilechangdui", "context": ""}
+{"id": "rob_seg0_080", "subcat": "seg_no_delim", "gold": "海峡两岸学者在学术论坛深入交流", "input": "haixialianganxuezhezaixueshuluntanshenrujiaoliu", "context": ""}
+{"id": "rob_seg1_081", "subcat": "seg_with_delim", "gold": "海峡两岸学者在学术论坛深入交流", "input": "haixialiang'anxuezhezaixueshuluntanshenrujiaoliu", "context": ""}
+{"id": "rob_seg0_082", "subcat": "seg_no_delim", "gold": "最近很多人关注固安和廊坊的交通", "input": "zuijinhenduorenguanzhuguanhelangfangdejiaotong", "context": ""}
+{"id": "rob_seg1_083", "subcat": "seg_with_delim", "gold": "最近很多人关注固安和廊坊的交通", "input": "zuijinhenduorenguanzhugu'anhelangfangdejiaotong", "context": ""}
+{"id": "rob_seg0_084", "subcat": "seg_no_delim", "gold": "祝愿每一位远行游子一路平安", "input": "zhuyuanmeiyiweiyuanxingyouziyilupingan", "context": ""}
+{"id": "rob_seg1_085", "subcat": "seg_with_delim", "gold": "祝愿每一位远行游子一路平安", "input": "zhuyuanmeiyiweiyuanxingyouziyiluping'an", "context": ""}
+{"id": "rob_seg0_086", "subcat": "seg_no_delim", "gold": "这起跨省案件涉及多个部门联手侦办", "input": "zheqikuashenganjianshejiduogebumenlianshouzhenban", "context": ""}
+{"id": "rob_seg1_087", "subcat": "seg_with_delim", "gold": "这起跨省案件涉及多个部门联手侦办", "input": "zheqikuasheng'anjianshejiduogebumenlianshouzhenban", "context": ""}
+{"id": "rob_seg0_088", "subcat": "seg_no_delim", "gold": "大家正在仔细核对每笔交易金额", "input": "dajiazhengzaizixiheduimeibijiaoyijine", "context": ""}
+{"id": "rob_seg1_089", "subcat": "seg_with_delim", "gold": "大家正在仔细核对每笔交易金额", "input": "dajiazhengzaizixiheduimeibijiaoyijin'e", "context": ""}
+{"id": "rob_rareg_090", "subcat": "clean_rare_overcorrection_guard", "gold": "大刀阔斧的重构", "input": "dadaokuofudechonggou", "syllables": ["da", "dao", "kuo", "fu", "de", "chong", "gou"], "context": "为了彻底清除历史遗留的八条补丁链，架构组决定启动一次", "note": "重构 vs 中国"}
+{"id": "rob_rareg_091", "subcat": "clean_rare_overcorrection_guard", "gold": "双十一之前就囤货", "input": "shuangshiyizhiqianjiudunhuo", "syllables": ["shuang", "shi", "yi", "zhi", "qian", "jiu", "dun", "huo"], "context": "日用品趁着大促满减折扣力度最大，很多家庭习惯在", "note": "囤货 vs 断货"}
+{"id": "rob_rareg_092", "subcat": "clean_rare_overcorrection_guard", "gold": "实现舱驾融合", "input": "shixiancangjiaronghe", "syllables": ["shi", "xian", "cang", "jia", "rong", "he"], "context": "新一代中央计算平台把娱乐座舱和辅助驾驶整合到单颗芯片上，真正", "note": "舱驾 vs 厂家"}
+{"id": "rob_rareg_093", "subcat": "clean_rare_overcorrection_guard", "gold": "固安的房价", "input": "guandefangjia", "syllables": ["gu", "an", "de", "fang", "jia"], "context": "环京通勤圈轨道交通规划调整之后，不少购房者都在持续观望", "note": "固安/房价 vs 公安/房间"}
+{"id": "rob_rareg_094", "subcat": "clean_rare_overcorrection_guard", "gold": "端侧算力调度", "input": "duancesuanlidiaodu", "syllables": ["duan", "ce", "suan", "li", "diao", "du"], "context": "在轻薄本有限功耗预算内跑通语音与视觉模型，核心在于精细化", "note": "算力 vs 算了"}
+{"id": "rob_rareg_095", "subcat": "clean_rare_overcorrection_guard", "gold": "低空经济试点", "input": "dikongjingjishidian", "syllables": ["di", "kong", "jing", "ji", "shi", "dian"], "context": "民航局批准六个城市开展无人机城际货运与应急救援应用，加速推进", "note": "低空 vs 地空"}
+{"id": "rob_rareg_096", "subcat": "clean_rare_overcorrection_guard", "gold": "量子纠错编码", "input": "liangzijiucuobianma", "syllables": ["liang", "zi", "jiu", "cuo", "bian", "ma"], "context": "超导量子处理器要想走出噪声中等规模时代，必须首先突破高阈值", "note": "纠错 vs 救错"}
+{"id": "rob_rareg_097", "subcat": "clean_rare_overcorrection_guard", "gold": "词格剪枝策略", "input": "cigejianzhicelve", "syllables": ["ci", "ge", "jian", "zhi", "ce", "lve"], "context": "音节切分阶段如果阈值设置得过于激进，很容易把生僻专名路径误删，因此要慎用", "note": "词格 vs 磁格"}
+{"id": "rob_rareg_098", "subcat": "clean_rare_overcorrection_guard", "gold": "端到端智驾系统", "input": "duandaoduanzhijiaxitong", "syllables": ["duan", "dao", "duan", "zhi", "jia", "xi", "tong"], "context": "取消手工编写的繁琐规则树之后，车企纷纷把感知与规控统一成", "note": "智驾 vs 支架"}
+{"id": "rob_rareg_099", "subcat": "clean_rare_overcorrection_guard", "gold": "多模态语义对齐", "input": "duomotaiyuyiduiqi", "syllables": ["duo", "mo", "tai", "yu", "yi", "dui", "qi"], "context": "把图像块嵌入和中文字符词元投射到同一高维向量空间，才能做好", "note": "模态 vs 魔态"}
+{"id": "rob_rareg_100", "subcat": "clean_rare_overcorrection_guard", "gold": "具身智能灵巧手", "input": "jushenzhinenglingqiaoshou", "syllables": ["ju", "shen", "zhi", "neng", "ling", "qiao", "shou"], "context": "实验室最新发布的五指仿生机械臂已经能够稳稳捏起鸡蛋和豆腐，代表了", "note": "具身 vs 巨身"}
+{"id": "rob_rareg_101", "subcat": "clean_rare_overcorrection_guard", "gold": "纯血鸿蒙生态", "input": "chunxuehongmengshengtai", "syllables": ["chun", "xue", "hong", "meng", "sheng", "tai"], "context": "主流办公和金融应用陆续完成原生内核重写后，整个系统流畅度迈上台阶，标志着", "note": "鸿蒙 vs 红梦"}
+{"id": "rob_rareg_102", "subcat": "clean_rare_overcorrection_guard", "gold": "碳化硅功率模块", "input": "tanhuaguigonglvmokuai", "syllables": ["tan", "hua", "gui", "gong", "lv", "mo", "kuai"], "context": "八百伏高压快充平台为了降低逆变器热损耗，主驱电控普遍换装了", "note": "碳化硅 vs 谈话归"}
+{"id": "rob_rareg_103", "subcat": "clean_rare_overcorrection_guard", "gold": "氮化镓快充头", "input": "danhuajiakuaichongtou", "syllables": ["dan", "hua", "jia", "kuai", "chong", "tou"], "context": "出差只需带一个掌心大小的百瓦电源适配器就能同时充电脑和平板，全靠", "note": "氮化镓 vs 淡化家"}
+{"id": "rob_rareg_104", "subcat": "clean_rare_overcorrection_guard", "gold": "液冷超算机房", "input": "yelengchaosuanjifang", "syllables": ["ye", "leng", "chao", "suan", "ji", "fang"], "context": "单机柜热设计功耗突破百千瓦后，传统风冷散热已经逼近物理极限，必须改建", "note": "液冷 vs 夜冷"}
+{"id": "rob_rareg_105", "subcat": "clean_rare_overcorrection_guard", "gold": "分片内存映射", "input": "fenpianneicunyingshe", "syllables": ["fen", "pian", "nei", "cun", "ying", "she"], "context": "把二十兆只读权重直接映射到进程虚拟地址空间，不仅零拷贝而且显著压低脏页，这得益于", "note": "分片 vs 分辨"}
+{"id": "rob_rareg_106", "subcat": "clean_rare_overcorrection_guard", "gold": "分组键值缓存", "input": "fenzujianzhihuancun", "syllables": ["fen", "zu", "jian", "zhi", "huan", "cun"], "context": "把八个查询头共享两组键值头之后，长文本推理显存占用直接缩小四倍，靠的就是", "note": "键值 vs 简直"}
+{"id": "rob_rareg_107", "subcat": "clean_rare_overcorrection_guard", "gold": "单晶涡轮叶片", "input": "danjingwolunyepian", "syllables": ["dan", "jing", "wo", "lun", "ye", "pian"], "context": "大涵道比航空发动机在两千度高温燃气冲刷下依然保持结构强度，核心壁垒在于", "note": "单晶 vs 担心"}
+{"id": "rob_rareg_108", "subcat": "clean_rare_overcorrection_guard", "gold": "钙钛矿叠层电池", "input": "gaitaikuangdiecengdianchi", "syllables": ["gai", "tai", "kuang", "die", "ceng", "dian", "chi"], "context": "实验室光电转换效率连续刷新世界纪录，把传统晶硅与新型薄膜材料结合的正是", "note": "钙钛矿 vs 盖太狂"}
+{"id": "rob_rareg_109", "subcat": "clean_rare_overcorrection_guard", "gold": "靶向小分子药", "input": "baxiangxiaofenziyao", "syllables": ["ba", "xiang", "xiao", "fen", "zi", "yao"], "context": "与传统广谱化疗相比，精准作用于特定突变激酶位点并大幅减轻副作用的是", "note": "靶向 vs 把向"}
+{"id": "rob_rareg_110", "subcat": "clean_rare_overcorrection_guard", "gold": "表观遗传调控", "input": "biaoguanyichuantiaokong", "syllables": ["biao", "guan", "yi", "chuan", "tiao", "kong"], "context": "在不改变脱氧核糖核酸碱基序列的前提下，通过甲基化修饰影响基因表达被称为", "note": "表观 vs 表演"}
+{"id": "rob_rareg_111", "subcat": "clean_rare_overcorrection_guard", "gold": "微机电陀螺仪", "input": "weijidiantuoluoyi", "syllables": ["wei", "ji", "dian", "tuo", "luo", "yi"], "context": "智能手机防抖和无人机姿态解算离不开蚀刻在毫米级硅片上的高精度", "note": "微机电 vs 危机点"}
+{"id": "rob_rareg_112", "subcat": "clean_rare_overcorrection_guard", "gold": "零信任微隔离", "input": "lingxinrenweigeli", "syllables": ["ling", "xin", "ren", "wei", "ge", "li"], "context": "企业混合办公不再默认内网可信，每一次跨服务调用都需要持续校验身份，这叫做", "note": "零信任 vs 令新任"}
+{"id": "rob_rareg_113", "subcat": "clean_rare_overcorrection_guard", "gold": "前缀树共享推理", "input": "qianzhuishugongxiangtuili", "syllables": ["qian", "zhui", "shu", "gong", "xiang", "tui", "li"], "context": "把八条候选句子合并成一棵共享前缀树一次批前向打分，省去了大量重复计算，这就是", "note": "前缀树 vs 钱追书"}
+{"id": "rob_rareg_114", "subcat": "clean_rare_overcorrection_guard", "gold": "旋转位置编码", "input": "xuanzhuanweizhibianma", "syllables": ["xuan", "zhuan", "wei", "zhi", "bian", "ma"], "context": "让注意力点积天然依赖词元相对距离并支持平滑外推到长窗口，现代模型普遍采用", "note": "旋转 vs 选转"}
+{"id": "rob_rareg_115", "subcat": "clean_rare_overcorrection_guard", "gold": "双语字节词表", "input": "shuangyuzijiecibiao", "syllables": ["shuang", "yu", "zi", "jie", "ci", "biao"], "context": "保留常用汉字单字切分同时纳入常见英文子词和完整字节回退，彻底消灭未登录字的就是", "note": "词表 vs 磁表"}
+{"id": "rob_rareg_116", "subcat": "clean_rare_overcorrection_guard", "gold": "高带宽统一内存", "input": "gaodaikuantongyineicun", "syllables": ["gao", "dai", "kuan", "tong", "yi", "nei", "cun"], "context": "桌面芯片让处理器和图形引擎共用同一块物理内存池，省去主机拷贝，核心优势就是", "note": "统一 vs 同义"}
+{"id": "rob_rareg_117", "subcat": "clean_rare_overcorrection_guard", "gold": "端侧离线部署", "input": "duancelixianbushu", "syllables": ["duan", "ce", "li", "xian", "bu", "shu"], "context": "为了守护用户隐私并且彻底摆脱云端网络抖动，输入法语言模型必须坚持", "note": "离线 vs 利险"}
+{"id": "rob_rareg_118", "subcat": "clean_rare_overcorrection_guard", "gold": "非遗蓝印花布", "input": "feiyilanyinhuabu", "syllables": ["fei", "yi", "lan", "yin", "hua", "bu"], "context": "古镇手工作坊用天然板蓝根发酵染缸配合镂空刻版刮浆，传承了数百年技艺的正是", "note": "蓝印 vs 兰因"}
+{"id": "rob_rareg_119", "subcat": "clean_rare_overcorrection_guard", "gold": "敦煌藏经洞写本", "input": "dunhuangcangjingdongxieben", "syllables": ["dun", "huang", "cang", "jing", "dong", "xie", "ben"], "context": "百年前在沙漠石窟重见天日的数万卷古代典籍跨越宗教、历法与医学，史称", "note": "写本 vs 谢本"}
+{"id": "rob_rareg_120", "subcat": "clean_rare_overcorrection_guard", "gold": "龙泉青瓷梅子青", "input": "longquanqingcimeiziqing", "syllables": ["long", "quan", "qing", "ci", "mei", "zi", "qing"], "context": "南宋窑工反复调整釉料铁含量与还原焰烧成曲线，烧制出温润如翡翠般的绝世釉色", "note": "青瓷 vs 情词"}
+{"id": "rob_rareg_121", "subcat": "clean_rare_overcorrection_guard", "gold": "徽派木构榫卯", "input": "huipaimugousunmao", "syllables": ["hui", "pai", "mu", "gou", "sun", "mao"], "context": "不用一颗铁钉全靠凹凸咬合承受数百年风雨地震，展现了中国古代匠人智慧的正是", "note": "榫卯 vs 损毛"}
+{"id": "rob_rareg_122", "subcat": "clean_rare_overcorrection_guard", "gold": "新疆阿勒泰牧场", "input": "xinjiangaletaimuchang", "syllables": ["xin", "jiang", "a", "le", "tai", "mu", "chang"], "context": "六月雪水融化后山坡野花盛开，哈萨克族牧民赶着牛羊转场来到风景如画的", "note": "阿勒泰 vs 啊乐太"}
+{"id": "rob_rareg_123", "subcat": "clean_rare_overcorrection_guard", "gold": "云南菌子火锅", "input": "yunnanjunzihuoguo", "syllables": ["yun", "nan", "jun", "zi", "huo", "guo"], "context": "雨季刚过市场上摆满新鲜鸡枞菌和牛肝菌，煮足二十分钟鲜掉眉毛的就是", "note": "鸡枞菌 vs 机总军"}
+{"id": "rob_rareg_124", "subcat": "clean_rare_overcorrection_guard", "gold": "潮汕手打牛肉丸", "input": "chaoshanshoudaniurouwan", "syllables": ["chao", "shan", "shou", "da", "niu", "rou", "wan"], "context": "精选黄牛后腿肉用双铁棒反复捶打成肉浆再挤丸下锅，咬下去弹牙爆汁的正是", "note": "潮汕 vs 抄删"}
+{"id": "rob_rareg_125", "subcat": "clean_rare_overcorrection_guard", "gold": "顺德双皮奶", "input": "shundeshuangpinai", "syllables": ["shun", "de", "shuang", "pi", "nai"], "context": "精选水牛奶慢火炖煮结出厚实奶皮，入口丝滑香甜不腻的岭南名点就是", "note": "顺德 vs 顺的"}
+{"id": "rob_rareg_126", "subcat": "clean_rare_overcorrection_guard", "gold": "成都宽窄巷子", "input": "chengdukuanzhaixiangzi", "syllables": ["cheng", "du", "kuan", "zhai", "xiang", "zi"], "context": "青砖灰瓦间摆满竹椅盖碗茶，掏耳朵和川剧变脸交织出最地道市井气息的是", "note": "宽窄 vs 宽宅"}
+{"id": "rob_rareg_127", "subcat": "clean_rare_overcorrection_guard", "gold": "苏州评弹琵琶", "input": "suzhoupingtanpipa", "syllables": ["su", "zhou", "ping", "tan", "pi", "pa"], "context": "吴侬软语伴着三弦与清脆弹拨声在古镇临水茶楼悠悠响起，令人沉醉的正是", "note": "评弹 vs 平淡"}
+{"id": "rob_rareg_128", "subcat": "clean_rare_overcorrection_guard", "gold": "景德镇柴窑瓷器", "input": "jingdezhenchaiyaociqi", "syllables": ["jing", "de", "zhen", "chai", "yao", "ci", "qi"], "context": "松木火焰在窑膛里自然流转留下独一无二的窑变釉色，收藏界梦寐以求的就是", "note": "柴窑 vs 财要"}
+{"id": "rob_rareg_129", "subcat": "clean_rare_overcorrection_guard", "gold": "安溪铁观音乌龙", "input": "anxitieguanyinwulong", "syllables": ["an", "xi", "tie", "guan", "yin", "wu", "long"], "context": "摇青做青工艺激发出清雅兰花香，七泡之后依然余韵甘醇的福建名茶是", "note": "安溪 vs 按系"}

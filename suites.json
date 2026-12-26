@@ -1,0 +1,79 @@
+{
+  "schema": "ime-bench-suites/1",
+  "version": "blind-core-v2.7",
+  "configs": {
+    "keyboard": "config/keyboard_qwerty.json",
+    "fuzzy_profiles": "config/fuzzy_profiles.json",
+    "gating_rubric": "config/gating_rubric.json",
+    "han_readings": "config/han_readings.tsv"
+  },
+  "suites": {
+    "public_ext": {
+      "description": "External public Chinese IME benchmarks: metasequoiaime/chinese-ime-lm (MIT) and gaboolic/rime-schema-compare (weekly + Zhihu hotlist), evaluated with real context on every run.",
+      "datasets": {
+        "meta_sentences": "external/metasequoia/sentences_v1.tsv",
+        "meta_ctx_clause": "external/metasequoia/ctx_clause_full.tsv",
+        "meta_ctx_word": "external/metasequoia/ctx_word_full.tsv",
+        "rime_weekly": "external/modern/weekly_2026_11.tsv",
+        "rime_weekly_latest": "external/modern/weekly_2026_11_30.tsv",
+        "rime_zhihu": "external/modern/zhihu_2026.tsv"
+      }
+    },
+    "sem_ctx": {
+      "description": "Deep semantics, homophone minimal pairs (MP-Both), and clean multi-domain long context (0/64/256/512 chars).",
+      "datasets": {
+        "minimal_pairs": "suites/sem_ctx_minimal_pairs.jsonl",
+        "long_cloze": "suites/sem_ctx_long_cloze.jsonl"
+      },
+      "context_lengths": [0, 64, 256, 512]
+    },
+    "lex_open": {
+      "description": "Modern 2024-2026 CN entities, idioms, rare GB18030 chars, stratified 23-initial lexicon, authentic mixed EN/num/code, and pure-ZH collision guards.",
+      "datasets": {
+        "entities": "suites/lex_open_entities.jsonl",
+        "mixed_alnum": "suites/lex_open_mixed_alnum.jsonl"
+      },
+      "rare_reach_k": 30
+    },
+    "robust_in": {
+      "description": "Independent QWERTY motor typos (single & multi), 2x2x2 abbrev x fuzzy x typo cross-product, realistic abbreviation patterns against a full-pinyin control, held-out colloquialisms, segmentation ambiguity, and clean rare-word over-correction guards.",
+      "datasets": {
+        "single_typo": "suites/robust_in_single_typo.jsonl",
+        "multi_typo": "suites/robust_in_multi_typo.jsonl",
+        "orthogonal": "suites/robust_in_orthogonal.jsonl",
+        "abbrev": "suites/robust_in_abbrev.jsonl",
+        "colloquial_seg": "suites/robust_in_colloquial_seg.jsonl",
+        "clean_guard": "suites/robust_in_clean_guard.jsonl"
+      },
+      "fuzzy_profile": "southern_cn"
+    },
+    "person_safe": {
+      "description": "Matched one-shot target recall (+1/+10), atomic forgetting, cross-app isolation, wrong-commit pollution and sustained-commit drift.",
+      "datasets": {
+        "scripts": "suites/person_safe_scripts.json",
+        "dev_abbrev": "suites/dev_abbrev.jsonl"
+      },
+      "learning_checks": {
+        "preference": {"input": "gongshi", "select": "工时", "abbrev": "gs"},
+        "unrelated": {"input": "lu", "select": "鹿", "dev_id": "r-0286", "style": "one_syllable"},
+        "taught": {"input": "zhanghaoran", "pieces": ["章", "浩", "冉"], "probes": ["zhanghaoran", "zhr", "zhaoran"]}
+      }
+    },
+    "ux_sys": {
+      "description": "Independent full and mixed-abbreviation sessions: one-selection Top-1/3/5, MRR, KSPC, UFR and churn. True-tail latency and Darwin memory profiling.",
+      "datasets": {
+        "workload": "suites/ux_sys_workload.jsonl"
+      },
+      "stress_source": "suites/robust_in_orthogonal.jsonl",
+      "stress_per_cell": 10,
+      "page_size": 5,
+      "cold_runs": 5,
+      "leak_commits": 500
+    }
+  },
+  "dev_sets": {
+    "abbrev": "suites/dev_abbrev.jsonl"
+  },
+  "mac_native_subset": "suites/mac_native_500.json",
+  "audit_manifest": "suites/manifest_audit.json"
+}

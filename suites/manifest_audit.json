@@ -1,0 +1,221 @@
+{
+  "schema": "ime-bench-audit/1",
+  "version": "blind-core-v2.1",
+  "sha256": {
+    "suites/sem_ctx_minimal_pairs.jsonl": "0d99a7a36d14acb0221860d8acc454f5fc908171669a2f438e149f87ac94dbff",
+    "suites/sem_ctx_long_cloze.jsonl": "2102074a4ca24d32a25a487ef7f2ba5263f9e4c7c84d361eaed680001b8e665a",
+    "suites/lex_open_entities.jsonl": "ce68f1f35ef9566c16ab49c6f896f156e9bc309e308d3d6666c828936ce25e5e",
+    "suites/lex_open_mixed_alnum.jsonl": "5145d33ec0747772b33b90437c30dc4490c3f5bbd737ebb35322c6314d391136",
+    "suites/robust_in_single_typo.jsonl": "7a452c56c3809241738911e206f8bb029473988bc1d8c5e272320c6440faaead",
+    "suites/robust_in_multi_typo.jsonl": "418356dad175ade42527713b468dc555424eb6257e7641565e678fa2788d35b3",
+    "suites/robust_in_orthogonal.jsonl": "4defc91aa279617add584afa8a542aaa169417716cb78a4b812d18e5d638abcc",
+    "suites/robust_in_abbrev.jsonl": "74ee5f21ad09f4996cd5e94147da72e8f948dba1373198f7c83d96952e93c32e",
+    "suites/robust_in_colloquial_seg.jsonl": "6d9c7d02fd3310cee156a40f56e15cb3d0f9f8db2e2f23e422f4dab349933687",
+    "suites/robust_in_clean_guard.jsonl": "cf2030a3d729897075f135679991032e259a9b0d637c7228f8591ce5f79d4fca",
+    "suites/person_safe_scripts.json": "a0fa392f793ab0633bfa042290e91b337153261da8b9fd9caad298c46e4f936f",
+    "suites/ux_sys_workload.jsonl": "5d0e993e9a05e3518dbcbedc9e90840c9fa9dc6238f4ccf8dba4602a33195cfd"
+  },
+  "datasets": {
+    "sem_ctx.minimal_pairs": {
+      "path": "suites/sem_ctx_minimal_pairs.jsonl",
+      "records": 174,
+      "gold_items": 348,
+      "contexts_checked": 348,
+      "contexts_with_url_or_md": 0
+    },
+    "sem_ctx.long_cloze": {
+      "path": "suites/sem_ctx_long_cloze.jsonl",
+      "records": 600,
+      "gold_items": 600,
+      "contexts_checked": 600,
+      "contexts_with_url_or_md": 0
+    },
+    "lex_open.entities": {
+      "path": "suites/lex_open_entities.jsonl",
+      "records": 436,
+      "gold_items": 436,
+      "contexts_checked": 77,
+      "contexts_with_url_or_md": 0
+    },
+    "lex_open.mixed_alnum": {
+      "path": "suites/lex_open_mixed_alnum.jsonl",
+      "records": 200,
+      "gold_items": 200,
+      "contexts_checked": 200,
+      "contexts_with_url_or_md": 0
+    },
+    "robust_in.single_typo": {
+      "path": "suites/robust_in_single_typo.jsonl",
+      "records": 500,
+      "gold_items": 500,
+      "contexts_checked": 500,
+      "contexts_with_url_or_md": 0
+    },
+    "robust_in.multi_typo": {
+      "path": "suites/robust_in_multi_typo.jsonl",
+      "records": 200,
+      "gold_items": 200,
+      "contexts_checked": 200,
+      "contexts_with_url_or_md": 0
+    },
+    "robust_in.orthogonal": {
+      "path": "suites/robust_in_orthogonal.jsonl",
+      "records": 960,
+      "gold_items": 960,
+      "contexts_checked": 960,
+      "contexts_with_url_or_md": 0
+    },
+    "robust_in.abbrev": {
+      "path": "suites/robust_in_abbrev.jsonl",
+      "records": 1482,
+      "gold_items": 1482,
+      "contexts_checked": 1044,
+      "contexts_with_url_or_md": 0
+    },
+    "robust_in.colloquial_seg": {
+      "path": "suites/robust_in_colloquial_seg.jsonl",
+      "records": 129,
+      "gold_items": 129,
+      "contexts_checked": 40,
+      "contexts_with_url_or_md": 0
+    },
+    "robust_in.clean_guard": {
+      "path": "suites/robust_in_clean_guard.jsonl",
+      "records": 500,
+      "gold_items": 500,
+      "contexts_checked": 500,
+      "contexts_with_url_or_md": 0
+    },
+    "person_safe.scripts": {
+      "path": "suites/person_safe_scripts.json",
+      "records": 1,
+      "gold_items": 210,
+      "contexts_checked": 0,
+      "contexts_with_url_or_md": 0
+    },
+    "ux_sys.workload": {
+      "path": "suites/ux_sys_workload.jsonl",
+      "records": 409,
+      "gold_items": 409,
+      "contexts_checked": 344,
+      "contexts_with_url_or_md": 0
+    }
+  },
+  "g2p_verification": {
+    "primary_model": "g2pW (BERT contextual polyphone G2P, CPP benchmark ~99.08%)",
+    "mainland_reconciliation": "config/g2p_mainland_reconcile.json",
+    "cross_check_model": "pypinyin",
+    "decoupled_from_datafactory_g2p": true,
+    "han_clauses_audited": 1912,
+    "han_chars_audited": 19613,
+    "resolved_polyphone_diffs_vs_pypinyin": 72,
+    "remaining_taiwan_cpp_leaks": 0,
+    "remaining_duhui_polyphone_errors": 0
+  },
+  "decontamination": {
+    "train_files_scanned": [
+      "train.chat.txt",
+      "train.web.txt"
+    ],
+    "lines_scanned": 235486660,
+    "max_lines_cap": 0,
+    "per_dataset": {
+      "sem_ctx.minimal_pairs": {
+        "eligible_8": 12,
+        "overlap_8_count": 0,
+        "overlap_8_rate": 0.0,
+        "eligible_10": 0,
+        "overlap_10_count": 0,
+        "overlap_10_rate": 0.0
+      },
+      "sem_ctx.long_cloze": {
+        "eligible_8": 533,
+        "overlap_8_count": 82,
+        "overlap_8_rate": 0.15385,
+        "eligible_10": 446,
+        "overlap_10_count": 12,
+        "overlap_10_rate": 0.02691
+      },
+      "lex_open.entities": {
+        "eligible_8": 92,
+        "overlap_8_count": 15,
+        "overlap_8_rate": 0.16304,
+        "eligible_10": 92,
+        "overlap_10_count": 2,
+        "overlap_10_rate": 0.02174
+      },
+      "lex_open.mixed_alnum": {
+        "eligible_8": 192,
+        "overlap_8_count": 15,
+        "overlap_8_rate": 0.07812,
+        "eligible_10": 168,
+        "overlap_10_count": 0,
+        "overlap_10_rate": 0.0
+      },
+      "robust_in.single_typo": {
+        "eligible_8": 428,
+        "overlap_8_count": 62,
+        "overlap_8_rate": 0.14486,
+        "eligible_10": 341,
+        "overlap_10_count": 9,
+        "overlap_10_rate": 0.02639
+      },
+      "robust_in.multi_typo": {
+        "eligible_8": 200,
+        "overlap_8_count": 29,
+        "overlap_8_rate": 0.145,
+        "eligible_10": 200,
+        "overlap_10_count": 5,
+        "overlap_10_rate": 0.025
+      },
+      "robust_in.orthogonal": {
+        "eligible_8": 808,
+        "overlap_8_count": 120,
+        "overlap_8_rate": 0.14851,
+        "eligible_10": 672,
+        "overlap_10_count": 16,
+        "overlap_10_rate": 0.02381
+      },
+      "robust_in.abbrev": {
+        "eligible_8": 951,
+        "overlap_8_count": 246,
+        "overlap_8_rate": 0.25868,
+        "eligible_10": 672,
+        "overlap_10_count": 59,
+        "overlap_10_rate": 0.0878
+      },
+      "robust_in.colloquial_seg": {
+        "eligible_8": 90,
+        "overlap_8_count": 11,
+        "overlap_8_rate": 0.12222,
+        "eligible_10": 84,
+        "overlap_10_count": 1,
+        "overlap_10_rate": 0.0119
+      },
+      "robust_in.clean_guard": {
+        "eligible_8": 428,
+        "overlap_8_count": 62,
+        "overlap_8_rate": 0.14486,
+        "eligible_10": 341,
+        "overlap_10_count": 9,
+        "overlap_10_rate": 0.02639
+      },
+      "person_safe.scripts": {
+        "eligible_8": 148,
+        "overlap_8_count": 17,
+        "overlap_8_rate": 0.11486,
+        "eligible_10": 116,
+        "overlap_10_count": 2,
+        "overlap_10_rate": 0.01724
+      },
+      "ux_sys.workload": {
+        "eligible_8": 339,
+        "overlap_8_count": 59,
+        "overlap_8_rate": 0.17404,
+        "eligible_10": 287,
+        "overlap_10_count": 8,
+        "overlap_10_rate": 0.02787
+      }
+    }
+  }
+}

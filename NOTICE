@@ -1,0 +1,44 @@
+ime-bench — Third-Party Data & Source Attributions
+===================================================
+
+The ime-bench codebase (runner, protocol specification, adapters, tools, and
+tests) is licensed under the MIT License (see LICENSE).
+
+The benchmark suites and on-demand external fetchers draw on or derive from
+the following upstream sources. Each upstream dataset retains its original
+license and terms:
+
+1. External public benchmarks (fetched on demand via `external/fetch_and_build.py`,
+   NOT redistributed in this repository):
+   - metasequoiaime/chinese-ime-lm (https://github.com/metasequoiaime/chinese-ime-lm)
+     * `eval/sentences-v1.tsv`
+     * `eval/quanpin-words-v1.tsv` (derived from Microsoft Windows-classic-samples, MIT)
+     * `eval/sentences-ctx-v1/sampled.jsonl.gz`, composed of:
+       - PRC State Council & ministry policy documents (Public Domain under PRC Copyright Law Art. 5)
+       - KdConv (https://github.com/thu-coai/KdConv, Apache-2.0)
+       - CrossWOZ (https://github.com/thu-coai/CrossWOZ, Apache-2.0)
+       - RiSAWOZ (https://github.com/terryqj0107/RiSAWOZ, MIT)
+   - gaboolic/rime-schema-compare (https://github.com/gaboolic/rime-schema-compare)
+     * Public article and Zhihu hotlist evaluation corpora and published scores
+       used by `external/fetch_and_build.py` and `tools/public_board.py`.
+
+2. Bundled blind suites (`suites/`) and Usability Gauntlet (`gauntlet/`):
+   - Original curated test sets (homophone minimal pairs, modern entities,
+     mixed CN/EN inputs, colloquial/segmentation cases, personalization scripts,
+     and all 750 items in `gauntlet/`): licensed under MIT.
+   - `suites/robust_in_abbrev.jsonl` and `suites/dev_abbrev.jsonl`: derived from
+     the permissive upstream clauses of `sentences-ctx-v1` (Public Domain gov
+     documents, KdConv Apache-2.0, CrossWOZ Apache-2.0, RiSAWOZ MIT).
+   - Long-context prose excerpts in `suites/sem_ctx_long_cloze.jsonl`,
+     `suites/robust_in_*.jsonl`, `suites/person_safe_scripts.json`, and
+     `suites/ux_sys_workload.jsonl` include excerpts from:
+     * Chinese Wikipedia (https://zh.wikipedia.org), licensed under CC BY-SA 4.0
+       (https://creativecommons.org/licenses/by-sa/4.0/).
+     * Ruan Yifeng's Weekly (https://github.com/ruanyf/weekly, issues 400-414),
+       used for non-commercial benchmark evaluation with attribution.
+
+3. Grapheme-to-phoneme verification & reference tables:
+   - `config/han_readings.tsv` is an independent BMP Hanzi-to-pinyin lookup table
+     used solely for black-box reading-violation checks.
+   - `tools/g2p_verify.py` optionally invokes g2pW (Apache-2.0) and pypinyin (MIT)
+     for independent cross-verification.

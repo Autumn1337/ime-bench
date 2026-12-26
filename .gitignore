@@ -1,0 +1,11 @@
+bin/
+.cache/
+external/.cache/
+external/metasequoia/
+external/modern/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+out/
+*.tmp

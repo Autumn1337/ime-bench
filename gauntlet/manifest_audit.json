@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "bilingual_natural.jsonl": 200,
+    "camouflaged_typo.jsonl": 180,
+    "context_entity_relay.jsonl": 80,
+    "cross_domain_mixed.jsonl": 160,
+    "orthogonal_rescue.jsonl": 50,
+    "switchless_accent.jsonl": 80
+  },
+  "sha256": {
+    "bilingual_natural.jsonl": "c7fbdb8b63578b0dd73d11cf1b004f47a11ed5de442f1d353eae839fb04a979f",
+    "camouflaged_typo.jsonl": "75c408efa2dca369f9fc68994c05a36a9ca5140d1d33aa2041888b807d8e9d18",
+    "context_entity_relay.jsonl": "4c755d9bbe3974d2d12d5b2edad8b2ab8e4d154a5cc93a6aa803799f569f9fc5",
+    "cross_domain_mixed.jsonl": "2b18327d973c83bea99b71fe98b0fa2136eb723ad87793c41470971b3f223d87",
+    "orthogonal_rescue.jsonl": "373f624d1d6ddcc55d2af4c84f9823dc41ca362248c279e08c7c1b34c6bf0c17",
+    "switchless_accent.jsonl": "dbb22f9cf42a502c4db08c85fee49968117fe9a832daf6e175fae98caaf336d8"
+  }
+}

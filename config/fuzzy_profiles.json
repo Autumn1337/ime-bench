@@ -1,0 +1,19 @@
+{
+  "schema": "ime-bench-fuzzy/1",
+  "rules": [
+    {"name": "z_zh", "kind": "initial", "pair": ["z", "zh"]},
+    {"name": "c_ch", "kind": "initial", "pair": ["c", "ch"]},
+    {"name": "s_sh", "kind": "initial", "pair": ["s", "sh"]},
+    {"name": "n_l", "kind": "initial", "pair": ["n", "l"]},
+    {"name": "f_h", "kind": "initial", "pair": ["f", "h"]},
+    {"name": "r_l", "kind": "initial", "pair": ["r", "l"]},
+    {"name": "an_ang", "kind": "final", "pair": ["an", "ang"]},
+    {"name": "en_eng", "kind": "final", "pair": ["en", "eng"]},
+    {"name": "in_ing", "kind": "final", "pair": ["in", "ing"]}
+  ],
+  "profiles": {
+    "none": [],
+    "southern_cn": ["z_zh", "c_ch", "s_sh", "n_l", "an_ang", "en_eng", "in_ing"],
+    "full_fuzzy": ["z_zh", "c_ch", "s_sh", "n_l", "f_h", "r_l", "an_ang", "en_eng", "in_ing"]
+  }
+}
